@@ -3224,8 +3224,8 @@
     "equipment": "Grande cocotte\nCasserole\nPassoire\nÉconome",
     "notes": "Portions très généreuses. Base pour 1 personne : colin 100 g, saumon 100 g, haddock 75 g, crevettes décortiquées 100 g, pommes de terre 250 g, carottes 100 g, soupe de poisson 25 cl, bisque 15 cl, crème fraîche normande 60 g, safran 0,05 g. Sans oignon, sans poireau et sans vin blanc ajoutés. Vérifier aussi la composition de la soupe et de la bisque si ces exclusions concernent les produits préparés. Le haddock, la soupe et la bisque sont déjà salés : goûter avant de saler.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-cocotte-mer.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-cocotte-mer-i0",
@@ -3408,8 +3408,8 @@
     "equipment": "Grande casserole\nPlanche\nPassoire fine",
     "notes": "Soupe repas généreuse pour 4. Retirer citronnelle et gros morceaux de gingembre avant de servir. Ajouter le citron vert hors du feu et doser la pâte de curry selon sa force.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-soupe-coco-crevettes.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-soupe-coco-crevettes-i0",
@@ -3592,8 +3592,8 @@
     "equipment": "Deux saladiers\nBatteur\nSpatule\nCasserole pour bain-marie",
     "notes": "Quatre grandes coupes. Pour retrouver la version à 6 œufs, sélectionner 6 personnes. Les œufs restent crus : utiliser des œufs très frais, réfrigérer aussitôt et consommer dans les 24 heures. Utiliser des œufs pasteurisés si nécessaire.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-mousse-chocolat.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-mousse-chocolat-i0",
@@ -3696,8 +3696,8 @@
     "equipment": "Grand plat à four\nCasserole\nSauteuse",
     "notes": "Les pommes de terre sont précuites avant le passage au four pour que le saumon reste moelleux. Prévoir un grand plat ou deux plats pour éviter de superposer les pavés.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-saumon-poireaux.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-saumon-poireaux-i0",
@@ -3840,8 +3840,8 @@
     "equipment": "Grand plat à gratin\nSauteuse\nCasserole\nFouet",
     "notes": "Quatre portions généreuses. Utiliser des feuilles sans précuisson, ou suivre les indications du paquet. Une sauce suffisamment fluide permet aux pâtes de cuire sans sécher.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-lasagnes-poulet.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-lasagnes-poulet-i0",
@@ -4032,8 +4032,8 @@
     "equipment": "Grande casserole\nCasserole pour le riz\nPassoire fine",
     "notes": "Servir avec le riz prévu dans les ingrédients. Ajuster l’eau en fin de cuisson : les lentilles continuent d’épaissir en reposant.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-dahl-coco.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-dahl-coco-i0",
@@ -4208,8 +4208,8 @@
     "equipment": "Saladier\nFourchette\nRâpe fine",
     "notes": "Pour 4 à l’apéritif. Poids du thon indiqué après égouttage. Garder au frais jusqu’au service.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-rillettes-thon.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-rillettes-thon-i0",
@@ -4328,8 +4328,8 @@
     "equipment": "Casserole\nBol\nFourchette\nPetite passoire",
     "notes": "Deux œufs par personne pour une entrée généreuse. Refroidir les œufs dans l’eau froide après cuisson. Réserver au réfrigérateur jusqu’au service.",
     "source": "Recette familiale proposée et validée pour le carnet Popote",
-    "photo": "",
-    "photoCredit": "",
+    "photo": "dish-oeufs-mimosa.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-oeufs-mimosa-i0",
@@ -4435,5 +4435,237 @@
     "importWarning": "",
     "catalogRevision": 3,
     "introducedIn": 3
+  },
+  {
+    "id": "famille-boeuf-bourguignon",
+    "title": "Bœuf bourguignon traditionnel",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "35 min",
+    "cook": "3 h à 3 h 30",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande cocotte à fond épais\nPoêle\nPetite casserole\nCasserole pour les pommes de terre",
+    "notes": "Quatre portions généreuses, avec 300 g de viande crue par personne et l’accompagnement inclus. La cuisson se juge à la tendreté de la viande : prolonger à feu doux si nécessaire. Encore meilleur préparé la veille ; refroidir rapidement, conserver au réfrigérateur et réchauffer doucement le lendemain. Pour une marinade facultative, garder la viande dans le vin avec l’oignon, les carottes et le bouquet garni 8 à 12 h au réfrigérateur. Égoutter et bien sécher la viande avant de la saisir ; filtrer et réserver le vin pour la cuisson, et faire revenir les légumes égouttés.",
+    "source": "Recette familiale traditionnelle — fiche Popote pour 4 portions généreuses",
+    "photo": "dish-boeuf-bourguignon.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-boeuf-bourguignon-i0",
+        "group": "Viande et sauce",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "bœuf à mijoter",
+        "detail": "paleron, macreuse ou joue, en gros cubes"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i1",
+        "group": "Viande et sauce",
+        "quantity": "200",
+        "unit": "g",
+        "name": "lardons",
+        "detail": "fumés ou nature"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i2",
+        "group": "Viande et sauce",
+        "quantity": "400",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "épluchées"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i3",
+        "group": "Viande et sauce",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i4",
+        "group": "Viande et sauce",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i5",
+        "group": "Viande et sauce",
+        "quantity": "75",
+        "unit": "cl",
+        "name": "vin rouge",
+        "detail": "Bourgogne ou vin rouge de cuisine de bonne qualité"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i6",
+        "group": "Viande et sauce",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "fond de bœuf",
+        "detail": "préparé, peu salé ; un peu plus si nécessaire"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i7",
+        "group": "Viande et sauce",
+        "quantity": "30",
+        "unit": "g",
+        "name": "farine",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i8",
+        "group": "Viande et sauce",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile neutre",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i9",
+        "group": "Viande et sauce",
+        "quantity": "1",
+        "unit": "",
+        "name": "bouquet garni",
+        "detail": "thym, laurier et persil"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i10",
+        "group": "Garniture",
+        "quantity": "400",
+        "unit": "g",
+        "name": "champignons de Paris",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i11",
+        "group": "Garniture",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons grelots",
+        "detail": "épluchés"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i12",
+        "group": "Garniture",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i13",
+        "group": "Garniture",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "sucre",
+        "detail": ""
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i14",
+        "group": "Accompagnement",
+        "quantity": "1000",
+        "unit": "g",
+        "name": "pommes de terre",
+        "detail": "à cuire à l’eau ou à la vapeur"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i15",
+        "group": "Assaisonnement",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "goûter avant de saler, les lardons et le fond le sont déjà"
+      },
+      {
+        "id": "famille-boeuf-bourguignon-i16",
+        "group": "Assaisonnement",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-boeuf-bourguignon-s0",
+        "group": "",
+        "title": "Préparer les ingrédients",
+        "text": "Couper la viande en cubes de 4 à 5 cm et bien l’éponger avec du papier absorbant. Couper les carottes en rondelles épaisses, émincer l’oignon et écraser l’ail. Nettoyer les champignons et les couper en deux ou en quatre selon leur taille.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s1",
+        "group": "",
+        "title": "Dorer les lardons et la viande",
+        "text": "Chauffer la cocotte et faire dorer les lardons 4 à 5 minutes, puis les réserver. Ajouter l’huile. Faire colorer la viande en plusieurs fournées, sur toutes les faces : ne pas remplir la cocotte d’un coup, sinon la viande rend de l’eau. Réserver au fur et à mesure.",
+        "minutes": "15",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s2",
+        "group": "",
+        "title": "Faire la base de sauce",
+        "text": "Dans la même cocotte, faire revenir l’oignon et les carottes 5 minutes. Ajouter l’ail, remettre la viande et saupoudrer de farine. Mélanger et cuire 2 minutes à feu moyen sans brûler la farine.",
+        "minutes": "7",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s3",
+        "group": "",
+        "title": "Mouiller et laisser mijoter",
+        "text": "Verser le vin rouge en grattant doucement le fond pour décoller les sucs. Ajouter le fond de bœuf et le bouquet garni. Le liquide doit arriver presque à hauteur de la viande ; compléter avec un peu d’eau si nécessaire. Porter au frémissement, couvrir et cuire à feu très doux environ 2 h 30 à 3 h, jusqu’à ce que la viande se défasse facilement à la fourchette. Remuer de temps en temps et vérifier qu’il reste du liquide. Prolonger la cuisson si la viande résiste.",
+        "minutes": "150",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s4",
+        "group": "",
+        "title": "Glacer les petits oignons",
+        "text": "Pendant la cuisson, mettre les oignons grelots dans une petite casserole avec 15 g de beurre, le sucre et de l’eau à mi-hauteur. Couvrir et cuire doucement 15 à 20 minutes. Retirer le couvercle et laisser évaporer l’eau en remuant pour les faire légèrement blondir.",
+        "minutes": "20",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s5",
+        "group": "",
+        "title": "Poêler les champignons",
+        "text": "Chauffer les 15 g de beurre restants dans une poêle. Faire sauter les champignons à feu assez vif 8 à 10 minutes, jusqu’à évaporation de leur eau et légère coloration. Poivrer.",
+        "minutes": "10",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s6",
+        "group": "",
+        "title": "Réunir la garniture",
+        "text": "Quand la viande est presque fondante, ajouter lardons, champignons et petits oignons dans la cocotte. Poursuivre doucement 15 à 20 minutes. Si la sauce est trop liquide, retirer le couvercle pour la faire réduire en surveillant ; si elle est trop épaisse, ajouter un peu d’eau ou de fond.",
+        "minutes": "20",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s7",
+        "group": "",
+        "title": "Préparer l’accompagnement",
+        "text": "Pendant la fin de cuisson, éplucher les pommes de terre, les couper en morceaux réguliers et les cuire à l’eau frémissante ou à la vapeur 20 à 25 minutes, jusqu’à ce qu’elles soient tendres. Égoutter.",
+        "minutes": "25",
+        "photos": []
+      },
+      {
+        "id": "famille-boeuf-bourguignon-s8",
+        "group": "",
+        "title": "Goûter et servir",
+        "text": "Retirer le bouquet garni. Goûter, ajuster le sel et le poivre, puis servir bien chaud avec les pommes de terre et une belle louche de sauce.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:15:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 4,
+    "introducedIn": 4
   }
 ]

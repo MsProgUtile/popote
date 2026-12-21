@@ -1,5 +1,9 @@
 // Popote — bundle généré depuis les modules sources.
 
+// ----- version.js -----
+const APP_VERSION="0.5.0";
+
+
 // ----- core.js -----
 const BRAND = { name: 'Popote', tagline: 'Les bonnes recettes se partagent' };
 const CATEGORIES = ['Apéro', 'Entrée', 'Plat principal', 'Dessert', 'Soupe', 'Accompagnement', 'Sauce', 'Autre'];
@@ -389,7 +393,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=3;
+const CATALOG_REVISION=4;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -407,6 +411,12 @@ function updateCatalog(current,legacy,revised){
         next.recipes.push(clone(latest));next.progress[latest.id]=newProgress();added++;
       }
       continue;
+    }
+    // Fill the eight previously empty covers, preserving personal photos and edits.
+    if(latest.introducedIn===3&&latest.photo){
+      for(const saved of next.recipes.filter(r=>r.id===latest.id||r.catalogOriginalId===latest.id)){
+        if(!saved.photo){saved.photo=latest.photo;saved.photoCredit=latest.photoCredit;}
+      }
     }
     // Revision 3 adds recipes; revision 2 recipes already migrated stay untouched.
     if(previous>=(latest.catalogRevision??2))continue;
@@ -505,6 +515,7 @@ function render(){
   } else if(route.startsWith('recipe/')){
     const r=getRecipe();app.innerHTML=header()+(r?detail(r):'<main id="main"><h1>Recette introuvable</h1><a href="#home" data-nav>Revenir au carnet</a></main>')+nav();
   }else app.innerHTML=header()+home()+nav();
+  app.insertAdjacentHTML('beforeend',`<footer class="app-footer">Popote · version ${esc(APP_VERSION)}</footer>`);
 }
 async function discard(){if(dirty&&!await confirmDialog('Quitter la recette ?','Vos dernières modifications ne sont pas encore enregistrées.','Quitter'))return false;draft=null;dirty=false;for(const id of pendingImages.keys()){if(urls.has(id))URL.revokeObjectURL(urls.get(id));urls.delete(id);}pendingImages.clear();return true;}
 async function navigate(hash){if(draft&&!await discard())return;const target=hash.replace(/^#/,'');if(location.hash==='#'+target){route=target;render();}else location.hash=target;window.scrollTo(0,0);}
@@ -568,7 +579,7 @@ function showImport(incoming){
 }
 function exportSelection(){dialogForm('Quelles recettes partager ?',`<p>Les photos voyagent avec les recettes dans un seul ZIP.</p><div class="dialog-list">${state.recipes.map(r=>`<label class="check-row"><input type="checkbox" name="recipe" value="${esc(r.id)}"><span>${esc(r.title)}</span></label>`).join('')}</div>`,'Préparer le ZIP',async data=>{const ids=data.getAll('recipe'),recipes=state.recipes.filter(r=>ids.includes(r.id));if(!recipes.length)throw new Error('Choisissez au moins une recette.');await exportRecipes(recipes);return false;});}
 function settings(){
-  const form=dialogForm('Votre carnet, à votre façon',`<div class="settings-options"><button type="button" class="button secondary" data-setting="backup">${icon('download')}Sauvegarder tout mon carnet</button><button type="button" class="button ghost" data-setting="import">${icon('upload')}Importer ou restaurer un ZIP</button><button type="button" class="button ghost" data-setting="categories">${icon('book')}Gérer mes catégories</button><button type="button" class="button ghost" data-setting="install">${icon('phone')}Installer sur mon téléphone</button><button type="button" class="button ghost" data-setting="help">${icon('leaf')}Comment ça marche ?</button></div><p class="mini-note" style="margin-top:20px">Sans compte. Vos recettes et vos photos restent dans ce navigateur. Une sauvegarde ZIP permet de changer de téléphone ou de récupérer le carnet si les données du site sont effacées.</p><p class="version">Popote · version 0.4.0 · Application web</p>`,null,null,{cancel:'Fermer'});
+  const form=dialogForm('Votre carnet, à votre façon',`<div class="settings-options"><button type="button" class="button secondary" data-setting="backup">${icon('download')}Sauvegarder tout mon carnet</button><button type="button" class="button ghost" data-setting="import">${icon('upload')}Importer ou restaurer un ZIP</button><button type="button" class="button ghost" data-setting="categories">${icon('book')}Gérer mes catégories</button><button type="button" class="button ghost" data-setting="install">${icon('phone')}Installer sur mon téléphone</button><button type="button" class="button ghost" data-setting="help">${icon('leaf')}Comment ça marche ?</button></div><p class="mini-note" style="margin-top:20px">Sans compte. Vos recettes et vos photos restent dans ce navigateur. Une sauvegarde ZIP permet de changer de téléphone ou de récupérer le carnet si les données du site sont effacées.</p><p class="version">Popote · version ${esc(APP_VERSION)} · Application web</p>`,null,null,{cancel:'Fermer'});
   form.querySelectorAll('[data-setting]').forEach(button=>button.onclick=async()=>{try{switch(button.dataset.setting){case'backup':await exportRecipes(state.recipes,true);break;case'import':modal.close();chooseImport();break;case'categories':manageCategories();break;case'install':installHelp();break;case'help':showHelp();break;}}catch(error){toast(error.message,true);}});
 }
 function manageCategories(){const form=dialogForm('Mes catégories',`<div class="dialog-list">${allCategories().map(c=>`<div class="category-item"><span>${esc(c)}</span>${!CATEGORIES.includes(c)?`<button type="button" data-remove-category="${esc(c)}" aria-label="Supprimer ${esc(c)}">${icon('trash')}</button>`:''}</div>`).join('')}</div><label class="field">Nouvelle catégorie<input name="category" maxlength="80" placeholder="Ex. Brunch" required></label><p class="mini-note">Supprimer une catégorie personnelle range ses recettes dans « Autre ».</p>`,'Ajouter',async data=>{const value=String(data.get('category')).trim();if(!value)return false;await commit(next=>{if(!allCategories().some(c=>fold(c)===fold(value)))next.categories.push(value);});render();manageCategories();return false;});form.querySelectorAll('[data-remove-category]').forEach(button=>button.onclick=async()=>{try{const name=button.dataset.removeCategory;await commit(next=>{next.categories=next.categories.filter(c=>c!==name);for(const r of next.recipes)if(r.category===name)r.category='Autre';});if(category===name)category='';render();manageCategories();}catch(error){toast(error.message,true);}});}
