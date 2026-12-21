@@ -1,0 +1,2717 @@
+[
+  {
+    "id": "keep-15bd84ae8bed3a15cc5e",
+    "title": "Blanquette de veau",
+    "category": "Plat principal",
+    "servings": 8,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-69503031413ee863d625",
+        "group": "La Viande",
+        "quantity": "2",
+        "unit": "kg",
+        "name": "veau au total. Demandez à votre boucher un mélange équilibré :",
+        "detail": ""
+      },
+      {
+        "id": "keep-3d13e5f70c219a11a1b1",
+        "group": "La Viande",
+        "quantity": "800",
+        "unit": "g",
+        "name": "épaule (maigre)",
+        "detail": ""
+      },
+      {
+        "id": "keep-363852e7fb857ca6061f",
+        "group": "La Viande",
+        "quantity": "600",
+        "unit": "g",
+        "name": "tendron (entrelardé, apporte du moelleux)",
+        "detail": ""
+      },
+      {
+        "id": "keep-9d5e23c619b91bdd37cd",
+        "group": "La Viande",
+        "quantity": "600",
+        "unit": "g",
+        "name": "flanchet (plus gélatineux, donne du corps à la sauce)",
+        "detail": ""
+      },
+      {
+        "id": "keep-fa3b22f2b76cbb7f19bb",
+        "group": "Les Légumes & Aromates",
+        "quantity": "6",
+        "unit": "",
+        "name": "carottes moyennes (bio)",
+        "detail": ""
+      },
+      {
+        "id": "keep-c59bef99a79e5cce1ff8",
+        "group": "Les Légumes & Aromates",
+        "quantity": "3",
+        "unit": "",
+        "name": "blancs de poireaux",
+        "detail": ""
+      },
+      {
+        "id": "keep-74fbe24b3b4026884d3f",
+        "group": "Les Légumes & Aromates",
+        "quantity": "1",
+        "unit": "",
+        "name": "branche de céleri",
+        "detail": ""
+      },
+      {
+        "id": "keep-2fbc8d6c998c792a5054",
+        "group": "Les Légumes & Aromates",
+        "quantity": "3",
+        "unit": "",
+        "name": "oignons jaunes + 1 piqué de 2 clous de girofle",
+        "detail": ""
+      },
+      {
+        "id": "keep-94fc2c069e98f5426e0b",
+        "group": "Les Légumes & Aromates",
+        "quantity": "500",
+        "unit": "g",
+        "name": "champignons de Paris (bien fermes et blancs)",
+        "detail": ""
+      },
+      {
+        "id": "keep-29491391b17179aa4376",
+        "group": "Les Légumes & Aromates",
+        "quantity": "2",
+        "unit": "",
+        "name": "bottes d'oignons grelots (soit environ 30 petits oignons)",
+        "detail": ""
+      },
+      {
+        "id": "keep-0c867e8433feaabb8a9a",
+        "group": "Les Légumes & Aromates",
+        "quantity": "1",
+        "unit": "",
+        "name": "gros bouquet garni (thym, laurier, beaucoup de persil plat)",
+        "detail": ""
+      },
+      {
+        "id": "keep-2d0fe9be1dfdc2e14b95",
+        "group": "Les Légumes & Aromates",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d'ail",
+        "detail": ""
+      },
+      {
+        "id": "keep-01a83edf99768a7a1e99",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "400",
+        "unit": "g",
+        "name": "crème fraîche épaisse (Label Rouge ou Isigny)",
+        "detail": ""
+      },
+      {
+        "id": "keep-0639bbdcaaaa98243836",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "5",
+        "unit": "",
+        "name": "jaunes d'œufs",
+        "detail": ""
+      },
+      {
+        "id": "keep-b5104926d31e4184bc65",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "80",
+        "unit": "g",
+        "name": "beurre (pour le roux) + 30g (pour les garnitures)",
+        "detail": ""
+      },
+      {
+        "id": "keep-d631ac39ed172cd55ecd",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "60",
+        "unit": "g",
+        "name": "farine",
+        "detail": ""
+      },
+      {
+        "id": "keep-0fd2f31576a9f0447744",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "2",
+        "unit": "",
+        "name": "citrons jaunes",
+        "detail": ""
+      },
+      {
+        "id": "keep-40c50a52b71dd04bd6bf",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "vin blanc sec (Riesling, Petit Chablis ou Macon)",
+        "detail": ""
+      },
+      {
+        "id": "keep-96224ba8c35db15ba989",
+        "group": "La Crémerie & Épicerie",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel, poivre blanc (indispensable pour l'esthétique)",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-d499675cc026549374ea",
+        "group": "",
+        "title": "Blanchir la viande (Le secret d'une sauce blanche)",
+        "text": "Placez les morceaux de veau dans une grande cocotte. Couvrez d'eau froide et portez à ébullition pendant 2 minutes. Des impuretés (écume grise) vont remonter. Égouttez la viande et rincez-la sous l'eau tiède. Nettoyez la cocotte.\nCette étape permet d'avoir une sauce parfaitement blanche et nette.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-b676174f92718d74e66c",
+        "group": "",
+        "title": "Le bouillon",
+        "text": "Remettez la viande propre dans la cocotte. Ajoutez les carottes coupées en rondelles épaisses, les blancs de poireaux, le céleri, l'oignon piqué du clou de girofle, l'ail écrasé et le bouquet garni.\nVersez le vin blanc, puis complétez avec de l'eau (ou un fond de veau maison) jusqu'à hauteur. Salez légèrement.\nCuisson : Portez à frémissement, puis couvrez et laissez mijoter à feu très doux pendant 1h45 à 2h00. La viande doit s'effilocher presque à la fourchette.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-2894adea51dad76cbe64",
+        "group": "",
+        "title": "La garniture à part (Le secret gastronomique)",
+        "text": "Pendant que la viande cuit :\nLes champignons : Nettoyez-les, coupez les pieds. Faites-les sauter à la poêle avec une noisette de beurre et un filet de citron (pour qu'ils restent blancs). Réservez.\nLes oignons grelots : Glacez-les à blanc : mettez-les dans une petite casserole avec un peu d'eau à mi-hauteur, une noix de beurre et une pincée de sucre. Laissez l'eau s'évaporer jusqu'à ce qu'ils soient tendres et brillants.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-ec2aee937c51727178bb",
+        "group": "",
+        "title": "Le Roux (La base de la sauce)",
+        "text": "Une fois la viande cuite, retirez-la de la cocotte ainsi que les carottes. Filtrez le bouillon au chinois (passoire fine) pour ne garder que le liquide.\nDans une autre casserole, faites fondre 50g de beurre. Ajoutez 40g de farine, mélangez 1 minute sans colorer. Versez progressivement environ 70 cl à 80 cl du bouillon de cuisson tout en fouettant. Laissez épaissir à feu doux : vous obtenez une velouté lisse.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-2029a446935a7627e9b1",
+        "group": "",
+        "title": "La Liaison finale (Le geste \"Haute Qualité\")",
+        "text": "Dans un bol, mélangez la crème épaisse et les 3 jaunes d'œufs.\nVersez une louche de sauce chaude dans le bol pour détendre le mélange, puis reversez le tout dans la casserole de sauce.\nAttention : À partir de ce moment, la sauce ne doit plus jamais bouillir, sinon l'œuf va cuire. Ajoutez un filet de jus de citron et rectifiez l'assaisonnement (sel, poivre blanc).",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-1cfbf8725d7a9c134ecf",
+        "group": "",
+        "title": "Le dressage",
+        "text": "Remettez la viande, les carottes, les champignons et les oignons grelots dans la sauce pour les réchauffer doucement",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-01-02T10:53:50.420Z",
+    "originalText": "🛒 La Liste des Courses (Pour 8 personnes)\nLa Viande\n2 kg de veau au total. Demandez à votre boucher un mélange équilibré :\n800g d'épaule (maigre)\n600g de tendron (entrelardé, apporte du moelleux)\n600g de flanchet (plus gélatineux, donne du corps à la sauce)\n\nLes Légumes & Aromates\n6 carottes moyennes (bio)\n3 blancs de poireaux\n1 branche de céleri\n3 oignons jaunes + 1 piqué de 2 clous de girofle\n500g de champignons de Paris (bien fermes et blancs)\n2 bottes d'oignons grelots (soit environ 30 petits oignons)\n1 gros bouquet garni (thym, laurier, beaucoup de persil plat)\n2 gousses d'ail\n\nLa Crémerie & Épicerie\n400g de crème fraîche épaisse (Label Rouge ou Isigny)\n5 jaunes d'œufs\n80g de beurre (pour le roux) + 30g (pour les garnitures)\n60g de farine\n2 citrons jaunes\n25 cl de vin blanc sec (Riesling, Petit Chablis ou Macon)\nSel, poivre blanc (indispensable pour l'esthétique)\n\n👨‍🍳 La Recette (Étape par étape)\n1. Blanchir la viande (Le secret d'une sauce blanche)\nPlacez les morceaux de veau dans une grande cocotte. Couvrez d'eau froide et portez à ébullition pendant 2 minutes. Des impuretés (écume grise) vont remonter. Égouttez la viande et rincez-la sous l'eau tiède. Nettoyez la cocotte.\nCette étape permet d'avoir une sauce parfaitement blanche et nette.\n2. Le bouillon\nRemettez la viande propre dans la cocotte. Ajoutez les carottes coupées en rondelles épaisses, les blancs de poireaux, le céleri, l'oignon piqué du clou de girofle, l'ail écrasé et le bouquet garni.\nVersez le vin blanc, puis complétez avec de l'eau (ou un fond de veau maison) jusqu'à hauteur. Salez légèrement.\nCuisson : Portez à frémissement, puis couvrez et laissez mijoter à feu très doux pendant 1h45 à 2h00. La viande doit s'effilocher presque à la fourchette.\n3. La garniture à part (Le secret gastronomique)\nPendant que la viande cuit :\nLes champignons : Nettoyez-les, coupez les pieds. Faites-les sauter à la poêle avec une noisette de beurre et un filet de citron (pour qu'ils restent blancs). Réservez.\nLes oignons grelots : Glacez-les à blanc : mettez-les dans une petite casserole avec un peu d'eau à mi-hauteur, une noix de beurre et une pincée de sucre. Laissez l'eau s'évaporer jusqu'à ce qu'ils soient tendres et brillants.\n4. Le Roux (La base de la sauce)\nUne fois la viande cuite, retirez-la de la cocotte ainsi que les carottes. Filtrez le bouillon au chinois (passoire fine) pour ne garder que le liquide.\nDans une autre casserole, faites fondre 50g de beurre. Ajoutez 40g de farine, mélangez 1 minute sans colorer. Versez progressivement environ 70 cl à 80 cl du bouillon de cuisson tout en fouettant. Laissez épaissir à feu doux : vous obtenez une velouté lisse.\n5. La Liaison finale (Le geste \"Haute Qualité\")\nDans un bol, mélangez la crème épaisse et les 3 jaunes d'œufs.\nVersez une louche de sauce chaude dans le bol pour détendre le mélange, puis reversez le tout dans la casserole de sauce.\nAttention : À partir de ce moment, la sauce ne doit plus jamais bouillir, sinon l'œuf va cuire. Ajoutez un filet de jus de citron et rectifiez l'assaisonnement (sel, poivre blanc).\n6. Le dressage\nRemettez la viande, les carottes, les champignons et les oignons grelots dans la sauce pour les réchauffer doucement",
+    "importWarning": "La source contient des quantités différentes entre la liste et les étapes (œufs, beurre, farine). À vérifier."
+  },
+  {
+    "id": "keep-59bcaa4d2c639e983809",
+    "title": "Filet mignon de porc aux pommes et au cidre",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-a1280949f09906b9d0d0",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "filet mignon de porc (environ 500 g)",
+        "detail": ""
+      },
+      {
+        "id": "keep-ad8169c950b1dcf1d82b",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "pommes (type Golden ou Granny Smith)",
+        "detail": ""
+      },
+      {
+        "id": "keep-5e1bd26c444a3f912feb",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": ""
+      },
+      {
+        "id": "keep-c93ea817098337f5c6f8",
+        "group": "",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "cidre brut",
+        "detail": ""
+      },
+      {
+        "id": "keep-2d239bdc611823526448",
+        "group": "",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": ""
+      },
+      {
+        "id": "keep-32e9d4afeebd6224e905",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde à l’ancienne",
+        "detail": ""
+      },
+      {
+        "id": "keep-d5f62b938f4c25b4d002",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "noix de beurre",
+        "detail": ""
+      },
+      {
+        "id": "keep-9399c3210d46c9b91892",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": ""
+      },
+      {
+        "id": "keep-66398adb0e7171d71ddb",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel, poivre",
+        "detail": ""
+      },
+      {
+        "id": "keep-4118bc0016a317e77919",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Quelques branches de thym",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-b90f2af1b374250ddc2c",
+        "group": "",
+        "title": "",
+        "text": "Faire revenir le filet mignon dans une cocotte avec l’huile d’olive et le beurre, jusqu’à ce qu’il soit bien doré sur toutes les faces. Réserver.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-45cd06bd7692bb432fe7",
+        "group": "",
+        "title": "",
+        "text": "Émincer l’oignon et le faire revenir dans la cocotte jusqu’à ce qu’il soit translucide.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-8642bf535fc1a0df679f",
+        "group": "",
+        "title": "",
+        "text": "Ajouter les pommes coupées en quartiers et les faire dorer légèrement.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-bfe21fd8bcf37e98acf2",
+        "group": "",
+        "title": "",
+        "text": "Remettre le filet mignon dans la cocotte, ajouter le thym, saler et poivrer.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-1a0adbf1ba55a0a6a62e",
+        "group": "",
+        "title": "",
+        "text": "Verser le cidre, couvrir et laisser mijoter à feu doux pendant 25 minutes.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-64c38fb91c19a1504e17",
+        "group": "",
+        "title": "",
+        "text": "Ajouter la crème et la moutarde, bien mélanger et laisser cuire encore 5 minutes.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-7746278d152a83036751",
+        "group": "",
+        "title": "",
+        "text": "Servir bien chaud avec des pommes de terre sautées ou une purée maison.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2025-02-12T17:40:04.818Z",
+    "originalText": "1 filet mignon de porc (environ 500 g)\n\n2 pommes (type Golden ou Granny Smith)\n\n1 oignon\n\n20 cl de cidre brut\n\n10 cl de crème fraîche\n\n1 c. à soupe de moutarde à l’ancienne\n\n1 noix de beurre\n\n1 c. à soupe d’huile d’olive\n\nSel, poivre\n\nQuelques branches de thym\n\n\nPréparation :\n\n1. Faire revenir le filet mignon dans une cocotte avec l’huile d’olive et le beurre, jusqu’à ce qu’il soit bien doré sur toutes les faces. Réserver.\n\n2. Émincer l’oignon et le faire revenir dans la cocotte jusqu’à ce qu’il soit translucide.\n\n3. Ajouter les pommes coupées en quartiers et les faire dorer légèrement.\n\n4. Remettre le filet mignon dans la cocotte, ajouter le thym, saler et poivrer.\n\n5. Verser le cidre, couvrir et laisser mijoter à feu doux pendant 25 minutes.\n\n6. Ajouter la crème et la moutarde, bien mélanger et laisser cuire encore 5 minutes.\n7. \n8. Servir bien chaud avec des pommes de terre sautées ou une purée maison.",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+  },
+  {
+    "id": "keep-8b184ccb029a444326e5",
+    "title": "Fraisier",
+    "category": "Dessert",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-9f2621d4b151d0416e21",
+        "group": "Crème pâtissière",
+        "quantity": "80",
+        "unit": "g",
+        "name": "jaunes d’œufs",
+        "detail": ""
+      },
+      {
+        "id": "keep-38dde9246f403082d44f",
+        "group": "Crème pâtissière",
+        "quantity": "90",
+        "unit": "g",
+        "name": "sucre",
+        "detail": ""
+      },
+      {
+        "id": "keep-b21e10c08a77d1fa3a49",
+        "group": "Crème pâtissière",
+        "quantity": "60",
+        "unit": "g",
+        "name": "Maïzena",
+        "detail": ""
+      },
+      {
+        "id": "keep-0802843661fc736dc067",
+        "group": "Crème pâtissière",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse de vanille",
+        "detail": ""
+      },
+      {
+        "id": "keep-7900735928d53557b3dc",
+        "group": "Crème pâtissière",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "lait",
+        "detail": ""
+      },
+      {
+        "id": "keep-cffffb8863da5ceba0b6",
+        "group": "Génoise",
+        "quantity": "200",
+        "unit": "g",
+        "name": "œufs",
+        "detail": ""
+      },
+      {
+        "id": "keep-ab17b215db838bcf7464",
+        "group": "Génoise",
+        "quantity": "125",
+        "unit": "g",
+        "name": "sucre",
+        "detail": ""
+      },
+      {
+        "id": "keep-509dfb200001686b99b5",
+        "group": "Génoise",
+        "quantity": "125",
+        "unit": "g",
+        "name": "farine",
+        "detail": ""
+      },
+      {
+        "id": "keep-be7ea1c60a08ae8c71c4",
+        "group": "Crème mousseline",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème liquide",
+        "detail": ""
+      },
+      {
+        "id": "keep-93eb9ea2fd30dfe2e0ee",
+        "group": "Montage",
+        "quantity": "500",
+        "unit": "g",
+        "name": "fraises",
+        "detail": ""
+      },
+      {
+        "id": "keep-bd17e7a88269d2879bd8",
+        "group": "Montage",
+        "quantity": "",
+        "unit": "",
+        "name": "Sirop de fraise et eau, quantités non précisées",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-b6d106bcf24ffcc5b865",
+        "group": "",
+        "title": "Crème pâtissière",
+        "text": "Creme patissière :\n80 g de jaune d'œuf dans un saladier + 90 g de sucre\n60 g de poudre maïsena\n\nfaire chauffer 1 gousse de vanille dans 50 cl de lait\nDélayer le premier mélange avec celui-ci\nverser le reste du lait\nremettre le mélange dans la casserole et faire épaissir à feux doux\nmettre l'appareil sur une plaque et filmer au contact et réserver au frigo",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-251fc7761a79ef9944b6",
+        "group": "",
+        "title": "Génoise",
+        "text": "blanchir en mousse 200g d'œuf dans un batteur + 125 g de sucre 10'\najouter 125 g de farine tamisé et mélanger\nMettre la génoise dans un cercle beurré et fariné\nFaure cuire 20' à 180°",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-5895f172ba92fe617d44",
+        "group": "",
+        "title": "Crème et montage",
+        "text": "mettre crème pâtissière dans le batteur + 25 cl de crème liquide\n\nSirop de fraise à réduire avec de l'eau\n\nMontage\ncouper la génoise en 2\n500g de fraise\nMonter les fraises autour",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2023-04-22T12:24:38.787Z",
+    "originalText": "Creme patissière :\n80 g de jaune d'œuf dans un saladier + 90 g de sucre\n60 g de poudre maïsena\n\nfaire chauffer 1 gousse de vanille dans 50 cl de lait\nDélayer le premier mélange avec celui-ci\nverser le reste du lait\nremettre le mélange dans la casserole et faire épaissir à feux doux\nmettre l'appareil sur une plaque et filmer au contact et réserver au frigo\n\nGénoise\nblanchir en mousse 200g d'œuf dans un batteur + 125 g de sucre 10'\najouter 125 g de farine tamisé et mélanger\nMettre la génoise dans un cercle beurré et fariné\nFaure cuire 20' à 180°\n\ncrème mousseline\nmettre crème pâtissière dans le batteur + 25 cl de crème liquide\n\nSirop de fraise à réduire avec de l'eau\n\nMontage\ncouper la génoise en 2\n500g de fraise\nMonter les fraises autour",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nNote partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+  },
+  {
+    "id": "keep-8e51444c47a5f66c3314",
+    "title": "Mafé Boeuf à la Sénégalaise",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-78b786a28f628bbf7c66",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "grosses Pomme de terre",
+        "detail": ""
+      },
+      {
+        "id": "keep-8dfd35937c5d2d6b7960",
+        "group": "",
+        "quantity": "2",
+        "unit": "cuillères à soupe",
+        "name": "Concentré de tomates",
+        "detail": ""
+      },
+      {
+        "id": "keep-64edc73201e16029746c",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "cubes Bouillon de légumes",
+        "detail": ""
+      },
+      {
+        "id": "keep-6d8a974dc39054c696e9",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Huile d'olive",
+        "detail": ""
+      },
+      {
+        "id": "keep-c6f315b8e180cb6cee0e",
+        "group": "",
+        "quantity": "500",
+        "unit": "g",
+        "name": "Boeuf",
+        "detail": ""
+      },
+      {
+        "id": "keep-a3ae6dcbb0aa947739aa",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "carottes",
+        "detail": ""
+      },
+      {
+        "id": "keep-1b6777a65df2530029f3",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "Diakhato (Aubergine Africaine)",
+        "detail": ""
+      },
+      {
+        "id": "keep-9d71ffca5572fc1b3eb7",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "Oignons",
+        "detail": ""
+      },
+      {
+        "id": "keep-4d2aa1f712f18111a18a",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "Tomates",
+        "detail": ""
+      },
+      {
+        "id": "keep-130abad93e5a9c746312",
+        "group": "",
+        "quantity": "3",
+        "unit": "cuillères à soupe",
+        "name": "Pâte d'arachide",
+        "detail": ""
+      },
+      {
+        "id": "keep-57d4313e44d67764f12b",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "Patate douce",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-992acf3cf00a02b6704a",
+        "group": "",
+        "title": "Étape 1",
+        "text": "COUPEZ VOS LÉGUMES\nEmincez vos oignons, le piment, coupez vos tomates en dés, coupez vos patates et votre aubergine au préalable pour gagner du temps.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-a90e59e67bb8e8eed1ca",
+        "group": "",
+        "title": "Étape 2",
+        "text": "Coupez la viande en petits morceaux et faites revenir vos morceaux de viande dans l'huile dans une marmite.\nFaites dorer la viande.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-6bc70cba0209bbb01c60",
+        "group": "",
+        "title": "Étape 3",
+        "text": "Faites dorer la viande et ajoutez vos oignons émincés.\nFaites revenir vos oignons avec la viande jusqu'à coloration puis ajoutez les tomates coupées en dés.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-04bd6fabac23291b511a",
+        "group": "",
+        "title": "Étape 4",
+        "text": "Ajoutez 2 cuillères à soupe de concentré de tomates et laissez cuire à feu moyen pendant 2 à 3 minutes puis recouvrez d'eau (1,5L d'eau environ).",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-861494c77992ef30c199",
+        "group": "",
+        "title": "Étape 5",
+        "text": "DILUEZ LA PÂTE D'ARACHIDE\nDiluez 3 cuillères à soupe de pâte d'arachide avec un peu de bouillon de légumes (ou de poulet), remuez jusqu'à ce qu'il n'y ait plus de grumeaux.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-d1e5bf194a7f4190c31b",
+        "group": "",
+        "title": "Étape 6",
+        "text": "AJOUTEZ LES LÉGUMES DU MAFÉ SÉNÉGALAIS\nAjoutez les légumes coupés, les deux cubes de bouillons et quelques feuilles de laurier.\nLaissez mijoter le tout environ 45 à 50 minutes (jusqu'à ce que la sauce épaississe).",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2023-07-08T17:50:41.045Z",
+    "originalText": "2 grosses Pomme de terre \n2 cuillères à soupe Concentré de tomates\n2 cubes Bouillon de légumes\nHuile d'olive\n1\nCOUPEZ VOS LÉGUMES\nEmincez vos oignons, le piment, coupez vos tomates en dés, coupez vos patates et votre aubergine au préalable pour gagner du temps.\n2\nCoupez la viande en petits morceaux et faites revenir vos morceaux de viande dans l'huile dans une marmite.\nFaites dorer la viande.\n3\nFaites dorer la viande et ajoutez vos oignons émincés.\nFaites revenir vos oignons avec la viande jusqu'à coloration puis ajoutez les tomates coupées en dés.\n4\nAjoutez 2 cuillères à soupe de concentré de tomates et laissez cuire à feu moyen pendant 2 à 3 minutes puis recouvrez d'eau (1,5L d'eau environ).\n5\nDILUEZ LA PÂTE D'ARACHIDE\nDiluez 3 cuillères à soupe de pâte d'arachide avec un peu de bouillon de légumes (ou de poulet), remuez jusqu'à ce qu'il n'y ait plus de grumeaux.\n6\nAJOUTEZ LES LÉGUMES DU MAFÉ SÉNÉGALAIS\nAjoutez les légumes coupés, les deux cubes de bouillons et quelques feuilles de laurier.\nLaissez mijoter le tout environ 45 à 50 minutes (jusqu'à ce que la sauce épaississe).\n500g Boeuf\n3 carottes\n1 Diakhato (Aubergine Africaine)\n2 Oignons\n2 Tomates\n3 cuillères à soupe Pâte d'arachide\n1 Patate douce",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nNote partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+  },
+  {
+    "id": "keep-f73ac514dea82062629a",
+    "title": "Pot aux feux",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-729f4b8c6a1c077f1d36",
+        "group": "",
+        "quantity": "500",
+        "unit": "g",
+        "name": "Boeuf à braiser ( jumeau, collier, macreuse )",
+        "detail": ""
+      },
+      {
+        "id": "keep-e318cd759b863e34266c",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pièce(s) Joue(s) de Boeuf",
+        "detail": ""
+      },
+      {
+        "id": "keep-30966124857bc439a20b",
+        "group": "",
+        "quantity": "500",
+        "unit": "g",
+        "name": "Paleron de boeuf",
+        "detail": ""
+      },
+      {
+        "id": "keep-8e6a0cdbde778c452099",
+        "group": "",
+        "quantity": "6",
+        "unit": "",
+        "name": "pièce(s) Os à moëlle",
+        "detail": ""
+      },
+      {
+        "id": "keep-97bf92bcf54b916ed548",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pièce(s) Oignon(s)",
+        "detail": ""
+      },
+      {
+        "id": "keep-01eb8e094ca64da70c8b",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "pièce(s) Carotte(s)",
+        "detail": ""
+      },
+      {
+        "id": "keep-eb8a5f751f24c5b41259",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "pièce(s) Navet(s)",
+        "detail": ""
+      },
+      {
+        "id": "keep-ba462516bb238c13702d",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "pièce(s) Poireau(x)",
+        "detail": ""
+      }
+    ],
+    "steps": [],
+    "updatedAt": "2023-02-04T11:48:16.207Z",
+    "originalText": "Boeuf à braiser ( jumeau, collier, macreuse ) : 500 g\nJoue(s) de Boeuf : 1 pièce(s)\nPaleron de boeuf : 500 g\n\nOs à moëlle : 6 pièce(s)\nOignon(s) : 1 pièce(s)\nCarotte(s) : 3 pièce(s)\nNavet(s) : 3 pièce(s)\nPoireau(x) : 3 pièce(s)",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nLa note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner."
+  },
+  {
+    "id": "keep-43540922215a56e0b7a6",
+    "title": "Poulet aux pommes et au curry",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-b9a602fcabf8c7b39f5a",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "blancs de poulet",
+        "detail": ""
+      },
+      {
+        "id": "keep-5e33dd6451d85167c0b1",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "pommes (Granny Smith ou Golden)",
+        "detail": ""
+      },
+      {
+        "id": "keep-6ec83c450ed9121b0808",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": ""
+      },
+      {
+        "id": "keep-d3f38ddeb82a96934625",
+        "group": "",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "lait de coco",
+        "detail": ""
+      },
+      {
+        "id": "keep-ae5233337841afd032e9",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "curry en poudre",
+        "detail": ""
+      },
+      {
+        "id": "keep-0f7f657f4e5476dbcd37",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "curcuma",
+        "detail": ""
+      },
+      {
+        "id": "keep-204a7039706d0acf58ef",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": ""
+      },
+      {
+        "id": "keep-0e03ddff221d3b2095d9",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel, poivre",
+        "detail": ""
+      },
+      {
+        "id": "keep-581ea1ab0063a3ffd599",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Coriandre fraîche (optionnel)",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-da7a0c0f72957e651448",
+        "group": "",
+        "title": "",
+        "text": "Faire revenir l’oignon émincé dans une poêle avec l’huile d’olive jusqu’à ce qu’il soit translucide.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-a421c785b91e21b6849e",
+        "group": "",
+        "title": "",
+        "text": "Couper le poulet en morceaux et l’ajouter dans la poêle. Faire dorer sur toutes les faces.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-5dab4ccfba2fd3ec183d",
+        "group": "",
+        "title": "",
+        "text": "Ajouter les pommes coupées en petits cubes et les laisser légèrement caraméliser avec le poulet.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-bedee4dd303140d31e62",
+        "group": "",
+        "title": "",
+        "text": "Saupoudrer de curry et de curcuma, bien mélanger pour enrober les ingrédients.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-938a8a9d9a473603ffca",
+        "group": "",
+        "title": "",
+        "text": "Verser le lait de coco, saler, poivrer, et laisser mijoter à feu doux pendant 10-15 minutes.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-2bc736b39e38f434d72e",
+        "group": "",
+        "title": "",
+        "text": "Servir chaud, parsemé de coriandre fraîche, accompagné de riz basmati",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2025-02-12T17:41:01.962Z",
+    "originalText": "4 blancs de poulet\n\n2 pommes (Granny Smith ou Golden)\n\n1 oignon\n\n20 cl de lait de coco\n\n1 c. à soupe de curry en poudre\n\n1 c. à café de curcuma\n\n1 c. à soupe d’huile d’olive\n\nSel, poivre\n\nCoriandre fraîche (optionnel)\n\n\nPréparation :\n\n1. Faire revenir l’oignon émincé dans une poêle avec l’huile d’olive jusqu’à ce qu’il soit translucide.\n\n2. Couper le poulet en morceaux et l’ajouter dans la poêle. Faire dorer sur toutes les faces.\n\n3. Ajouter les pommes coupées en petits cubes et les laisser légèrement caraméliser avec le poulet.\n\n4. Saupoudrer de curry et de curcuma, bien mélanger pour enrober les ingrédients.\n\n5. Verser le lait de coco, saler, poivrer, et laisser mijoter à feu doux pendant 10-15 minutes.\n\n6. Servir chaud, parsemé de coriandre fraîche, accompagné de riz basmati",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+  },
+  {
+    "id": "keep-4a8ed9cf3dac0bd7af84",
+    "title": "Rougail saucisse",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-b4735584f2fe5ad63627",
+        "group": "",
+        "quantity": "8",
+        "unit": "",
+        "name": "saucisses fumées",
+        "detail": ""
+      },
+      {
+        "id": "keep-e6b3c6852153829e8fca",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "grosses boîtes de tomates pelées",
+        "detail": ""
+      },
+      {
+        "id": "keep-7549b647bd1edd84c948",
+        "group": "",
+        "quantity": "8",
+        "unit": "",
+        "name": "oignons",
+        "detail": ""
+      },
+      {
+        "id": "keep-e168a3ee39b917474c54",
+        "group": "",
+        "quantity": "8",
+        "unit": "",
+        "name": "gousses d'ail",
+        "detail": ""
+      },
+      {
+        "id": "keep-b21decd886f0d850c25e",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Épices massala",
+        "detail": ""
+      },
+      {
+        "id": "keep-45bd6a28ac9e541d2139",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Épices Colombo",
+        "detail": ""
+      },
+      {
+        "id": "keep-ec1a4d140989244026b5",
+        "group": "",
+        "quantity": "4",
+        "unit": "cuillères à soupe",
+        "name": "concentré de tomates",
+        "detail": ""
+      },
+      {
+        "id": "keep-c5dc0a12b72825f26b36",
+        "group": "",
+        "quantity": "3",
+        "unit": "cuillères à soupe",
+        "name": "huile d'olive",
+        "detail": ""
+      },
+      {
+        "id": "keep-742a9f7c62fbf8fffe97",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel et poivre au goût",
+        "detail": ""
+      }
+    ],
+    "steps": [],
+    "updatedAt": "2025-12-29T10:10:51.901Z",
+    "originalText": "8 saucisses fumées\n2 grosses boîtes de tomates pelées\n8 oignons\n8 gousses d'ail\nÉpices massala \nÉpices Colombo \n4 cuillères à soupe de concentré de tomates\n3 cuillères à soupe d'huile d'olive\nSel et poivre au goût",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nLa note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner."
+  },
+  {
+    "id": "keep-29c52d3c6e960330e5db",
+    "title": "Saucisses au chou",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-1cc4d4de1e7b9827a2ce",
+        "group": "",
+        "quantity": "700–800",
+        "unit": "g",
+        "name": "chou blanc (environ ½ chou moyen), émincé",
+        "detail": ""
+      },
+      {
+        "id": "keep-fa613b7d0c8cd3679ef0",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "grosses carottes (200–250 g), en rondelles de 4–5 mm",
+        "detail": ""
+      },
+      {
+        "id": "keep-cb0f74c7e9684b1bced4",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "saucisses de Montbéliard (environ 250–300 g)",
+        "detail": ""
+      },
+      {
+        "id": "keep-71277e6edd0f0fcedd62",
+        "group": "",
+        "quantity": "150",
+        "unit": "g",
+        "name": "lardons",
+        "detail": ""
+      },
+      {
+        "id": "keep-f5a70eb55302c3aa40ee",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": ""
+      },
+      {
+        "id": "keep-b283b9328620529df082",
+        "group": "",
+        "quantity": "200",
+        "unit": "ml",
+        "name": "bouillon de volaille ou de légumes",
+        "detail": ""
+      },
+      {
+        "id": "keep-652f098a963d424ebc4c",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde",
+        "detail": ""
+      },
+      {
+        "id": "keep-35c03e95a17c636e47bc",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "feuille de laurier + un peu de thym",
+        "detail": ""
+      },
+      {
+        "id": "keep-66d274b71080d2b34d17",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Poivre",
+        "detail": ""
+      },
+      {
+        "id": "keep-511befa5782b6098651d",
+        "group": "",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "vinaigre de cidre à la fin Facultatif",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-ba63636b93ea95ecf7da",
+        "group": "",
+        "title": "Lardons — 3 à 4 min",
+        "text": "Dans une cocotte assez grande, fais revenir les lardons sans matière grasse, feu moyen-vif, jusqu’à ce qu’ils commencent à colorer.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-8dc76d69e8c20b7ba60b",
+        "group": "",
+        "title": "Oignon — 3 min",
+        "text": "Ajoute l’oignon émincé aux lardons et poursuis 3 minutes à feu moyen.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-6bcff8c06183bdff26af",
+        "group": "",
+        "title": "Carottes — 3 min",
+        "text": "Ajoute les rondelles de carottes et fais-les revenir 3 minutes.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-194a4f1302173935724b",
+        "group": "",
+        "title": "Chou — 7 à 10 min",
+        "text": "Ajoute le chou émincé, éventuellement en 2 ou 3 fois si ta cocotte est pleine. Mélange et laisse-le tomber 7 à 10 minutes à feu moyen, sans couvrir. Il doit perdre pas mal de volume.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-e00c601acaa830c112fc",
+        "group": "",
+        "title": "Bouillon + saucisses — 25 à 30 min",
+        "text": "Dilue la moutarde dans 200 ml de bouillon, puis verse dans la cocotte. Ajoute thym, laurier et poivre.\nLe liquide doit seulement faire un fond de 1–2 cm dans la cocotte. Il ne doit absolument pas recouvrir le chou.\nPose les Montbéliard entières sur le chou. Couvre et laisse mijoter 25 à 30 minutes à feu doux, avec un léger frémissement.\nÀ mi-cuisson, mélange le chou et retourne les saucisses. Si le fond paraît complètement sec, ajoute seulement 50 ml d’eau ou de bouillon.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-9a3b4099ba9b7db444de",
+        "group": "",
+        "title": "Finition — 5 min",
+        "text": "Sors les saucisses, coupe-les en rondelles épaisses, remets-les dans le chou et laisse cuire 5 minutes sans couvercle. Ça permet aussi de faire évaporer un éventuel excès de liquide.\nCompte donc environ 45–50 minutes de cuisson au total.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-10-05T10:08:00.946Z",
+    "originalText": "Quantités\n700–800 g de chou blanc (environ ½ chou moyen), émincé\n2 grosses carottes (200–250 g), en rondelles de 4–5 mm\n2 saucisses de Montbéliard (environ 250–300 g)\n150 g de lardons\n1 oignon\n200 ml de bouillon de volaille ou de légumes\n1 c. à soupe de moutarde\n1 feuille de laurier + un peu de thym\nPoivre\nFacultatif : 1 c. à café de vinaigre de cidre à la fin\n\nCuisson, étape par étape\n1. Lardons — 3 à 4 min\nDans une cocotte assez grande, fais revenir les lardons sans matière grasse, feu moyen-vif, jusqu’à ce qu’ils commencent à colorer.\n\n2. Oignon — 3 min\nAjoute l’oignon émincé aux lardons et poursuis 3 minutes à feu moyen.\n\n3. Carottes — 3 min\nAjoute les rondelles de carottes et fais-les revenir 3 minutes.\n\n4. Chou — 7 à 10 min\nAjoute le chou émincé, éventuellement en 2 ou 3 fois si ta cocotte est pleine. Mélange et laisse-le tomber 7 à 10 minutes à feu moyen, sans couvrir. Il doit perdre pas mal de volume.\n\n5. Bouillon + saucisses — 25 à 30 min\nDilue la moutarde dans 200 ml de bouillon, puis verse dans la cocotte. Ajoute thym, laurier et poivre.\n👉 Le liquide doit seulement faire un fond de 1–2 cm dans la cocotte. Il ne doit absolument pas recouvrir le chou.\n\nPose les Montbéliard entières sur le chou. Couvre et laisse mijoter 25 à 30 minutes à feu doux, avec un léger frémissement.\n\nÀ mi-cuisson, mélange le chou et retourne les saucisses. Si le fond paraît complètement sec, ajoute seulement 50 ml d’eau ou de bouillon.\n\n6. Finition — 5 min\nSors les saucisses, coupe-les en rondelles épaisses, remets-les dans le chou et laisse cuire 5 minutes sans couvercle. Ça permet aussi de faire évaporer un éventuel excès de liquide.\n\nCompte donc environ 45–50 minutes de cuisson au total.",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+  },
+  {
+    "id": "keep-19726221917a27f9a0cb",
+    "title": "Tacos crevettes",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-247643dc9604b1edc5e1",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "guacamole",
+        "detail": ""
+      },
+      {
+        "id": "keep-3caf964716f37a5dfe8a",
+        "group": "",
+        "quantity": "1",
+        "unit": "kg",
+        "name": "crevette",
+        "detail": ""
+      },
+      {
+        "id": "keep-0202c0ac9eb1e1767e9e",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "mangues",
+        "detail": ""
+      },
+      {
+        "id": "keep-683ec8125a03123275d7",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "pêches",
+        "detail": ""
+      },
+      {
+        "id": "keep-a6fbcfca9e270055ba29",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "citrons",
+        "detail": ""
+      },
+      {
+        "id": "keep-135f95a9a17a7e198576",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "Coriandre",
+        "detail": ""
+      },
+      {
+        "id": "keep-851b15fc4b5302433aea",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "poivrons",
+        "detail": ""
+      },
+      {
+        "id": "keep-8f24d6774575bf36d007",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Jalapenios",
+        "detail": ""
+      },
+      {
+        "id": "keep-c3fcf184a43baf5007ba",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "oignons",
+        "detail": ""
+      },
+      {
+        "id": "keep-12c0a15662472321be83",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "ail",
+        "detail": ""
+      }
+    ],
+    "steps": [],
+    "updatedAt": "2026-08-09T05:51:27.988Z",
+    "originalText": "2 guacamole \n1kg crevette\n2 mangues\n4 pêches\n3 citrons\n2 Coriandre\n2 poivrons \nJalapenios \n4 oignons \n1 ail",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nLa note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner."
+  },
+  {
+    "id": "keep-c3b7a86106486d6ef413",
+    "title": "tchoutchouka Version élaborée de la tchakchouka pour 6 personnes avec des merguez.",
+    "category": "Plat principal",
+    "servings": 6,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-17dfc0ffd22c547c17f2",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "grosses boîtes de tomates pelées",
+        "detail": ""
+      },
+      {
+        "id": "keep-792233dcdd407af22d23",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "boîtes de tomates arabiata",
+        "detail": ""
+      },
+      {
+        "id": "keep-67583c8d2639d2536114",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "poivrons rouges, coupés en dés",
+        "detail": ""
+      },
+      {
+        "id": "keep-cc3b7fe60b7fc8f20968",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "oignons hachés",
+        "detail": ""
+      },
+      {
+        "id": "keep-900389210ef8e83dbafa",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "gousses d'ail, hachées",
+        "detail": ""
+      },
+      {
+        "id": "keep-b541817aad4cdfdd8af8",
+        "group": "",
+        "quantity": "3",
+        "unit": "cuillères à soupe",
+        "name": "huile d'olive",
+        "detail": ""
+      },
+      {
+        "id": "keep-e9db94f35009c9591e04",
+        "group": "",
+        "quantity": "2",
+        "unit": "cuillères à soupe",
+        "name": "cumin",
+        "detail": ""
+      },
+      {
+        "id": "keep-564005d5d59225bc02b9",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel et poivre, au goût",
+        "detail": ""
+      },
+      {
+        "id": "keep-e03b1f9e4e601d2a261f",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pincée de paprika",
+        "detail": ""
+      },
+      {
+        "id": "keep-488d76fb3a5016ed30a0",
+        "group": "",
+        "quantity": "6",
+        "unit": "",
+        "name": "œufs",
+        "detail": ""
+      },
+      {
+        "id": "keep-5a979c74c996b1b9d97b",
+        "group": "",
+        "quantity": "6",
+        "unit": "",
+        "name": "merguez",
+        "detail": ""
+      },
+      {
+        "id": "keep-fa85ec5e82a38f22b866",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Coriandre fraîche, hachée, pour servir (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-2ee0cb4b9e70b7aa628a",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Huile d'olive",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-68f8767ebe87c4e96eac",
+        "group": "",
+        "title": "Préparation",
+        "text": "Dans la même poêle, ajouter l'huile d'olive et faire revenir l'oignon, l'ail, les tomates, les poivrons, le cumin, le sel, le poivre et le paprika.\nDans une poêle à feu moyen-élevé, faire cuire les merguez jusqu'à ce qu'elles soient bien dorées. Réserver.\nFaire cuire pendant environ 10 minutes ou jusqu'à ce que les légumes soient tendres.\nCasser les œufs sur les légumes et couvrir la poêle.\nCuire jusqu'à ce que les œufs soient cuits à votre convenance.\nAjouter les merguez aux légumes et bien mélanger.\nServir chaud avec de la coriandre fraîche hachée sur le dessus (facultatif).",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-08-09T06:00:39.747Z",
+    "originalText": "2 grosses boîtes de tomates pelées \n2 boîtes de tomates arabiata \n3 poivrons rouges, coupés en dés\n4 oignons hachés\n4 gousses d'ail, hachées\n3 cuillères à soupe d'huile d'olive\n2 cuillères à soupe de cumin\nSel et poivre, au goût\n1 pincée de paprika\n6 œufs\n6 merguez\nCoriandre fraîche, hachée, pour servir (facultatif)\nHuile d'olive\nInstructions:\nDans la même poêle, ajouter l'huile d'olive et faire revenir l'oignon, l'ail, les tomates, les poivrons, le cumin, le sel, le poivre et le paprika.\nDans une poêle à feu moyen-élevé, faire cuire les merguez jusqu'à ce qu'elles soient bien dorées. Réserver.\nFaire cuire pendant environ 10 minutes ou jusqu'à ce que les légumes soient tendres.\nCasser les œufs sur les légumes et couvrir la poêle.\nCuire jusqu'à ce que les œufs soient cuits à votre convenance.\nAjouter les merguez aux légumes et bien mélanger.\nServir chaud avec de la coriandre fraîche hachée sur le dessus (facultatif).",
+    "importWarning": ""
+  },
+  {
+    "id": "keep-f79b9ae58f9cdfd76afd",
+    "title": "Tiramisu",
+    "category": "Dessert",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-f71b1d6869af62cf1cdb",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "gros œufs, séparés",
+        "detail": ""
+      },
+      {
+        "id": "keep-2e61393bb5dedc1ac0e8",
+        "group": "",
+        "quantity": "1",
+        "unit": "cuillère à café",
+        "name": "extrait de vanille",
+        "detail": ""
+      },
+      {
+        "id": "keep-22099d66a79d7db5ab07",
+        "group": "",
+        "quantity": "500",
+        "unit": "g",
+        "name": "mascarpone",
+        "detail": ""
+      },
+      {
+        "id": "keep-bef71ddfa9fec48b00c3",
+        "group": "",
+        "quantity": "200",
+        "unit": "ml",
+        "name": "café fort refroidi (idéalement expresso)",
+        "detail": ""
+      },
+      {
+        "id": "keep-1f8c8924f52fb983f216",
+        "group": "",
+        "quantity": "2",
+        "unit": "cuillères à soupe",
+        "name": "amaretto, de marsala ou de rhum (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-a9a0fc76bc4a70879b46",
+        "group": "",
+        "quantity": "24 à 30",
+        "unit": "",
+        "name": "biscuits à la cuillère (savoiardi ou boudoirs)",
+        "detail": ""
+      },
+      {
+        "id": "keep-d664b6f40fb359771e97",
+        "group": "",
+        "quantity": "30",
+        "unit": "g",
+        "name": "cacao en poudre non sucré",
+        "detail": ""
+      }
+    ],
+    "steps": [],
+    "updatedAt": "2026-08-09T06:00:39.740Z",
+    "originalText": "4 gros œufs, séparés\n1 cuillère à café d'extrait de vanille\n500 g de mascarpone\n200 ml de café fort refroidi (idéalement expresso)\n2 cuillères à soupe d'amaretto, de marsala ou de rhum (facultatif)\n24 à 30 biscuits à la cuillère (savoiardi ou boudoirs)\n30 g de cacao en poudre non sucré",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nLa note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner.\nNote partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+  },
+  {
+    "id": "keep-7f7f7938372659d6405d",
+    "title": "Tiramisu — autre fiche",
+    "category": "Dessert",
+    "servings": null,
+    "prep": "25 min – Repos au frais : 4 h minimum",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-55e06fedad9d2db3a840",
+        "group": "",
+        "quantity": "4",
+        "unit": "",
+        "name": "Oeufs frais (gros)",
+        "detail": ""
+      },
+      {
+        "id": "keep-11acfd91d6ab2cec8ac8",
+        "group": "",
+        "quantity": "100",
+        "unit": "g",
+        "name": "Sucre en poudre",
+        "detail": ""
+      },
+      {
+        "id": "keep-209e4d3ab88956689922",
+        "group": "",
+        "quantity": "500",
+        "unit": "g",
+        "name": "Mascarpone",
+        "detail": ""
+      },
+      {
+        "id": "keep-25609fe44b0d6abb91e9",
+        "group": "",
+        "quantity": "24",
+        "unit": "",
+        "name": "environ Biscuits à la cuillère",
+        "detail": ""
+      },
+      {
+        "id": "keep-818855e048dcb63823d4",
+        "group": "",
+        "quantity": "250",
+        "unit": "ml",
+        "name": "(encore chaud de préférence) Café fort (non sucré)",
+        "detail": ""
+      },
+      {
+        "id": "keep-cf48f4c54018d8b84990",
+        "group": "",
+        "quantity": "2 à 3",
+        "unit": "cuillères à soupe",
+        "name": "Cacao en poudre non sucré",
+        "detail": ""
+      },
+      {
+        "id": "keep-f4fc6a30f2be4af57665",
+        "group": "",
+        "quantity": "2 à 3",
+        "unit": "cuillères à soupe",
+        "name": "(facultatif) (option) Amaretto ou Marsala",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-a3a07dfc7018799f8647",
+        "group": "",
+        "title": "Préparer le café",
+        "text": "Fais couler un café bien fort (expresso ou filtre).\nVerse-le dans une assiette creuse. Ajoute l’alcool si tu choisis d’en mettre.\nLaisse refroidir",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-449d3b7cece819140442",
+        "group": "",
+        "title": "Préparer la crème mascarpone",
+        "text": "Sépare les blancs des jaunes d’œufs.\nDans un saladier, fouette les jaunes avec le sucre jusqu’à ce que le mélange blanchisse.\nAjoute le mascarpone petit à petit en fouettant pour obtenir une crème lisse.\nMonte les blancs en neige ferme avec une pincée de sel.\nIncorpore-les délicatement à la crème au mascarpone avec une spatule (mouvement circulaire pour ne pas les casser).",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2025-07-14T07:09:21.475Z",
+    "originalText": "📝 Fiche des ingrédients (pour 6 à 8 personnes)\nOeufs frais (gros)\t4\nSucre en poudre\t100 g\nMascarpone\t500 g\nBiscuits à la cuillère\t24 environ\nCafé fort (non sucré)\t250 ml (encore chaud de préférence)\nCacao en poudre non sucré\t2 à 3 cuillères à soupe\n(option) Amaretto ou Marsala\t2 à 3 cuillères à soupe (facultatif)\n🍴 Fiche de recette – Étapes à suivre\n⏱️ Préparation : 25 min – Repos au frais : 4 h minimum\n1. Préparer le café\nFais couler un café bien fort (expresso ou filtre).\nVerse-le dans une assiette creuse. Ajoute l’alcool si tu choisis d’en mettre.\nLaisse refroidir\n2. Préparer la crème mascarpone\nSépare les blancs des jaunes d’œufs.\nDans un saladier, fouette les jaunes avec le sucre jusqu’à ce que le mélange blanchisse.\nAjoute le mascarpone petit à petit en fouettant pour obtenir une crème lisse.\nMonte les blancs en neige ferme avec une pincée de sel.\nIncorpore-les délicatement à la crème au mascarpone avec une spatule (mouvement circulaire pour ne pas les casser).",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nNote partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+  },
+  {
+    "id": "keep-8473d26882d3300fbcb3",
+    "title": "Tarte normande aux pommes, crème et amandes",
+    "category": "Dessert",
+    "servings": null,
+    "prep": "20 minutes",
+    "cook": "40 à 45 minutes",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "Option moins sucrée : remplacer 30 g des 70 g de sucre par la quantité de Canderel correspondant à 30 g de sucre. Conserver ainsi 40 g de sucre classique.\nSecrets de réussite\n- Utiliser des pommes légèrement acidulées pour équilibrer la douceur de la crème.\n- Préférer une crème entière pour une garniture fondante.\n- Ne pas couper les pommes trop finement.\n- Ne pas trop fouetter l'appareil pour éviter d'incorporer trop d'air.\n- Laisser reposer la tarte après cuisson pour que la crème se stabilise.\nRésultat : une tarte normande généreuse, avec des pommes fondantes, une crème moelleuse aux amandes et une pâte délicatement croustillante.\nConservation : 2 à 3 jours au réfrigérateur, bien couverte.",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-d2cb7a15cd78b18dd680",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pâte sablée ou brisée pur beurre",
+        "detail": ""
+      },
+      {
+        "id": "keep-ddd5b199d85b1e8bb381",
+        "group": "",
+        "quantity": "5",
+        "unit": "",
+        "name": "pommes (Golden, Boskoop ou Reine des reinettes)",
+        "detail": ""
+      },
+      {
+        "id": "keep-bf70a1ef44b6e1caed09",
+        "group": "",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": ""
+      },
+      {
+        "id": "keep-a3c01835f74d8e4b1e4e",
+        "group": "",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "crème liquide entière (30 % MG)",
+        "detail": ""
+      },
+      {
+        "id": "keep-d7f923e89569f7146bd6",
+        "group": "",
+        "quantity": "70",
+        "unit": "g",
+        "name": "sucre en poudre",
+        "detail": ""
+      },
+      {
+        "id": "keep-ade4546ea83bf06e122d",
+        "group": "",
+        "quantity": "100",
+        "unit": "g",
+        "name": "poudre d'amandes",
+        "detail": ""
+      },
+      {
+        "id": "keep-c6ddfd92ac8da0108905",
+        "group": "",
+        "quantity": "1",
+        "unit": "cuillère à café",
+        "name": "extrait de vanille ou les graines d'une demi-gousse",
+        "detail": ""
+      },
+      {
+        "id": "keep-c4ba2f7a086438311e70",
+        "group": "",
+        "quantity": "1 à 2",
+        "unit": "cuillères à soupe",
+        "name": "Calvados (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-88f8b0a0f279d27fe433",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pincée de sel",
+        "detail": ""
+      },
+      {
+        "id": "keep-637a3340b733d85564b5",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Un peu de beurre pour le moule si nécessaire",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-4449a26ada286cce1016",
+        "group": "",
+        "title": "Préchauffer le four",
+        "text": "Préchauffer le four à 180 °C en chaleur traditionnelle (voûte et sole).",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-148162b08663d1daf7bb",
+        "group": "",
+        "title": "Préparer la pâte",
+        "text": "Dérouler la pâte dans un moule à tarte.\nBien appliquer la pâte sur les bords.\nPiquer légèrement le fond avec une fourchette.\nRéserver au réfrigérateur pendant la préparation de la garniture.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-b43807966bae52af82f3",
+        "group": "",
+        "title": "Préparer les pommes",
+        "text": "Éplucher les pommes.\nRetirer les trognons et les pépins.\nCouper les pommes en quartiers puis en lamelles épaisses d'environ 5 à 8 mm.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-4d9a7265614d3ef7e23e",
+        "group": "",
+        "title": "Préparer la crème normande",
+        "text": "Dans un saladier, casser les 3 œufs.\nAjouter le sucre et fouetter jusqu'à obtenir un mélange homogène.\nIncorporer la poudre d'amandes.\nAjouter progressivement la crème liquide entière.\nParfumer avec la vanille et éventuellement le Calvados.\nAjouter une pincée de sel.\nMélanger jusqu'à obtenir une crème homogène.\nSi du Canderel est utilisé, l'incorporer à cette étape en suivant les indications de cuisson du fabricant.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-d995eff435d97eed2436",
+        "group": "",
+        "title": "Garnir la tarte",
+        "text": "Disposer harmonieusement les lamelles de pommes sur le fond de tarte.\nLes faire se chevaucher légèrement pour obtenir une belle rosace.\nVerser doucement la crème aux amandes entre les pommes.\nÉviter de remplir jusqu'au bord pour prévenir les débordements.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-7c5a2ac4ba412461b041",
+        "group": "",
+        "title": "Cuisson",
+        "text": "Enfourner à 180 °C pendant 40 à 45 minutes, sur une grille placée dans la partie basse du four.\nLa tarte doit être bien dorée.\nLa crème doit être prise au centre et les pommes doivent être tendres.\nSi la surface colore trop rapidement, couvrir légèrement d'une feuille de papier aluminium en fin de cuisson.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-3758da138d9ad7b694fe",
+        "group": "",
+        "title": "Repos et dégustation",
+        "text": "Sortir la tarte du four.\nLaisser tiédir au moins 20 à 30 minutes avant de la découper.\nServir tiède ou à température ambiante.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-11-03T10:23:43.489Z",
+    "originalText": "Pour 6 à 8 personnes\nMoule : 26 à 28 cm\nPréparation : 20 minutes\nCuisson : 40 à 45 minutes\nFour : 180 °C, chaleur traditionnelle\n\nIngrédients\n\n- 1 pâte sablée ou brisée pur beurre\n- 5 pommes (Golden, Boskoop ou Reine des reinettes)\n- 3 œufs\n- 20 cl de crème liquide entière (30 % MG)\n- 70 g de sucre en poudre\n- 100 g de poudre d'amandes\n- 1 cuillère à café d'extrait de vanille ou les graines d'une demi-gousse\n- 1 à 2 cuillères à soupe de Calvados (facultatif)\n- 1 pincée de sel\n- Un peu de beurre pour le moule si nécessaire\n\nOption moins sucrée : remplacer 30 g des 70 g de sucre par la quantité de Canderel correspondant à 30 g de sucre. Conserver ainsi 40 g de sucre classique.\n\nPréparation\n\n1. Préchauffer le four\n\nPréchauffer le four à 180 °C en chaleur traditionnelle (voûte et sole).\n\n2. Préparer la pâte\n\nDérouler la pâte dans un moule à tarte.\n\nBien appliquer la pâte sur les bords.\n\nPiquer légèrement le fond avec une fourchette.\n\nRéserver au réfrigérateur pendant la préparation de la garniture.\n\n3. Préparer les pommes\n\nÉplucher les pommes.\n\nRetirer les trognons et les pépins.\n\nCouper les pommes en quartiers puis en lamelles épaisses d'environ 5 à 8 mm.\n\n4. Préparer la crème normande\n\nDans un saladier, casser les 3 œufs.\n\nAjouter le sucre et fouetter jusqu'à obtenir un mélange homogène.\n\nIncorporer la poudre d'amandes.\n\nAjouter progressivement la crème liquide entière.\n\nParfumer avec la vanille et éventuellement le Calvados.\n\nAjouter une pincée de sel.\n\nMélanger jusqu'à obtenir une crème homogène.\n\nSi du Canderel est utilisé, l'incorporer à cette étape en suivant les indications de cuisson du fabricant.\n\n5. Garnir la tarte\n\nDisposer harmonieusement les lamelles de pommes sur le fond de tarte.\n\nLes faire se chevaucher légèrement pour obtenir une belle rosace.\n\nVerser doucement la crème aux amandes entre les pommes.\n\nÉviter de remplir jusqu'au bord pour prévenir les débordements.\n\n6. Cuisson\n\nEnfourner à 180 °C pendant 40 à 45 minutes, sur une grille placée dans la partie basse du four.\n\nLa tarte doit être bien dorée.\n\nLa crème doit être prise au centre et les pommes doivent être tendres.\n\nSi la surface colore trop rapidement, couvrir légèrement d'une feuille de papier aluminium en fin de cuisson.\n\n7. Repos et dégustation\n\nSortir la tarte du four.\n\nLaisser tiédir au moins 20 à 30 minutes avant de la découper.\n\nServir tiède ou à température ambiante.\n\nSecrets de réussite\n\n- Utiliser des pommes légèrement acidulées pour équilibrer la douceur de la crème.\n- Préférer une crème entière pour une garniture fondante.\n- Ne pas couper les pommes trop finement.\n- Ne pas trop fouetter l'appareil pour éviter d'incorporer trop d'air.\n- Laisser reposer la tarte après cuisson pour que la crème se stabilise.\n\nRésultat : une tarte normande généreuse, avec des pommes fondantes, une crème moelleuse aux amandes et une pâte délicatement croustillante.\n\nConservation : 2 à 3 jours au réfrigérateur, bien couverte.",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.\nRecette indiquée pour 6 à 8 personnes : choisir une référence avant de recalculer."
+  },
+  {
+    "id": "keep-cd6eaef91ef4ba828b33",
+    "title": "Riz au lait ultra-fondant et crémeux à la vanille",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "10 minutes",
+    "cook": "45 à 60 minutes",
+    "rest": "20 minutes minimum",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "Secrets de réussite\n- Ne jamais rincer le riz : son amidon contribue à l'onctuosité.\n- Utiliser du lait entier et de la crème à 30 %.\n- Maintenir une cuisson très douce.\n- Remuer régulièrement, surtout en fin de cuisson.\n- Arrêter la cuisson lorsque le riz est tendre, mais que la préparation paraît encore un peu liquide.\n- Ajouter un peu de lait avant de servir si le riz a trop épaissi.\nRésultat : un riz au lait particulièrement fondant, onctueux, généreusement vanillé, avec une texture proche d'une crème dessert.\nConservation : 2 à 3 jours au réfrigérateur dans un récipient fermé, après refroidissement rapide.",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-33b961a7421555595673",
+        "group": "",
+        "quantity": "190",
+        "unit": "g",
+        "name": "riz rond spécial dessert",
+        "detail": ""
+      },
+      {
+        "id": "keep-9cfaa9b02af7de66acde",
+        "group": "",
+        "quantity": "1,6",
+        "unit": "litre",
+        "name": "lait entier",
+        "detail": ""
+      },
+      {
+        "id": "keep-b09bf891972b132c5202",
+        "group": "",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "crème liquide entière (30 % MG)",
+        "detail": ""
+      },
+      {
+        "id": "keep-e1693ac5f6071a10e484",
+        "group": "",
+        "quantity": "40",
+        "unit": "g",
+        "name": "sucre en poudre",
+        "detail": ""
+      },
+      {
+        "id": "keep-c831a9f7615d95921b1e",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Canderel en poudre (équivalent de 53 g de sucre, selon les indications du paquet)",
+        "detail": ""
+      },
+      {
+        "id": "keep-9cb6195cd234c75060c8",
+        "group": "",
+        "quantity": "1 à 2",
+        "unit": "",
+        "name": "gousses de vanille",
+        "detail": ""
+      },
+      {
+        "id": "keep-da1623640611cbf50e73",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pincée de sel",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-8a198dfb067e55e5d023",
+        "group": "",
+        "title": "Préparer le lait vanillé",
+        "text": "Verser le lait entier et la crème liquide dans une grande casserole à fond épais.\nFendre les gousses de vanille, récupérer les graines et ajouter le tout au lait.\nChauffer doucement pendant 5 minutes pour infuser la vanille.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-a1f1a2b7f16b31539481",
+        "group": "",
+        "title": "Ajouter le riz",
+        "text": "Verser le riz rond directement dans le lait chaud, sans le rincer, afin de conserver son amidon.\nAjouter les 40 g de sucre et la pincée de sel.\nMélanger délicatement.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-792bdf5bc0ff3a466ce9",
+        "group": "",
+        "title": "Cuisson lente",
+        "text": "Laisser cuire à feu très doux pendant 45 à 60 minutes, sans couvercle.\nLe mélange doit frémir très légèrement, sans bouillir fortement.\nRemuer régulièrement avec une spatule pour éviter que le riz accroche au fond.\nLe riz doit devenir extrêmement tendre et la préparation doit rester assez liquide.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-0141cfc6a9209e97a5fa",
+        "group": "",
+        "title": "Ajouter le Canderel",
+        "text": "Retirer la casserole du feu.\nAjouter progressivement le Canderel en mélangeant.\nGoûter et ajuster selon les préférences.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-3cf474d8c92de4b3858d",
+        "group": "",
+        "title": "Obtenir une texture ultra-crémeuse",
+        "text": "Laisser reposer 15 à 20 minutes.\nLe riz continue d'absorber le lait pendant le refroidissement.\nSi la préparation devient trop épaisse, ajouter 5 à 10 cl de lait entier chaud et mélanger.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-efc23e6ba290a3cdd620",
+        "group": "",
+        "title": "Dégustation",
+        "text": "Servir tiède ou froid, dans des ramequins.\nPour une dégustation froide, laisser tiédir brièvement puis placer au réfrigérateur.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-11-04T06:58:36.682Z",
+    "originalText": "Pour 8 personnes\nPréparation : 10 minutes\nCuisson : 45 à 60 minutes\nRepos : 20 minutes minimum\n\nIngrédients\n\n- 190 g de riz rond spécial dessert\n- 1,6 litre de lait entier\n- 20 cl de crème liquide entière (30 % MG)\n- 40 g de sucre en poudre\n- Canderel en poudre (équivalent de 53 g de sucre, selon les indications du paquet)\n- 1 à 2 gousses de vanille\n- 1 pincée de sel\n\nPréparation\n\n1. Préparer le lait vanillé\n\nVerser le lait entier et la crème liquide dans une grande casserole à fond épais.\n\nFendre les gousses de vanille, récupérer les graines et ajouter le tout au lait.\n\nChauffer doucement pendant 5 minutes pour infuser la vanille.\n\n2. Ajouter le riz\n\nVerser le riz rond directement dans le lait chaud, sans le rincer, afin de conserver son amidon.\n\nAjouter les 40 g de sucre et la pincée de sel.\n\nMélanger délicatement.\n\n3. Cuisson lente\n\nLaisser cuire à feu très doux pendant 45 à 60 minutes, sans couvercle.\n\nLe mélange doit frémir très légèrement, sans bouillir fortement.\n\nRemuer régulièrement avec une spatule pour éviter que le riz accroche au fond.\n\nLe riz doit devenir extrêmement tendre et la préparation doit rester assez liquide.\n\n4. Ajouter le Canderel\n\nRetirer la casserole du feu.\n\nAjouter progressivement le Canderel en mélangeant.\n\nGoûter et ajuster selon les préférences.\n\n5. Obtenir une texture ultra-crémeuse\n\nLaisser reposer 15 à 20 minutes.\n\nLe riz continue d'absorber le lait pendant le refroidissement.\n\nSi la préparation devient trop épaisse, ajouter 5 à 10 cl de lait entier chaud et mélanger.\n\n6. Dégustation\n\nServir tiède ou froid, dans des ramequins.\n\nPour une dégustation froide, laisser tiédir brièvement puis placer au réfrigérateur.\n\nSecrets de réussite\n\n- Ne jamais rincer le riz : son amidon contribue à l'onctuosité.\n- Utiliser du lait entier et de la crème à 30 %.\n- Maintenir une cuisson très douce.\n- Remuer régulièrement, surtout en fin de cuisson.\n- Arrêter la cuisson lorsque le riz est tendre, mais que la préparation paraît encore un peu liquide.\n- Ajouter un peu de lait avant de servir si le riz a trop épaissi.\n\nRésultat : un riz au lait particulièrement fondant, onctueux, généreusement vanillé, avec une texture proche d'une crème dessert.\n\nConservation : 2 à 3 jours au réfrigérateur dans un récipient fermé, après refroidissement rapide.",
+    "importWarning": ""
+  },
+  {
+    "id": "keep-8bfa98ad11d981e7c08d",
+    "title": "Wok asiatique aux crevettes et légumes croquants",
+    "category": "Plat principal",
+    "servings": null,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "Astuces\n- Pak-choï : les tiges blanches restent légèrement croquantes, tandis que les feuilles vertes deviennent tendres, comme des épinards.",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-1d071c4ee6c6be35633d",
+        "group": "",
+        "quantity": "500",
+        "unit": "g",
+        "name": "(poids décortiqué) Crevettes surgelées",
+        "detail": ""
+      },
+      {
+        "id": "keep-3fcc3b3ccf4642d61e86",
+        "group": "",
+        "quantity": "2 à 3",
+        "unit": "",
+        "name": "pièces (environ 400 g) Pak-choï",
+        "detail": ""
+      },
+      {
+        "id": "keep-57309f82f03a67cb0687",
+        "group": "",
+        "quantity": "200",
+        "unit": "g",
+        "name": "Pousses de haricots mungo",
+        "detail": ""
+      },
+      {
+        "id": "keep-30eedfd54ba0adf8f6e0",
+        "group": "",
+        "quantity": "150 à 200",
+        "unit": "g",
+        "name": "Mini-épis de maïs",
+        "detail": ""
+      },
+      {
+        "id": "keep-afebd047a8319f24d8f5",
+        "group": "",
+        "quantity": "250",
+        "unit": "g",
+        "name": "champignons de Paris frais",
+        "detail": ""
+      },
+      {
+        "id": "keep-9ec85a5623cb3d013659",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "brocoli (environ 350 g)",
+        "detail": ""
+      },
+      {
+        "id": "keep-b70b9a45cac0a0c18366",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "carottes",
+        "detail": ""
+      },
+      {
+        "id": "keep-46fc7c6b12a998657b8c",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "poivron rouge",
+        "detail": ""
+      },
+      {
+        "id": "keep-a8a9d402a68a5a32457c",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "gros oignon",
+        "detail": ""
+      },
+      {
+        "id": "keep-b6feac44527625d97de7",
+        "group": "",
+        "quantity": "2 à 3",
+        "unit": "",
+        "name": "gousses d'ail",
+        "detail": ""
+      },
+      {
+        "id": "keep-83110643b863298775ae",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "morceau de gingembre frais (3 cm)",
+        "detail": ""
+      },
+      {
+        "id": "keep-9feb3a1c1c0d2e8a23b9",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Sauce soja réduite en sel",
+        "detail": ""
+      },
+      {
+        "id": "keep-a5742a416d006564e454",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron vert (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-1c144ed7f19ba63e10e9",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Huile de sésame ou de colza",
+        "detail": ""
+      },
+      {
+        "id": "keep-c201800ee25dc2470b22",
+        "group": "Pour la sauce",
+        "quantity": "4",
+        "unit": "cuillères à soupe",
+        "name": "sauce soja",
+        "detail": ""
+      },
+      {
+        "id": "keep-87e8678d636f3aee9bc7",
+        "group": "Pour la sauce",
+        "quantity": "100",
+        "unit": "ml",
+        "name": "eau",
+        "detail": ""
+      },
+      {
+        "id": "keep-a641093e3966ba2d7f86",
+        "group": "Pour la sauce",
+        "quantity": "1",
+        "unit": "cuillère à soupe",
+        "name": "jus de citron vert",
+        "detail": ""
+      },
+      {
+        "id": "keep-42d7c05232876ab67a91",
+        "group": "Pour la sauce",
+        "quantity": "1",
+        "unit": "cuillère à café",
+        "name": "miel (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-30c095a2e6f68bc0e3b5",
+        "group": "Pour la sauce",
+        "quantity": "1",
+        "unit": "cuillère à café",
+        "name": "Maïzena (facultatif, pour épaissir)",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-f8fe0278745899652ee6",
+        "group": "",
+        "title": "Préparer les crevettes",
+        "text": "- Faire décongeler les crevettes au réfrigérateur, ou rapidement dans un sachet étanche plongé dans l'eau froide.\n- Bien les égoutter et les sécher avec du papier absorbant.\n- Si elles sont déjà cuites, les réserver pour la fin.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-9524c8f7263b0de1d144",
+        "group": "",
+        "title": "Préparer les légumes",
+        "text": "Le pak-choï :\n- Couper légèrement la base pour séparer les feuilles.\n- Bien laver entre les tiges, car de la terre peut s'y cacher.\n- Séparer les parties blanches des parties vertes.\n- Couper les tiges blanches en morceaux de 2 cm.\n- Couper grossièrement les feuilles vertes.\n- Réserver séparément : les tiges cuisent plus longtemps que les feuilles.\n- Brocoli : découper en petits bouquets.\n- Carottes : éplucher et couper en fines lamelles.\n- Poivron : couper en lanières.\n- Champignons : émincer.\n- Oignon : couper en fines lamelles.\n- Ail : hacher.\n- Gingembre : râper.\n- Mini-maïs : couper en deux dans la longueur.\n- Pousses de mungo : rincer et égoutter.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-c629ec2d597e63469dca",
+        "group": "",
+        "title": "Préparer la sauce",
+        "text": "Dans un bol, mélanger la sauce soja, l'eau, le citron vert et éventuellement le miel et la Maïzena.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-56fdbcd3dbc9827dabf3",
+        "group": "",
+        "title": "Cuire les crevettes",
+        "text": "- Faire chauffer le wok avec 1 cuillère à café d'huile.\n- Ajouter les crevettes décongelées.\n- Si elles sont crues : cuire environ 2 minutes par face, jusqu'à ce qu'elles deviennent opaques.\n- Si elles sont déjà cuites : les réchauffer brièvement, sans les faire durcir.\n- Réserver dans une assiette.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-cfbb2efb20fcbb03d30c",
+        "group": "",
+        "title": "Faire sauter les légumes",
+        "text": "Ajouter le reste de l'huile (2 cuillères à café) dans le wok bien chaud.\nPremière étape — 4 minutes\n- Oignon\n- Carottes\n- Brocoli\nRemuer régulièrement. Ajouter un petit fond d'eau si nécessaire pour attendrir le brocoli.\nDeuxième étape — 3 minutes\n- Poivron\n- Champignons\n- Tiges blanches du pak-choï\nFaire sauter en remuant.\nTroisième étape — 2 minutes\n- Mini-maïs\n- Ail\n- Gingembre\nMélanger pour libérer les arômes.\nQuatrième étape — 1 à 2 minutes\n- Feuilles vertes du pak-choï\n- Pousses de mungo\nRemuer jusqu'à ce que les feuilles commencent à tomber, tout en gardant les légumes croquants.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-333441d64a31ae053beb",
+        "group": "",
+        "title": "Terminer le wok",
+        "text": "- Remettre les crevettes dans le wok.\n- Verser la sauce.\n- Mélanger 1 à 2 minutes à feu moyen-vif.\n- La sauce doit enrober les légumes sans les noyer.\n- Goûter avant de saler : la sauce soja apporte déjà beaucoup de sel.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-11-10T20:03:16.825Z",
+    "originalText": "🛒 Liste des courses\n- Crevettes surgelées : 500 g (poids décortiqué)\n- Pak-choï : 2 à 3 pièces (environ 400 g)\n- Pousses de haricots mungo : 200 g\n- Mini-épis de maïs : 150 à 200 g\n- 250 g de champignons de Paris frais\n- 1 brocoli (environ 350 g)\n- 2 carottes\n- 1 poivron rouge\n- 1 gros oignon\n- 2 à 3 gousses d'ail\n- 1 morceau de gingembre frais (3 cm)\n- Sauce soja réduite en sel\n- 1 citron vert (facultatif)\n- Huile de sésame ou de colza\nPour la sauce\n- 4 cuillères à soupe de sauce soja\n- 100 ml d'eau\n- 1 cuillère à soupe de jus de citron vert\n- 1 cuillère à café de miel (facultatif)\n- 1 cuillère à café de Maïzena (facultatif, pour épaissir)\n👨‍🍳 Préparation\n1. Préparer les crevettes\n- Faire décongeler les crevettes au réfrigérateur, ou rapidement dans un sachet étanche plongé dans l'eau froide.\n- Bien les égoutter et les sécher avec du papier absorbant.\n- Si elles sont déjà cuites, les réserver pour la fin.\n2. Préparer les légumes\nLe pak-choï :\n- Couper légèrement la base pour séparer les feuilles.\n- Bien laver entre les tiges, car de la terre peut s'y cacher.\n- Séparer les parties blanches des parties vertes.\n- Couper les tiges blanches en morceaux de 2 cm.\n- Couper grossièrement les feuilles vertes.\n- Réserver séparément : les tiges cuisent plus longtemps que les feuilles.\n- Brocoli : découper en petits bouquets.\n- Carottes : éplucher et couper en fines lamelles.\n- Poivron : couper en lanières.\n- Champignons : émincer.\n- Oignon : couper en fines lamelles.\n- Ail : hacher.\n- Gingembre : râper.\n- Mini-maïs : couper en deux dans la longueur.\n- Pousses de mungo : rincer et égoutter.\n3. Préparer la sauce\nDans un bol, mélanger la sauce soja, l'eau, le citron vert et éventuellement le miel et la Maïzena.\n5. Cuire les crevettes\n- Faire chauffer le wok avec 1 cuillère à café d'huile.\n- Ajouter les crevettes décongelées.\n- Si elles sont crues : cuire environ 2 minutes par face, jusqu'à ce qu'elles deviennent opaques.\n- Si elles sont déjà cuites : les réchauffer brièvement, sans les faire durcir.\n- Réserver dans une assiette.\n6. Faire sauter les légumes\nAjouter le reste de l'huile (2 cuillères à café) dans le wok bien chaud.\nPremière étape — 4 minutes\n- Oignon\n- Carottes\n- Brocoli\nRemuer régulièrement. Ajouter un petit fond d'eau si nécessaire pour attendrir le brocoli.\nDeuxième étape — 3 minutes\n- Poivron\n- Champignons\n- Tiges blanches du pak-choï\nFaire sauter en remuant.\nTroisième étape — 2 minutes\n- Mini-maïs\n- Ail\n- Gingembre\nMélanger pour libérer les arômes.\nQuatrième étape — 1 à 2 minutes\n- Feuilles vertes du pak-choï\n- Pousses de mungo\nRemuer jusqu'à ce que les feuilles commencent à tomber, tout en gardant les légumes croquants.\n7. Terminer le wok\n- Remettre les crevettes dans le wok.\n- Verser la sauce.\n- Mélanger 1 à 2 minutes à feu moyen-vif.\n- La sauce doit enrober les légumes sans les noyer.\n- Goûter avant de saler : la sauce soja apporte déjà beaucoup de sel.\n💡 Astuces\n- Pak-choï : les tiges blanches restent légèrement croquantes, tandis que les feuilles vertes deviennent tendres, comme des épinards.",
+    "importWarning": "Ordre des éléments cochés et décochés rétabli ; numérotation source incomplète.\nNombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+  },
+  {
+    "id": "keep-f103317943a181100592",
+    "title": "Pains au chocolat aux amandes ultra-gourmands",
+    "category": "Dessert",
+    "servings": null,
+    "prep": "30 à 40 minutes",
+    "cook": "18 à 23 minutes",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "LES SECRETS POUR UN RÉSULTAT EXCEPTIONNEL\n1. Utiliser de vrais pains au chocolat pur beurre\nLe feuilletage sera beaucoup plus savoureux et croustillant.\n2. Privilégier des pains au chocolat de la veille\nIls absorbent mieux le sirop et supportent mieux la seconde cuisson.\n3. Ne pas lésiner sur la crème d'amande\nAvec environ 85 g de crème par pain, le résultat sera particulièrement généreux.\n4. Ajouter du chocolat\nLe chocolat supplémentaire apporte un cœur fondant qui contraste avec la crème d'amande.\n5. Bien répartir les amandes effilées\nElles doivent recouvrir presque entièrement la crème déposée sur le dessus.\n6. Ne pas trop imbiber\nUn excès de sirop ramollirait le feuilletage.\n7. Déguster tiède\nC'est le meilleur moment pour profiter du chocolat fondant, de la crème moelleuse et du feuilletage croustillant.\nCONSERVATION\nAprès refroidissement, conserver les pains au chocolat dans une boîte hermétique au réfrigérateur pendant 24 heures maximum.\nPour retrouver leur croustillant :\n- Préchauffer le four à 150 °C.\n- Réchauffer pendant 5 à 8 minutes.\n- Laisser tiédir quelques minutes avant dégustation.\nÉviter le micro-ondes, qui ramollit le feuilletage.\nRÉSULTAT ATTENDU\nDes pains au chocolat bien dodus, avec :\n- Un feuilletage pur beurre croustillant.\n- Un intérieur très généreusement garni de crème d'amande.\n- Un cœur chocolaté fondant.\n- Une épaisse garniture d'amandes dorées.\n- Une fine touche de sucre glace.\nUne véritable gourmandise de boulangerie-pâtisserie, à déguster encore tiède !",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-6346e78cafb1cfbe0c16",
+        "group": "Les pains au chocolat",
+        "quantity": "10",
+        "unit": "",
+        "name": "gros pains au chocolat pur beurre, idéalement de la veille",
+        "detail": ""
+      },
+      {
+        "id": "keep-589671269db9050a0eba",
+        "group": "Les pains au chocolat",
+        "quantity": "150",
+        "unit": "g",
+        "name": "amandes effilées",
+        "detail": ""
+      },
+      {
+        "id": "keep-e30b59248ab61890517d",
+        "group": "Les pains au chocolat",
+        "quantity": "125",
+        "unit": "g",
+        "name": "chocolat noir ou au lait supplémentaire",
+        "detail": ""
+      },
+      {
+        "id": "keep-846a292ae2dd50eb5b4c",
+        "group": "Les pains au chocolat",
+        "quantity": "",
+        "unit": "",
+        "name": "Sucre glace pour la finition",
+        "detail": ""
+      },
+      {
+        "id": "keep-897ae2b9c3e208252a7e",
+        "group": "La crème d'amande généreuse",
+        "quantity": "225",
+        "unit": "g",
+        "name": "poudre d'amandes",
+        "detail": ""
+      },
+      {
+        "id": "keep-f0d72a182384586420f5",
+        "group": "La crème d'amande généreuse",
+        "quantity": "225",
+        "unit": "g",
+        "name": "beurre doux mou",
+        "detail": ""
+      },
+      {
+        "id": "keep-a1c9bae90a86fb8275e7",
+        "group": "La crème d'amande généreuse",
+        "quantity": "190",
+        "unit": "g",
+        "name": "sucre en poudre",
+        "detail": ""
+      },
+      {
+        "id": "keep-5d40549430806aca1fe8",
+        "group": "La crème d'amande généreuse",
+        "quantity": "190",
+        "unit": "g",
+        "name": "œufs battus (environ 4 œufs moyens sans coquille)",
+        "detail": ""
+      },
+      {
+        "id": "keep-e1b6559a3bb2b5cf4f68",
+        "group": "La crème d'amande généreuse",
+        "quantity": "25",
+        "unit": "g",
+        "name": "Maïzena",
+        "detail": ""
+      },
+      {
+        "id": "keep-c6343afd2f2922815b87",
+        "group": "La crème d'amande généreuse",
+        "quantity": "1",
+        "unit": "cuillère à café",
+        "name": "extrait de vanille",
+        "detail": ""
+      },
+      {
+        "id": "keep-55630ca72615b640d53e",
+        "group": "La crème d'amande généreuse",
+        "quantity": "1",
+        "unit": "",
+        "name": "pincée de sel",
+        "detail": ""
+      },
+      {
+        "id": "keep-241a2ef2e5fd64aba5e3",
+        "group": "La crème d'amande généreuse",
+        "quantity": "1",
+        "unit": "cuillère à soupe",
+        "name": "rhum ambré (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-cc266d8bc6c6da8cd7d6",
+        "group": "Le sirop d'imbibage",
+        "quantity": "150",
+        "unit": "ml",
+        "name": "eau",
+        "detail": ""
+      },
+      {
+        "id": "keep-9b05e3a26087afef48bd",
+        "group": "Le sirop d'imbibage",
+        "quantity": "100",
+        "unit": "g",
+        "name": "sucre",
+        "detail": ""
+      },
+      {
+        "id": "keep-72182595925a80957e38",
+        "group": "Le sirop d'imbibage",
+        "quantity": "1",
+        "unit": "cuillère à café",
+        "name": "extrait de vanille",
+        "detail": ""
+      },
+      {
+        "id": "keep-791ed1b6f74e113a27d7",
+        "group": "Le sirop d'imbibage",
+        "quantity": "1",
+        "unit": "cuillère à soupe",
+        "name": "rhum ambré (facultatif)",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-6417240b17d1d944dcc8",
+        "group": "",
+        "title": "Préparer la crème d'amande",
+        "text": "\n1. Sortir le beurre du réfrigérateur au moins 1 heure avant la préparation.\n2. Dans un saladier, travailler le beurre mou avec le sucre jusqu'à obtenir une texture crémeuse.\n3. Battre les œufs séparément, puis en peser 190 g.\n4. Incorporer progressivement les œufs battus au mélange beurre-sucre.\n5. Ajouter la poudre d'amandes et la Maïzena.\n6. Incorporer la vanille, le sel et éventuellement le rhum.\n7. Mélanger jusqu'à obtenir une crème homogène et souple.\nAstuce : si la crème est trop molle, la placer 15 à 20 minutes au réfrigérateur. Elle sera plus facile à étaler.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-51e3cac570abcb5bfc3c",
+        "group": "",
+        "title": "Préparer le sirop d'imbibage",
+        "text": "\n1. Verser l'eau et le sucre dans une casserole.\n2. Porter à ébullition.\n3. Laisser frémir 1 à 2 minutes pour dissoudre complètement le sucre.\n4. Retirer du feu.\n5. Ajouter la vanille et éventuellement le rhum.\n6. Laisser tiédir.\nLe sirop doit rester fluide. Il ne faut pas le faire épaissir comme un caramel.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-867c7a36a9018c76d8d3",
+        "group": "",
+        "title": "Préparer les pains au chocolat",
+        "text": "\n1. Couper chaque pain au chocolat horizontalement, comme un sandwich.\n2. Ouvrir délicatement les deux moitiés.\n3. À l'aide d'un pinceau, imbiber légèrement la mie intérieure avec le sirop.\n4. Éviter de détremper la croûte pour préserver le croustillant.\nImportant : le pain au chocolat doit être légèrement humidifié, pas trempé.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-37a3b5b2aebd872745b0",
+        "group": "",
+        "title": "Garnir généreusement l'intérieur",
+        "text": "Pour chaque pain au chocolat :\n1. Déposer environ 55 à 60 g de crème d'amande sur la partie inférieure.\n2. Étaler la crème sur toute la longueur.\n3. Répartir 12 à 13 g de chocolat supplémentaire en petits morceaux.\n4. Refermer délicatement le pain au chocolat.\nLe chocolat supplémentaire peut être noir à 60–70 % pour équilibrer la douceur de la crème d'amande.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-248f10810f92d6ec55da",
+        "group": "",
+        "title": "Garnir le dessus",
+        "text": "\n1. Répartir les 25 à 30 g de crème d'amande restants sur chaque pain au chocolat.\n2. Étaler sur toute la surface supérieure.\n3. Recouvrir généreusement d'amandes effilées.\n4. Appuyer légèrement pour les faire adhérer à la crème.\nL'objectif est d'obtenir une belle couche d'amandes qui deviendra dorée et croustillante à la cuisson.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-0fb24e2e9c0b75019659",
+        "group": "",
+        "title": "Cuisson",
+        "text": "\n1. Préchauffer le four à 170 °C en chaleur tournante.\n2. Recouvrir une plaque de papier cuisson.\n3. Disposer les pains au chocolat en les espaçant suffisamment.\n4. Enfourner pendant 18 à 23 minutes.\n5. Surveiller régulièrement la coloration.\nLes pains au chocolat sont prêts lorsque :\n- Les amandes sont bien dorées.\n- La crème d'amande est prise et légèrement colorée.\n- Le feuilletage est croustillant.\nSi les amandes brunissent trop rapidement, protéger le dessus avec une feuille d'aluminium.\nSi nécessaire, prolonger légèrement la cuisson pour que la crème intérieure soit bien cuite.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-18261d6ce25e1bb4f76b",
+        "group": "",
+        "title": "Finition",
+        "text": "\n1. Sortir les pains au chocolat du four.\n2. Laisser reposer 10 à 15 minutes.\n3. Saupoudrer légèrement de sucre glace.\n4. Servir encore tièdes.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-11-17T10:03:30.720Z",
+    "originalText": "Pour 10 gros pains au chocolat, généreusement garnis\n\n- Préparation : 30 à 40 minutes\n- Cuisson : 18 à 23 minutes\n- Température : 170 °C, chaleur tournante\n- Difficulté : facile\n\n🛒 INGRÉDIENTS\n\nLes pains au chocolat\n\n- 10 gros pains au chocolat pur beurre, idéalement de la veille\n- 150 g d'amandes effilées\n- 125 g de chocolat noir ou au lait supplémentaire\n- Sucre glace pour la finition\n\nLa crème d'amande généreuse\n\n- 225 g de poudre d'amandes\n- 225 g de beurre doux mou\n- 190 g de sucre en poudre\n- 190 g d'œufs battus (environ 4 œufs moyens sans coquille)\n- 25 g de Maïzena\n- 1 cuillère à café d'extrait de vanille\n- 1 pincée de sel\n- 1 cuillère à soupe de rhum ambré (facultatif)\n\nQuantité obtenue : environ 850 g de crème d'amande, soit 85 g par pain au chocolat.\n\nLe sirop d'imbibage\n\n- 150 ml d'eau\n- 100 g de sucre\n- 1 cuillère à café d'extrait de vanille\n- 1 cuillère à soupe de rhum ambré (facultatif)\n\n---\n\n👨‍🍳 PRÉPARATION\n\n1. Préparer la crème d'amande\n\n1. Sortir le beurre du réfrigérateur au moins 1 heure avant la préparation.\n2. Dans un saladier, travailler le beurre mou avec le sucre jusqu'à obtenir une texture crémeuse.\n3. Battre les œufs séparément, puis en peser 190 g.\n4. Incorporer progressivement les œufs battus au mélange beurre-sucre.\n5. Ajouter la poudre d'amandes et la Maïzena.\n6. Incorporer la vanille, le sel et éventuellement le rhum.\n7. Mélanger jusqu'à obtenir une crème homogène et souple.\n\nAstuce : si la crème est trop molle, la placer 15 à 20 minutes au réfrigérateur. Elle sera plus facile à étaler.\n\n2. Préparer le sirop d'imbibage\n\n1. Verser l'eau et le sucre dans une casserole.\n2. Porter à ébullition.\n3. Laisser frémir 1 à 2 minutes pour dissoudre complètement le sucre.\n4. Retirer du feu.\n5. Ajouter la vanille et éventuellement le rhum.\n6. Laisser tiédir.\n\nLe sirop doit rester fluide. Il ne faut pas le faire épaissir comme un caramel.\n\n3. Préparer les pains au chocolat\n\n1. Couper chaque pain au chocolat horizontalement, comme un sandwich.\n2. Ouvrir délicatement les deux moitiés.\n3. À l'aide d'un pinceau, imbiber légèrement la mie intérieure avec le sirop.\n4. Éviter de détremper la croûte pour préserver le croustillant.\n\nImportant : le pain au chocolat doit être légèrement humidifié, pas trempé.\n\n4. Garnir généreusement l'intérieur\n\nPour chaque pain au chocolat :\n\n1. Déposer environ 55 à 60 g de crème d'amande sur la partie inférieure.\n2. Étaler la crème sur toute la longueur.\n3. Répartir 12 à 13 g de chocolat supplémentaire en petits morceaux.\n4. Refermer délicatement le pain au chocolat.\n\nLe chocolat supplémentaire peut être noir à 60–70 % pour équilibrer la douceur de la crème d'amande.\n\n5. Garnir le dessus\n\n1. Répartir les 25 à 30 g de crème d'amande restants sur chaque pain au chocolat.\n2. Étaler sur toute la surface supérieure.\n3. Recouvrir généreusement d'amandes effilées.\n4. Appuyer légèrement pour les faire adhérer à la crème.\n\nL'objectif est d'obtenir une belle couche d'amandes qui deviendra dorée et croustillante à la cuisson.\n\n6. Cuisson\n\n1. Préchauffer le four à 170 °C en chaleur tournante.\n2. Recouvrir une plaque de papier cuisson.\n3. Disposer les pains au chocolat en les espaçant suffisamment.\n4. Enfourner pendant 18 à 23 minutes.\n5. Surveiller régulièrement la coloration.\n\nLes pains au chocolat sont prêts lorsque :\n\n- Les amandes sont bien dorées.\n- La crème d'amande est prise et légèrement colorée.\n- Le feuilletage est croustillant.\n\nSi les amandes brunissent trop rapidement, protéger le dessus avec une feuille d'aluminium.\n\nSi nécessaire, prolonger légèrement la cuisson pour que la crème intérieure soit bien cuite.\n\n7. Finition\n\n1. Sortir les pains au chocolat du four.\n2. Laisser reposer 10 à 15 minutes.\n3. Saupoudrer légèrement de sucre glace.\n4. Servir encore tièdes.\n\n---\n\n⭐ LES SECRETS POUR UN RÉSULTAT EXCEPTIONNEL\n\n1. Utiliser de vrais pains au chocolat pur beurre\n\nLe feuilletage sera beaucoup plus savoureux et croustillant.\n\n2. Privilégier des pains au chocolat de la veille\n\nIls absorbent mieux le sirop et supportent mieux la seconde cuisson.\n\n3. Ne pas lésiner sur la crème d'amande\n\nAvec environ 85 g de crème par pain, le résultat sera particulièrement généreux.\n\n4. Ajouter du chocolat\n\nLe chocolat supplémentaire apporte un cœur fondant qui contraste avec la crème d'amande.\n\n5. Bien répartir les amandes effilées\n\nElles doivent recouvrir presque entièrement la crème déposée sur le dessus.\n\n6. Ne pas trop imbiber\n\nUn excès de sirop ramollirait le feuilletage.\n\n7. Déguster tiède\n\nC'est le meilleur moment pour profiter du chocolat fondant, de la crème moelleuse et du feuilletage croustillant.\n\n---\n\n❄️ CONSERVATION\n\nAprès refroidissement, conserver les pains au chocolat dans une boîte hermétique au réfrigérateur pendant 24 heures maximum.\n\nPour retrouver leur croustillant :\n\n- Préchauffer le four à 150 °C.\n- Réchauffer pendant 5 à 8 minutes.\n- Laisser tiédir quelques minutes avant dégustation.\n\nÉviter le micro-ondes, qui ramollit le feuilletage.\n\n---\n\n🥐 RÉSULTAT ATTENDU\n\nDes pains au chocolat bien dodus, avec :\n\n- Un feuilletage pur beurre croustillant.\n- Un intérieur très généreusement garni de crème d'amande.\n- Un cœur chocolaté fondant.\n- Une épaisse garniture d'amandes dorées.\n- Une fine touche de sucre glace.\n\nUne véritable gourmandise de boulangerie-pâtisserie, à déguster encore tiède !",
+    "importWarning": "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+  },
+  {
+    "id": "keep-1e35be0b2f7f5e2e964c",
+    "title": "Couscous Royal (pour 4 personnes)",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "Astuce :\nTu peux ajouter des raisins secs gonflés dans de l’eau chaude à la semoule pour une touche sucrée-salée, ou même du piment pour ceux qui aiment les plats relevés.",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-078a4f7427eba599a666",
+        "group": "Viandes",
+        "quantity": "4",
+        "unit": "",
+        "name": "pilons de poulet",
+        "detail": ""
+      },
+      {
+        "id": "keep-1be859dea307b30b0cd3",
+        "group": "Viandes",
+        "quantity": "4",
+        "unit": "",
+        "name": "merguez",
+        "detail": ""
+      },
+      {
+        "id": "keep-a2e54a6c5dd5f2e6ac5b",
+        "group": "Viandes",
+        "quantity": "300",
+        "unit": "g",
+        "name": "collier ou d'épaule d’agneau",
+        "detail": ""
+      },
+      {
+        "id": "keep-25bd88d8436ec6eb0b45",
+        "group": "Viandes",
+        "quantity": "4",
+        "unit": "",
+        "name": "boulettes de boeuf",
+        "detail": ""
+      },
+      {
+        "id": "keep-e1ca79fcb965f7596a1e",
+        "group": "Légumes",
+        "quantity": "2",
+        "unit": "",
+        "name": "carottes",
+        "detail": ""
+      },
+      {
+        "id": "keep-7e473edf684c2f45738a",
+        "group": "Légumes",
+        "quantity": "2",
+        "unit": "",
+        "name": "courgettes",
+        "detail": ""
+      },
+      {
+        "id": "keep-251dd8a99d935c3b1ab4",
+        "group": "Légumes",
+        "quantity": "2",
+        "unit": "",
+        "name": "aubergines",
+        "detail": ""
+      },
+      {
+        "id": "keep-13a5076c7205742add01",
+        "group": "Légumes",
+        "quantity": "2",
+        "unit": "",
+        "name": "navets",
+        "detail": ""
+      },
+      {
+        "id": "keep-ee4cf539860926cef420",
+        "group": "Légumes",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": ""
+      },
+      {
+        "id": "keep-9334766a998f6401ef66",
+        "group": "Légumes",
+        "quantity": "1",
+        "unit": "",
+        "name": "boîte de pois chiches (environ 400 g, égouttés)",
+        "detail": ""
+      },
+      {
+        "id": "keep-2888cd57e181c6b1f1e6",
+        "group": "Semoule",
+        "quantity": "300",
+        "unit": "g",
+        "name": "semoule de couscous moyenne",
+        "detail": ""
+      },
+      {
+        "id": "keep-dd7da3725b81c1ff5f84",
+        "group": "Épices et autres",
+        "quantity": "1",
+        "unit": "",
+        "name": "petite boîte de concentré de tomates",
+        "detail": ""
+      },
+      {
+        "id": "keep-25f0488698fe2055c4b7",
+        "group": "Épices et autres",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "ras el hanout",
+        "detail": ""
+      },
+      {
+        "id": "keep-30600ef026fe431ffc93",
+        "group": "Épices et autres",
+        "quantity": "1/2",
+        "unit": "c. à café",
+        "name": "cumin",
+        "detail": ""
+      },
+      {
+        "id": "keep-aa5bd9d6b5fecf8aab5a",
+        "group": "Épices et autres",
+        "quantity": "1/2",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": ""
+      },
+      {
+        "id": "keep-7a85b8926d760513bf50",
+        "group": "Épices et autres",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel, poivre",
+        "detail": ""
+      },
+      {
+        "id": "keep-4f517e472f1e593c1c57",
+        "group": "Épices et autres",
+        "quantity": "",
+        "unit": "",
+        "name": "Huile d’olive",
+        "detail": ""
+      },
+      {
+        "id": "keep-d105dfca263a73b25923",
+        "group": "Épices et autres",
+        "quantity": "",
+        "unit": "",
+        "name": "Eau",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-7d8f11d0c5bc8fdc4093",
+        "group": "",
+        "title": "Préparation de la viande et du bouillon",
+        "text": "Émince l’oignon et fais-le revenir dans une grande marmite avec 2 c. à soupe d’huile d’olive.\nAjoute les morceaux d’agneau et fais-les dorer sur toutes les faces.\nIncorpore les épices (ras el hanout, cumin, paprika) ainsi que le concentré de tomates. Mélange bien.\nCoupe les carottes et les navets en gros morceaux. Ajoute-les à la marmite.\nCouvre largement d’eau (environ 1,5 litre), sale, poivre, puis laisse mijoter 30 minutes à feu moyen.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-2d35ff43b8fae204fdf8",
+        "group": "",
+        "title": "Ajout du reste des ingrédients",
+        "text": "Ajoute les pilons de poulet, les courgettes coupées en morceaux, et les pois chiches égouttés.\nPoursuis la cuisson pendant encore 30 minutes à feu doux. Ajuste l’assaisonnement si besoin.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-adfc48cd79576f686ea3",
+        "group": "",
+        "title": "Cuisson des merguez",
+        "text": "Fais cuire les merguez séparément à la poêle ou au grill, jusqu’à ce qu’elles soient bien dorées.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-e4658880a95f6a7ecf4b",
+        "group": "",
+        "title": "Préparation de la semoule",
+        "text": "Mets la semoule dans un grand saladier.\nAjoute une pincée de sel, un filet d’huile d’olive, puis verse environ 300 ml d’eau bouillante.\nCouvre et laisse gonfler 5 minutes.\nÉgraine la semoule à la fourchette pour l’aérer.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-4b6060c38e98743a7f13",
+        "group": "",
+        "title": "Dressage",
+        "text": "Dispose la semoule dans un grand plat.\nDispose les viandes (agneau, poulet, merguez) et les légumes par-dessus.\nArrose généreusement avec le bouillon chaud.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2025-06-14T13:45:26.244Z",
+    "originalText": "Ingrédients :\n\n🥩 Viandes :\n\n4 pilons de poulet\n\n4 merguez\n\n300 g de collier ou d'épaule d’agneau\n\n4 boulettes de boeuf\n\n\n🥕 Légumes :\n\n2 carottes\n\n2 courgettes\n\n2 aubergines\n\n2 navets\n\n1 oignon\n\n1 boîte de pois chiches (environ 400 g, égouttés)\n\n\n🌾 Semoule :\n\n300 g de semoule de couscous moyenne\n\n\n🧂 Épices et autres :\n\n1 petite boîte de concentré de tomates\n\n1 c. à café de ras el hanout\n\n1/2 c. à café de cumin\n\n1/2 c. à café de paprika\n\nSel, poivre\n\nHuile d’olive\n\nEau\n\n\n\n---\n\n👨‍🍳 Préparation :\n\n1. Préparation de la viande et du bouillon\n\nÉmince l’oignon et fais-le revenir dans une grande marmite avec 2 c. à soupe d’huile d’olive.\n\nAjoute les morceaux d’agneau et fais-les dorer sur toutes les faces.\n\nIncorpore les épices (ras el hanout, cumin, paprika) ainsi que le concentré de tomates. Mélange bien.\n\nCoupe les carottes et les navets en gros morceaux. Ajoute-les à la marmite.\n\nCouvre largement d’eau (environ 1,5 litre), sale, poivre, puis laisse mijoter 30 minutes à feu moyen.\n\n\n2. Ajout du reste des ingrédients\n\nAjoute les pilons de poulet, les courgettes coupées en morceaux, et les pois chiches égouttés.\n\nPoursuis la cuisson pendant encore 30 minutes à feu doux. Ajuste l’assaisonnement si besoin.\n\n\n3. Cuisson des merguez\n\nFais cuire les merguez séparément à la poêle ou au grill, jusqu’à ce qu’elles soient bien dorées.\n\n\n4. Préparation de la semoule\n\nMets la semoule dans un grand saladier.\n\nAjoute une pincée de sel, un filet d’huile d’olive, puis verse environ 300 ml d’eau bouillante.\n\nCouvre et laisse gonfler 5 minutes.\n\nÉgraine la semoule à la fourchette pour l’aérer.\n\n\n5. Dressage\n\nDispose la semoule dans un grand plat.\n\nDispose les viandes (agneau, poulet, merguez) et les légumes par-dessus.\n\nArrose généreusement avec le bouillon chaud.\n\n\n\n---\n\n🍽 Astuce :\n\nTu peux ajouter des raisins secs gonflés dans de l’eau chaude à la semoule pour une touche sucrée-salée, ou même du piment pour ceux qui aiment les plats relevés.\n\n\n---",
+    "importWarning": ""
+  },
+  {
+    "id": "keep-b375af3ce3dd8aca2286",
+    "title": "VELOUTÉ DE CHOU-FLEUR À LA NORMANDE ❤️",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "",
+    "notes": "MES PETITS SECRETS\nLa pomme de terre apporte naturellement une texture crémeuse.\nLa carotte adoucit le goût du chou-fleur.\nLa crème fraîche apporte cette saveur normande si gourmande.\nUn mixage prolongé donne une texture digne d'un restaurant.\nNe pas faire bouillir le velouté après avoir ajouté la crème.",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-d8aa48d8dad0ab271d76",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "beau chou-fleur (environ 600 g de bouquets)",
+        "detail": ""
+      },
+      {
+        "id": "keep-37c19b255a25e49a2f4f",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "pomme de terre moyenne (150 g)",
+        "detail": ""
+      },
+      {
+        "id": "keep-e745621f27be4c25711d",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "petite carotte",
+        "detail": ""
+      },
+      {
+        "id": "keep-50d9cb674254af79733e",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "petit blanc de poireau (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-b4d54ee26ee4419b61a2",
+        "group": "",
+        "quantity": "1",
+        "unit": "litre",
+        "name": "bouillon de légumes doux (ou 1 cube et de l'eau)",
+        "detail": ""
+      },
+      {
+        "id": "keep-96e543c71fa9aeba8dc6",
+        "group": "",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "crème fraîche normande à 15 % de matière grasse, ou de crème entière si souhaité",
+        "detail": ""
+      },
+      {
+        "id": "keep-a3272fb51a4ebb3ad959",
+        "group": "",
+        "quantity": "1",
+        "unit": "",
+        "name": "petite pincée de noix de muscade",
+        "detail": ""
+      },
+      {
+        "id": "keep-bcfa06b8ea582917fc0b",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Sel fin",
+        "detail": ""
+      },
+      {
+        "id": "keep-447e783d55942b662e81",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Poivre blanc (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-92410836e224a5a09e17",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Quelques brins de ciboulette fraîche (facultatif)",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-2739eaf7a71d79dc915c",
+        "group": "",
+        "title": "Préparer les légumes (5 min)",
+        "text": "Laver le chou-fleur et le détailler en petits bouquets.\nÉplucher la pomme de terre et la carotte.\nCouper les légumes en petits morceaux.\nÉmincer finement le blanc de poireau si utilisé.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-961fa9ba35d7e582a098",
+        "group": "",
+        "title": "Cuire doucement (25 min)",
+        "text": "Mettre tous les légumes dans une grande casserole.\nVerser environ 750 ml de bouillon, juste assez pour couvrir presque les légumes.\nPorter à ébullition, puis réduire le feu.\nCouvrir et laisser mijoter 20 à 25 minutes.\nLes légumes doivent être parfaitement tendres.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-49d038d3c12cb6597d42",
+        "group": "",
+        "title": "Obtenir un velouté parfait (3 min)",
+        "text": "Mixer longuement les légumes avec leur bouillon.\nAjouter progressivement du bouillon restant si nécessaire.\nLa texture doit être très lisse, épaisse et soyeuse.\nPour un résultat gastronomique, passer le velouté au chinois fin.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-9f4755456ccb5b9b01db",
+        "group": "",
+        "title": "La touche normande ❤️ (3 min)",
+        "text": "Remettre la casserole sur feu très doux.\nIncorporer 2 à 3 cuillères à soupe de crème fraîche pour commencer.\nMélanger délicatement sans faire bouillir.\nAjouter une toute petite pincée de muscade.\nSaler légèrement et éventuellement poivrer.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-437b54d98e9b2e89cfd4",
+        "group": "",
+        "title": "Le dressage",
+        "text": "Verser le velouté dans de jolies assiettes creuses.\nAjouter éventuellement quelques brins de ciboulette.\nServir chaud, mais pas brûlant.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-11-21T11:47:11.275Z",
+    "originalText": "⏱️ Temps total : 40 minutes\n 🍽️ Pour 4 personnes\n ⭐ Difficulté : très facile\n☐ 1 beau chou-fleur (environ 600 g de bouquets)\n ☐ 1 pomme de terre moyenne (150 g)\n ☐ 1 petite carotte\n ☐ 1 petit blanc de poireau (facultatif)\n ☐ 1 litre de bouillon de légumes doux (ou 1 cube et de l'eau)\n ☐ 10 cl de crème fraîche normande à 15 % de matière grasse, ou de crème entière si souhaité\n ☐ 1 petite pincée de noix de muscade\n ☐ Sel fin\n ☐ Poivre blanc (facultatif)\n ☐ Quelques brins de ciboulette fraîche (facultatif)\n👨‍🍳 PRÉPARATION\n1. Préparer les légumes (5 min)\nLaver le chou-fleur et le détailler en petits bouquets.\nÉplucher la pomme de terre et la carotte.\nCouper les légumes en petits morceaux.\nÉmincer finement le blanc de poireau si utilisé.\n2. Cuire doucement (25 min)\nMettre tous les légumes dans une grande casserole.\nVerser environ 750 ml de bouillon, juste assez pour couvrir presque les légumes.\nPorter à ébullition, puis réduire le feu.\nCouvrir et laisser mijoter 20 à 25 minutes.\nLes légumes doivent être parfaitement tendres.\n3. Obtenir un velouté parfait (3 min)\nMixer longuement les légumes avec leur bouillon.\nAjouter progressivement du bouillon restant si nécessaire.\nLa texture doit être très lisse, épaisse et soyeuse.\nPour un résultat gastronomique, passer le velouté au chinois fin.\n4. La touche normande ❤️ (3 min)\nRemettre la casserole sur feu très doux.\nIncorporer 2 à 3 cuillères à soupe de crème fraîche pour commencer.\nMélanger délicatement sans faire bouillir.\nAjouter une toute petite pincée de muscade.\nSaler légèrement et éventuellement poivrer.\n5. Le dressage\nVerser le velouté dans de jolies assiettes creuses.\nAjouter éventuellement quelques brins de ciboulette.\nServir chaud, mais pas brûlant.\n⭐ MES PETITS SECRETS\n❤️ La pomme de terre apporte naturellement une texture crémeuse.\n❤️ La carotte adoucit le goût du chou-fleur.\n❤️ La crème fraîche apporte cette saveur normande si gourmande.\n❤️ Un mixage prolongé donne une texture digne d'un restaurant.\n❤️ Ne pas faire bouillir le velouté après avoir ajouté la crème.",
+    "importWarning": ""
+  },
+  {
+    "id": "keep-b3afb807f806a1a16f88",
+    "title": "Gratin Dauphinois – Version Gastronomique",
+    "category": "Accompagnement",
+    "servings": 4,
+    "prep": "",
+    "cook": "",
+    "rest": "",
+    "difficulty": "",
+    "equipment": "Mandoline (ou bon couteau)\nPlat à gratin en céramique\nCasserole\nFour à chaleur tournante",
+    "notes": "",
+    "source": "Carnet familial — Google Keep",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "keep-9eff610bd3779e7b23c6",
+        "group": "",
+        "quantity": "1",
+        "unit": "kg",
+        "name": "Pommes de terre (type Agria, Monalisa)",
+        "detail": ""
+      },
+      {
+        "id": "keep-d34cb748de8318ab2b43",
+        "group": "",
+        "quantity": "500",
+        "unit": "ml",
+        "name": "Crème liquide entière (35% MG)",
+        "detail": ""
+      },
+      {
+        "id": "keep-029a36ab6161771bc378",
+        "group": "",
+        "quantity": "250",
+        "unit": "ml",
+        "name": "Lait entier",
+        "detail": ""
+      },
+      {
+        "id": "keep-e137b1ecc3901203db53",
+        "group": "",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses Ail frais",
+        "detail": ""
+      },
+      {
+        "id": "keep-6c60e0206401cc79ce01",
+        "group": "",
+        "quantity": "30",
+        "unit": "g",
+        "name": "(pour le plat) Beurre doux",
+        "detail": ""
+      },
+      {
+        "id": "keep-aff6fbdf20c10236a32c",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Selon coût des étoiles de vous réveiller Sel, poivre noir",
+        "detail": ""
+      },
+      {
+        "id": "keep-a22c46463002b57d1a3a",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Une pincée Noix de muscade fraîche râpée",
+        "detail": ""
+      },
+      {
+        "id": "keep-40aa5b3ac3572ce5b683",
+        "group": "",
+        "quantity": "30",
+        "unit": "g",
+        "name": "râpé pour le dessus Parmesan affiné (facultatif)",
+        "detail": ""
+      },
+      {
+        "id": "keep-b88c4e2dd9f8fc160245",
+        "group": "",
+        "quantity": "",
+        "unit": "",
+        "name": "Facultatif (infusion) Thym frais ou feuille de laurier",
+        "detail": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "keep-ccb78e5e006084669bbb",
+        "group": "",
+        "title": "Préparation des pommes de terre",
+        "text": "Épluche les pommes de terre.\nCoupe-les en tranches très fines (2 mm) à la mandoline.\nPlus elles sont fines, plus le gratin sera fondant.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-7ec6777fbee2d45e8665",
+        "group": "",
+        "title": "Infusion aromatique",
+        "text": "Dans une casserole, fais chauffer crème + lait à feu doux avec :\nles gousses d’ail écrasées,\nune pincée de muscade,\nun peu de thym ou une feuille de laurier si tu veux.\nNe fais pas bouillir ! Laisse infuser 10 minutes à feu doux, puis filtre.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-75ae361e2be866f9dce1",
+        "group": "",
+        "title": "Montage du gratin",
+        "text": "Frotte ton plat avec une gousse d’ail crue, puis beurre généreusement.\nDispose les tranches de pommes de terre en couches bien régulières.\nSale et poivre légèrement chaque couche.\nVerse la crème chaude par-dessus, jusqu’à couvrir les pommes de terre.\nTu peux râper un peu de parmesan sur le dessus (facultatif mais délicieux).",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "keep-8f19d35dba1759c5a2d9",
+        "group": "",
+        "title": "Cuisson lente",
+        "text": "Enfourne à 180°C pendant 0h30 puis 2h à 120°C, chaleur tournante.\nEn fin de cuisson, monte à 180°C pour gratiner 10-15 min.\nPique avec un couteau : il doit s’enfoncer sans résistance.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-05-02T16:14:10.665Z",
+    "originalText": "🧾 Ingrédients pour 4 personnes\n\nPommes de terre (type Agria, Monalisa)\t1 kg \nCrème liquide entière (35% MG)\t500 ml\nLait entier\t250 ml\nAil frais\t2 gousses\nBeurre doux\t30 g (pour le plat)\nSel, poivre noir\tSelon coût des étoiles de vous réveiller \nNoix de muscade fraîche râpée\tUne pincée\nParmesan affiné (facultatif)\t30 g râpé pour le dessus\nThym frais ou feuille de laurier\tFacultatif (infusion)\n\n---\n\n🛠️ Matériel nécessaire\n\nMandoline (ou bon couteau)\n\nPlat à gratin en céramique\n\nCasserole\n\nFour à chaleur tournante\n\n---\n\n🔪 Étapes de la recette\n\n1. Préparation des pommes de terre\n\nÉpluche les pommes de terre.\n\nCoupe-les en tranches très fines (2 mm) à la mandoline.\n👉 Plus elles sont fines, plus le gratin sera fondant.\n\n\n2. Infusion aromatique\n\nDans une casserole, fais chauffer crème + lait à feu doux avec :\n\nles gousses d’ail écrasées,\n\nune pincée de muscade,\n\nun peu de thym ou une feuille de laurier si tu veux.\n\n\nNe fais pas bouillir ! Laisse infuser 10 minutes à feu doux, puis filtre.\n\n\n3. Montage du gratin\n\nFrotte ton plat avec une gousse d’ail crue, puis beurre généreusement.\n\nDispose les tranches de pommes de terre en couches bien régulières.\n\nSale et poivre légèrement chaque couche.\n\nVerse la crème chaude par-dessus, jusqu’à couvrir les pommes de terre.\n\nTu peux râper un peu de parmesan sur le dessus (facultatif mais délicieux).\n\n\n4. Cuisson lente\n\nEnfourne à 180°C pendant 0h30 puis 2h à 120°C, chaleur tournante.\n\nEn fin de cuisson, monte à 180°C pour gratiner 10-15 min.\n\nPique avec un couteau : il doit s’enfoncer sans résistance.",
+    "importWarning": "La source comporte une coquille dans l’assaisonnement. Vérifier la note d’origine."
+  }
+]
