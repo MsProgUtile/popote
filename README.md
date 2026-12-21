@@ -4,13 +4,17 @@ Les bonnes recettes se partagent.
 
 Application web installable, sans compte, avec 27 recettes familiales pour 4 personnes, dont 19 issues de Keep avec illustrations et 8 nouvelles fiches. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
+## Courses communes
+
+Utiliser Préparer mes courses ou le panier en haut de page. Choisir plusieurs recettes, ajuster les portions de chacune puis ouvrir la liste : les ingrédients de même nom sont regroupés et les unités compatibles converties. Les variantes et mesures en pièces restent distinctes des poids. Cocher les achats, copier ou télécharger la liste. La sélection est conservée sur cet appareil et incluse dans les sauvegardes complètes.
+
 ## Ouvrir et installer
 
 Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écran d’accueil sur le téléphone.
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.3.0.zip](./Popote-sources-v0.3.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.4.0.zip](./Popote-sources-v0.4.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 
