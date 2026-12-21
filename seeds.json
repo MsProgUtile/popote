@@ -3211,5 +3211,1229 @@
     "importWarning": "",
     "photoCredit": "Illustration photographique générée pour Popote",
     "catalogRevision": 2
+  },
+  {
+    "id": "famille-cocotte-mer",
+    "title": "Cocotte de la mer au safran et à la crème fraîche normande",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "35 à 40 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande cocotte\nCasserole\nPassoire\nÉconome",
+    "notes": "Portions très généreuses. Base pour 1 personne : colin 100 g, saumon 100 g, haddock 75 g, crevettes décortiquées 100 g, pommes de terre 250 g, carottes 100 g, soupe de poisson 25 cl, bisque 15 cl, crème fraîche normande 60 g, safran 0,05 g. Sans oignon, sans poireau et sans vin blanc ajoutés. Vérifier aussi la composition de la soupe et de la bisque si ces exclusions concernent les produits préparés. Le haddock, la soupe et la bisque sont déjà salés : goûter avant de saler.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cocotte-mer-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "colin",
+        "detail": "sans peau ni arêtes",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i1",
+        "quantity": "400",
+        "unit": "g",
+        "name": "saumon",
+        "detail": "sans peau ni arêtes",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i2",
+        "quantity": "300",
+        "unit": "g",
+        "name": "haddock",
+        "detail": "fumé",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i3",
+        "quantity": "400",
+        "unit": "g",
+        "name": "crevettes",
+        "detail": "décortiquées, crues ou cuites",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i4",
+        "quantity": "1000",
+        "unit": "g",
+        "name": "pommes de terre",
+        "detail": "à chair ferme",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i5",
+        "quantity": "400",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i6",
+        "quantity": "100",
+        "unit": "cl",
+        "name": "soupe de poisson",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i7",
+        "quantity": "60",
+        "unit": "cl",
+        "name": "bisque de homard",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i8",
+        "quantity": "240",
+        "unit": "g",
+        "name": "crème fraîche épaisse de Normandie",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i9",
+        "quantity": "0.2",
+        "unit": "g",
+        "name": "safran",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i10",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "pour pocher le haddock ; compléter avec de l’eau si besoin",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i11",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cocotte-mer-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "seulement si nécessaire",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cocotte-mer-s0",
+        "group": "",
+        "title": "Infuser le safran",
+        "text": "Prélever une petite tasse de soupe de poisson, la tiédir et y laisser infuser le safran pendant la préparation.",
+        "minutes": "15",
+        "photos": []
+      },
+      {
+        "id": "famille-cocotte-mer-s1",
+        "group": "",
+        "title": "Préparer les légumes et les poissons",
+        "text": "Éplucher les pommes de terre et les carottes. Couper les pommes de terre en morceaux de 2 à 3 cm et les carottes en rondelles fines. Vérifier les arêtes et couper colin et saumon en gros cubes. Garder les poissons au frais.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cocotte-mer-s2",
+        "group": "",
+        "title": "Adoucir le haddock",
+        "text": "Mettre le haddock dans une casserole, verser le lait et compléter d’eau pour le couvrir juste. Porter doucement au frémissement, couper le feu et laisser 5 minutes. Égoutter, retirer peau et arêtes et séparer en gros morceaux. Jeter le liquide de pochage.",
+        "minutes": "5",
+        "photos": []
+      },
+      {
+        "id": "famille-cocotte-mer-s3",
+        "group": "",
+        "title": "Cuire les légumes",
+        "text": "Faire fondre le beurre dans la cocotte. Y remuer les carottes 3 minutes, puis ajouter les pommes de terre, la soupe, la bisque et l’infusion de safran. Porter au frémissement, couvrir partiellement et cuire environ 20 minutes, jusqu’à ce qu’une lame traverse les pommes de terre facilement. Remuer doucement de temps en temps.",
+        "minutes": "20",
+        "photos": []
+      },
+      {
+        "id": "famille-cocotte-mer-s4",
+        "group": "",
+        "title": "Cuire les poissons",
+        "text": "Baisser le feu. Ajouter colin et saumon, puis les crevettes si elles sont crues. Faire frémir très doucement 6 à 8 minutes selon l’épaisseur, sans bouillir vivement. Les poissons doivent être opaques au cœur et les crevettes crues devenues roses et opaques.",
+        "minutes": "8",
+        "photos": []
+      },
+      {
+        "id": "famille-cocotte-mer-s5",
+        "group": "",
+        "title": "Finir à la crème",
+        "text": "Incorporer doucement la crème et le haddock. Ajouter les crevettes ici si elles sont déjà cuites. Réchauffer à feu doux 2 à 3 minutes sans faire bouillir. Poivrer, goûter et saler uniquement si nécessaire. Servir très chaud dans des assiettes creuses.",
+        "minutes": "3",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-soupe-coco-crevettes",
+    "title": "Soupe asiatique coco, crevettes et citronnelle",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nPlanche\nPassoire fine",
+    "notes": "Soupe repas généreuse pour 4. Retirer citronnelle et gros morceaux de gingembre avant de servir. Ajouter le citron vert hors du feu et doser la pâte de curry selon sa force.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-soupe-coco-crevettes-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "crevettes crues",
+        "detail": "décortiquées",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i1",
+        "quantity": "80",
+        "unit": "cl",
+        "name": "lait de coco",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i2",
+        "quantity": "80",
+        "unit": "cl",
+        "name": "bouillon de légumes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i3",
+        "quantity": "250",
+        "unit": "g",
+        "name": "vermicelles de riz",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i4",
+        "quantity": "300",
+        "unit": "g",
+        "name": "champignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i5",
+        "quantity": "200",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i6",
+        "quantity": "2",
+        "unit": "",
+        "name": "tiges de citronnelle",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i7",
+        "quantity": "30",
+        "unit": "g",
+        "name": "gingembre frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i8",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i9",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile neutre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i10",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "pâte de curry rouge",
+        "detail": "à doser",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i11",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "sauce nuoc-mâm",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i12",
+        "quantity": "2",
+        "unit": "",
+        "name": "citrons verts",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-i13",
+        "quantity": "1",
+        "unit": "",
+        "name": "petit bouquet de coriandre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-soupe-coco-crevettes-s0",
+        "group": "",
+        "title": "Préparer les parfums",
+        "text": "Écraser les tiges de citronnelle et les couper en gros tronçons. Couper le gingembre en fines tranches. Hacher l’ail. Émincer les champignons et couper les carottes en fins bâtonnets.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-s1",
+        "group": "",
+        "title": "Infuser le bouillon",
+        "text": "Chauffer l’huile, remuer ail et pâte de curry 30 secondes. Verser le bouillon, ajouter citronnelle, gingembre et carottes. Faire frémir 10 minutes.",
+        "minutes": "10",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-s2",
+        "group": "",
+        "title": "Ajouter le lait de coco",
+        "text": "Retirer citronnelle et gingembre avec une écumoire. Ajouter lait de coco, champignons et nuoc-mâm. Faire frémir doucement 5 minutes.",
+        "minutes": "5",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-s3",
+        "group": "",
+        "title": "Préparer les vermicelles",
+        "text": "Cuire ou réhydrater les vermicelles à part selon les indications du paquet, puis égoutter. Les répartir dans quatre grands bols.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-s4",
+        "group": "",
+        "title": "Pocher les crevettes",
+        "text": "Ajouter les crevettes crues à la soupe et laisser frémir environ 3 à 5 minutes selon leur taille, jusqu’à ce qu’elles soient roses et opaques à cœur.",
+        "minutes": "4",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-coco-crevettes-s5",
+        "group": "",
+        "title": "Servir",
+        "text": "Couper le feu, ajouter le jus d’un citron vert et goûter. Verser sur les vermicelles, parsemer de coriandre et servir avec le deuxième citron en quartiers.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-mousse-chocolat",
+    "title": "Mousse au chocolat noir 70 %",
+    "category": "Dessert",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "5 min",
+    "rest": "4 h minimum",
+    "difficulty": "Facile",
+    "equipment": "Deux saladiers\nBatteur\nSpatule\nCasserole pour bain-marie",
+    "notes": "Quatre grandes coupes. Pour retrouver la version à 6 œufs, sélectionner 6 personnes. Les œufs restent crus : utiliser des œufs très frais, réfrigérer aussitôt et consommer dans les 24 heures. Utiliser des œufs pasteurisés si nécessaire.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-mousse-chocolat-i0",
+        "quantity": "140",
+        "unit": "g",
+        "name": "chocolat noir 70 %",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i1",
+        "quantity": "4",
+        "unit": "",
+        "name": "œufs",
+        "detail": "très frais, à température ambiante",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i2",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre doux",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i3",
+        "quantity": "20",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "à ajuster selon le chocolat",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i4",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-mousse-chocolat-s0",
+        "group": "",
+        "title": "Faire fondre",
+        "text": "Casser le chocolat et le faire fondre doucement au bain-marie, sans que le saladier touche l’eau. Ajouter le beurre, mélanger et laisser tiédir.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s1",
+        "group": "",
+        "title": "Séparer les œufs",
+        "text": "Séparer les blancs des jaunes dans deux récipients propres. Incorporer les jaunes un à un au chocolat tiède, jamais brûlant.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s2",
+        "group": "",
+        "title": "Monter les blancs",
+        "text": "Battre les blancs avec la pincée de sel. Quand ils moussent, ajouter le sucre progressivement et fouetter jusqu’à obtenir des blancs fermes mais souples.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s3",
+        "group": "",
+        "title": "Incorporer",
+        "text": "Mélanger un tiers des blancs au chocolat pour l’assouplir. Incorporer délicatement le reste à la spatule, en soulevant du fond vers le haut.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s4",
+        "group": "",
+        "title": "Réfrigérer",
+        "text": "Répartir dans quatre grandes coupes. Couvrir et placer immédiatement au réfrigérateur pendant au moins 4 heures.",
+        "minutes": "240",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-saumon-poireaux",
+    "title": "Saumon au four, poireaux et pommes de terre",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "45 à 55 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grand plat à four\nCasserole\nSauteuse",
+    "notes": "Les pommes de terre sont précuites avant le passage au four pour que le saumon reste moelleux. Prévoir un grand plat ou deux plats pour éviter de superposer les pavés.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-saumon-poireaux-i0",
+        "quantity": "800",
+        "unit": "g",
+        "name": "saumon",
+        "detail": "4 pavés",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i1",
+        "quantity": "1000",
+        "unit": "g",
+        "name": "pommes de terre",
+        "detail": "à chair ferme",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i2",
+        "quantity": "800",
+        "unit": "g",
+        "name": "poireaux",
+        "detail": "poids net, lavés",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i3",
+        "quantity": "30",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i4",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i5",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i6",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i7",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde douce",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-saumon-poireaux-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-saumon-poireaux-s0",
+        "group": "",
+        "title": "Précuire les pommes de terre",
+        "text": "Préchauffer le four à 180 °C. Éplucher et couper les pommes de terre en rondelles de 5 mm. Les cuire à l’eau frémissante salée 10 à 12 minutes : elles doivent être presque tendres. Égoutter.",
+        "minutes": "12",
+        "photos": []
+      },
+      {
+        "id": "famille-saumon-poireaux-s1",
+        "group": "",
+        "title": "Fondre les poireaux",
+        "text": "Émincer les poireaux et les laver soigneusement. Les faire fondre dans le beurre et l’huile 15 minutes à couvert, avec deux cuillères d’eau si nécessaire. Saler légèrement et poivrer.",
+        "minutes": "15",
+        "photos": []
+      },
+      {
+        "id": "famille-saumon-poireaux-s2",
+        "group": "",
+        "title": "Préparer la sauce",
+        "text": "Mélanger la crème, la moutarde et le zeste finement râpé du citron. Réserver le jus pour le service.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-saumon-poireaux-s3",
+        "group": "",
+        "title": "Assembler",
+        "text": "Répartir pommes de terre et poireaux dans le plat, verser la sauce et mélanger doucement. Poser les pavés de saumon dessus et les assaisonner.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-saumon-poireaux-s4",
+        "group": "",
+        "title": "Enfourner",
+        "text": "Cuire environ 18 à 22 minutes selon l’épaisseur des pavés. Vérifier que les pommes de terre sont fondantes et le saumon cuit à cœur. Prolonger si nécessaire. Servir avec les quartiers de citron.",
+        "minutes": "20",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-lasagnes-poulet",
+    "title": "Lasagnes au poulet et aux légumes",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "35 min",
+    "cook": "50 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Grand plat à gratin\nSauteuse\nCasserole\nFouet",
+    "notes": "Quatre portions généreuses. Utiliser des feuilles sans précuisson, ou suivre les indications du paquet. Une sauce suffisamment fluide permet aux pâtes de cuire sans sécher.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-lasagnes-poulet-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "filets de poulet",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i1",
+        "quantity": "250",
+        "unit": "g",
+        "name": "feuilles de lasagnes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "courgettes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i3",
+        "quantity": "200",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i6",
+        "quantity": "600",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i7",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i8",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "herbes de Provence",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i9",
+        "quantity": "60",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i10",
+        "quantity": "60",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i11",
+        "quantity": "80",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i12",
+        "quantity": "150",
+        "unit": "g",
+        "name": "emmental râpé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i13",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i14",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-poulet-i15",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-lasagnes-poulet-s0",
+        "group": "",
+        "title": "Préparer",
+        "text": "Couper le poulet en très petits dés. Émincer oignon et ail ; râper grossièrement carottes et courgettes. Préchauffer le four à 180 °C.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-poulet-s1",
+        "group": "",
+        "title": "Cuire la garniture",
+        "text": "Chauffer l’huile et faire revenir le poulet 5 minutes. Ajouter oignon, ail et légumes, puis cuire 8 minutes en remuant. Ajouter tomates, herbes, sel et poivre. Laisser mijoter 10 minutes en gardant une sauce souple ; ajouter un peu d’eau si elle réduit trop.",
+        "minutes": "10",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-poulet-s2",
+        "group": "",
+        "title": "Faire la béchamel",
+        "text": "Faire fondre le beurre. Ajouter la farine et remuer au fouet 1 minute. Verser le lait progressivement en fouettant, puis laisser épaissir à petit feu 5 à 7 minutes. Ajouter muscade, sel et poivre. La sauce doit rester nappante et assez fluide.",
+        "minutes": "6",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-poulet-s3",
+        "group": "",
+        "title": "Monter les lasagnes",
+        "text": "Étaler de la béchamel au fond du plat. Alterner feuilles de lasagnes, garniture au poulet et béchamel. Finir par des feuilles entièrement couvertes de béchamel et répartir le fromage.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-poulet-s4",
+        "group": "",
+        "title": "Cuire et reposer",
+        "text": "Enfourner environ 35 à 40 minutes, jusqu’à ce que les pâtes soient tendres et le dessus doré. Couvrir en cours de cuisson si le dessus colore trop. Attendre 10 minutes avant de découper.",
+        "minutes": "40",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-dahl-coco",
+    "title": "Dahl de lentilles corail au lait de coco",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nCasserole pour le riz\nPassoire fine",
+    "notes": "Servir avec le riz prévu dans les ingrédients. Ajuster l’eau en fin de cuisson : les lentilles continuent d’épaissir en reposant.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-dahl-coco-i0",
+        "quantity": "350",
+        "unit": "g",
+        "name": "lentilles corail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i1",
+        "quantity": "40",
+        "unit": "cl",
+        "name": "lait de coco",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i3",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "puis un peu plus si nécessaire",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i4",
+        "quantity": "250",
+        "unit": "g",
+        "name": "riz basmati",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i5",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i6",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i7",
+        "quantity": "20",
+        "unit": "g",
+        "name": "gingembre frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i8",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile neutre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i9",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "curry doux",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i10",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "cumin moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i11",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron vert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i12",
+        "quantity": "1",
+        "unit": "",
+        "name": "petit bouquet de coriandre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-dahl-coco-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-dahl-coco-s0",
+        "group": "",
+        "title": "Préparer",
+        "text": "Rincer les lentilles à l’eau froide et égoutter. Émincer l’oignon, hacher l’ail et râper le gingembre.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-dahl-coco-s1",
+        "group": "",
+        "title": "Faire revenir les épices",
+        "text": "Chauffer l’huile. Faire fondre l’oignon 5 minutes. Ajouter ail, gingembre, curry et cumin, et remuer 1 minute sans laisser brûler.",
+        "minutes": "5",
+        "photos": []
+      },
+      {
+        "id": "famille-dahl-coco-s2",
+        "group": "",
+        "title": "Mijoter",
+        "text": "Ajouter lentilles, tomates, lait de coco et eau. Porter à petit frémissement et cuire 20 à 25 minutes en remuant souvent pour éviter que le fond attache. Ajouter de l’eau si nécessaire. Les lentilles doivent être fondantes.",
+        "minutes": "25",
+        "photos": []
+      },
+      {
+        "id": "famille-dahl-coco-s3",
+        "group": "",
+        "title": "Cuire le riz",
+        "text": "Pendant ce temps, rincer le riz et le cuire selon les instructions du paquet. Égoutter ou laisser absorber selon la méthode utilisée.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-dahl-coco-s4",
+        "group": "",
+        "title": "Assaisonner",
+        "text": "Saler en fin de cuisson, ajouter le jus du citron vert et la coriandre ciselée. Servir le dahl bien chaud avec le riz.",
+        "minutes": "",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-rillettes-thon",
+    "title": "Rillettes de thon au citron",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "1 h",
+    "difficulty": "Facile",
+    "equipment": "Saladier\nFourchette\nRâpe fine",
+    "notes": "Pour 4 à l’apéritif. Poids du thon indiqué après égouttage. Garder au frais jusqu’au service.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-rillettes-thon-i0",
+        "quantity": "280",
+        "unit": "g",
+        "name": "thon au naturel",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i1",
+        "quantity": "150",
+        "unit": "g",
+        "name": "fromage frais nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i2",
+        "quantity": "60",
+        "unit": "g",
+        "name": "crème fraîche épaisse",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron",
+        "detail": "zeste et jus à doser",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i4",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "moutarde douce",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i5",
+        "quantity": "10",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-rillettes-thon-i7",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pain",
+        "detail": "pour servir",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-rillettes-thon-s0",
+        "group": "",
+        "title": "Égoutter",
+        "text": "Égoutter soigneusement le thon, puis l’émietter à la fourchette dans un saladier.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-rillettes-thon-s1",
+        "group": "",
+        "title": "Mélanger",
+        "text": "Ajouter le fromage frais, la crème et la moutarde. Écraser à la fourchette pour obtenir une texture souple en gardant quelques petits morceaux.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-rillettes-thon-s2",
+        "group": "",
+        "title": "Parfumer",
+        "text": "Ajouter la ciboulette ciselée et un peu de zeste de citron lavé. Ajouter le jus progressivement, en goûtant, puis poivrer. Le thon et le fromage étant déjà salés, goûter avant de saler.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-rillettes-thon-s3",
+        "group": "",
+        "title": "Réserver",
+        "text": "Couvrir et placer au réfrigérateur 1 heure. Servir avec le pain coupé en tranches, éventuellement grillé.",
+        "minutes": "60",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
+  },
+  {
+    "id": "famille-oeufs-mimosa",
+    "title": "Œufs mimosa",
+    "category": "Entrée",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "10 min",
+    "rest": "30 min",
+    "difficulty": "Facile",
+    "equipment": "Casserole\nBol\nFourchette\nPetite passoire",
+    "notes": "Deux œufs par personne pour une entrée généreuse. Refroidir les œufs dans l’eau froide après cuisson. Réserver au réfrigérateur jusqu’au service.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-oeufs-mimosa-i0",
+        "quantity": "8",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-oeufs-mimosa-i1",
+        "quantity": "100",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-oeufs-mimosa-i2",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "moutarde douce",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-oeufs-mimosa-i3",
+        "quantity": "10",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-oeufs-mimosa-i4",
+        "quantity": "100",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "pour servir",
+        "group": ""
+      },
+      {
+        "id": "famille-oeufs-mimosa-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-oeufs-mimosa-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "paprika doux",
+        "detail": "facultatif",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-oeufs-mimosa-s0",
+        "group": "",
+        "title": "Cuire les œufs",
+        "text": "Plonger doucement les œufs dans une casserole d’eau frémissante. Cuire environ 10 minutes pour obtenir des jaunes durs. Refroidir immédiatement dans un grand volume d’eau froide.",
+        "minutes": "10",
+        "photos": []
+      },
+      {
+        "id": "famille-oeufs-mimosa-s1",
+        "group": "",
+        "title": "Préparer les jaunes",
+        "text": "Écaler les œufs et les couper en deux dans la longueur. Retirer délicatement les jaunes. Réserver deux jaunes pour la décoration et écraser les autres à la fourchette.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-oeufs-mimosa-s2",
+        "group": "",
+        "title": "Faire la farce",
+        "text": "Mélanger les jaunes écrasés avec mayonnaise, moutarde et la moitié de la ciboulette ciselée. Poivrer, goûter et ajuster.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-oeufs-mimosa-s3",
+        "group": "",
+        "title": "Garnir",
+        "text": "Répartir la farce dans les demi-blancs. Passer les jaunes réservés à travers une petite passoire au-dessus des œufs. Parsemer du reste de ciboulette et, éventuellement, d’un peu de paprika.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-oeufs-mimosa-s4",
+        "group": "",
+        "title": "Servir frais",
+        "text": "Réfrigérer 30 minutes. Disposer sur la salade lavée et essorée au moment de servir.",
+        "minutes": "30",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
   }
 ]

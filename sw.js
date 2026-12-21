@@ -1,4 +1,4 @@
-const CACHE='popote-0c1a6f7f60af';
+const CACHE='popote-901445b32df2';
 const FILES=["./.nojekyll","./app.js","./catalog-legacy.json","./dish-blanquette.jpg","./dish-chakchouka.jpg","./dish-couscous.jpg","./dish-filet-mignon.jpg","./dish-fraisier.jpg","./dish-gratin.jpg","./dish-mafe.jpg","./dish-pains-chocolat.jpg","./dish-pot-au-feu.jpg","./dish-poulet-curry.jpg","./dish-riz-au-lait.jpg","./dish-rougail.jpg","./dish-saucisses-chou.jpg","./dish-tacos.jpg","./dish-tarte-normande.jpg","./dish-tiramisu-verrines.jpg","./dish-tiramisu.jpg","./dish-veloute.jpg","./dish-wok.jpg","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./seeds.json","./styles.css"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('popote-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

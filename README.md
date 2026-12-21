@@ -2,7 +2,7 @@
 
 Les bonnes recettes se partagent.
 
-Application web installable, sans compte, avec 19 recettes familiales révisées pour 4 personnes et 19 illustrations photographiques générées. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+Application web installable, sans compte, avec 27 recettes familiales pour 4 personnes, dont 19 issues de Keep avec illustrations et 8 nouvelles fiches. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
 ## Ouvrir et installer
 
@@ -10,7 +10,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.2.1.zip](./Popote-sources-v0.2.1.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.3.0.zip](./Popote-sources-v0.3.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 

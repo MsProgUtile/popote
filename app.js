@@ -301,7 +301,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=2;
+const CATALOG_REVISION=3;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -309,10 +309,19 @@ function canonical(value){
 }
 const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
 function updateCatalog(current,legacy,revised){
-  const next=clone(current);let replaced=0,preserved=0;
-  if((current.catalogRevision??1)>=CATALOG_REVISION)return {state:next,replaced,preserved};
+  const next=clone(current);let replaced=0,preserved=0,added=0;
+  const previous=current.catalogRevision??1;
+  if(previous>=CATALOG_REVISION)return {state:next,replaced,preserved,added};
   for(const latest of revised){
     const index=next.recipes.findIndex(r=>r.id===latest.id);
+    if((latest.introducedIn??1)>previous){
+      if(index<0&&!next.recipes.some(r=>r.catalogOriginalId===latest.id)){
+        next.recipes.push(clone(latest));next.progress[latest.id]=newProgress();added++;
+      }
+      continue;
+    }
+    // Revision 3 adds recipes; revision 2 recipes already migrated stay untouched.
+    if(previous>=(latest.catalogRevision??2))continue;
     // A deleted recipe stays deleted. Personal additions are never touched.
     if(index<0)continue;
     const old=legacy.find(r=>r.id===latest.id);
@@ -320,13 +329,13 @@ function updateCatalog(current,legacy,revised){
       next.recipes[index]=clone(latest);replaced++;
       const progress=next.progress[latest.id];
       if(progress){progress.ingredients=progress.ingredients.filter(id=>latest.ingredients.some(i=>i.id===id));progress.steps=progress.steps.filter(id=>latest.steps.some(s=>s.id===id));progress.servings=null;}
-    }else if(!next.recipes.some(r=>r.catalogOriginalId===latest.id&&r.catalogRevision===CATALOG_REVISION)){
+    }else if(!next.recipes.some(r=>r.catalogOriginalId===latest.id&&r.catalogRevision===latest.catalogRevision)){
       // Keep the user's edited version, and add the revised recipe alongside it.
       const fresh=clone(latest);fresh.id=uid();fresh.catalogOriginalId=latest.id;next.recipes.push(fresh);next.progress[fresh.id]=newProgress();preserved++;
     }
   }
   next.catalogRevision=CATALOG_REVISION;
-  return {state:next,replaced,preserved};
+  return {state:next,replaced,preserved,added};
 }
 
 
@@ -559,7 +568,7 @@ async function start(){
       try{
         const response=await fetch(new URL('seeds.json',base));if(!response.ok)throw new Error('Les recettes de départ sont indisponibles.');
         const recipes=await response.json();recipes.forEach(validateRecipe);
-        if(state){const legacyResponse=await fetch(new URL('catalog-legacy.json',base));if(!legacyResponse.ok)throw new Error('La mise à jour des recettes attend une connexion.');const legacy=await legacyResponse.json();const update=updateCatalog(state,legacy,recipes);state=update.state;if(update.replaced||update.preserved)toast(`${update.replaced+update.preserved} recettes familiales mises à jour pour 4 personnes.${update.preserved?' Vos versions modifiées ont été conservées.':''}`);}
+        if(state){const legacyResponse=await fetch(new URL('catalog-legacy.json',base));if(!legacyResponse.ok)throw new Error('La mise à jour des recettes attend une connexion.');const legacy=await legacyResponse.json();const update=updateCatalog(state,legacy,recipes);state=update.state;if(update.added||update.replaced||update.preserved)toast(`${update.added?update.added+' nouvelles recettes ajoutées. ':''}${update.replaced+update.preserved?(update.replaced+update.preserved)+' recettes familiales mises à jour. ':''}${update.preserved?'Vos versions modifiées ont été conservées.':''}`);}
         else state={schema:1,catalogRevision:CATALOG_REVISION,recipes,favorites:[],categories:[],progress:Object.create(null),timers:[]};
       }catch(error){if(!state)throw error;toast('Les nouvelles recettes seront récupérées à la prochaine connexion.');}
     }
