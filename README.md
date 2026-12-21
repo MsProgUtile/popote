@@ -14,7 +14,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.5.0.zip](./Popote-sources-v0.5.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.5.1.zip](./Popote-sources-v0.5.1.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 
