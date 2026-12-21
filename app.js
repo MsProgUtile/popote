@@ -199,7 +199,7 @@ async function readZip(file) {
 
 
 // ----- archive.js -----
-const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','originalText','importWarning'];
+const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','photoCredit','originalText','importWarning'];
 const tag=(name,value)=>`<${name}>${esc(value)}</${name}>`;
 function recipesXML(recipes) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<popote version="1">${recipes.map(r=>`<recipe id="${esc(r.id)}" servings="${r.servings??''}">${textFields.map(f=>tag(f,r[f]??'')).join('')}<ingredients>${r.ingredients.map(i=>`<ingredient id="${esc(i.id)}">${['group','quantity','unit','name','detail'].map(f=>tag(f,i[f])).join('')}</ingredient>`).join('')}</ingredients><steps>${r.steps.map(s=>`<step id="${esc(s.id)}">${['group','title','text','minutes'].map(f=>tag(f,s[f]??'')).join('')}<photos>${(s.photos??[]).map(p=>tag('photo',p)).join('')}</photos></step>`).join('')}</steps></recipe>`).join('')}</popote>`;
@@ -256,6 +256,36 @@ async function importArchive(file) {
 }
 
 
+// ----- catalog.js -----
+const CATALOG_REVISION=2;
+function canonical(value){
+  if(Array.isArray(value))return value.map(canonical);
+  if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
+  return value;
+}
+const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
+function updateCatalog(current,legacy,revised){
+  const next=clone(current);let replaced=0,preserved=0;
+  if((current.catalogRevision??1)>=CATALOG_REVISION)return {state:next,replaced,preserved};
+  for(const latest of revised){
+    const index=next.recipes.findIndex(r=>r.id===latest.id);
+    // A deleted recipe stays deleted. Personal additions are never touched.
+    if(index<0)continue;
+    const old=legacy.find(r=>r.id===latest.id);
+    if(old&&same(next.recipes[index],old)){
+      next.recipes[index]=clone(latest);replaced++;
+      const progress=next.progress[latest.id];
+      if(progress){progress.ingredients=progress.ingredients.filter(id=>latest.ingredients.some(i=>i.id===id));progress.steps=progress.steps.filter(id=>latest.steps.some(s=>s.id===id));progress.servings=null;}
+    }else if(!next.recipes.some(r=>r.catalogOriginalId===latest.id&&r.catalogRevision===CATALOG_REVISION)){
+      // Keep the user's edited version, and add the revised recipe alongside it.
+      const fresh=clone(latest);fresh.id=uid();fresh.catalogOriginalId=latest.id;next.recipes.push(fresh);next.progress[fresh.id]=newProgress();preserved++;
+    }
+  }
+  next.catalogRevision=CATALOG_REVISION;
+  return {state:next,replaced,preserved};
+}
+
+
 // ----- app.js -----
 const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./styles.css',import.meta.url).href;document.head.append(style);
 const base=new URL('./',import.meta.url);
@@ -306,7 +336,7 @@ function getRecipe(){return state.recipes.find(r=>r.id===route.split('/')[1]);}
 function progressFor(id){return state.progress[id]??newProgress();}
 function allCategories(){return [...new Set([...CATEGORIES,...state.categories,...state.recipes.map(r=>r.category)])].filter(Boolean);}
 function placeholder(recipe){return `<div class="placeholder ${recipe.category==='Dessert'?'dessert':recipe.category==='Soupe'?'soup':''}">${icon(recipe.category==='Dessert'?'cake':'pot')}</div>`;}
-function photo(recipe,klass=''){const src=urlFor(recipe.photo);return `<div class="${klass}">${src?`<img src="${esc(src)}" alt="${esc(recipe.title)}" loading="lazy">`:placeholder(recipe)}</div>`;}
+function photo(recipe,klass=''){const src=urlFor(recipe.photo);return `<div class="${klass}">${src?`<img src="${esc(src)}" alt="${esc(recipe.title)}" loading="lazy">`:placeholder(recipe)}${src&&klass==='detail-cover'&&recipe.photoCredit?`<span class="photo-credit">${esc(recipe.photoCredit)}</span>`:''}</div>`;}
 function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span>${registration?.waiting?'<button class="update-button" data-action="update">Mise à jour disponible</button>':''}<button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header>`;}
 function nav(){return `<nav class="bottom-nav" aria-label="Navigation principale"><button data-action="home" class="${!favoritesOnly&&!draft?'active':''}">${icon('book')}Mon carnet</button><button data-action="favorites" class="${favoritesOnly?'active':''}">${icon('heart')}Favoris</button><button data-action="new" class="add-nav">${icon('plus')}Créer</button><button data-action="import">${icon('download')}Importer</button><button data-action="settings">${icon('more')}Plus</button></nav>`;}
 function card(r){return `<article class="recipe-card"><a class="recipe-link" href="#recipe/${esc(r.id)}" data-nav>${photo(r,'recipe-thumb')}<div class="recipe-info"><span class="category-label">${esc(r.category)}</span><h3>${esc(r.title)}</h3><div class="recipe-meta">${r.prep||r.cook?`<span>${icon('clock')}${esc(r.prep||r.cook)}</span>`:''}<span>${icon('people')}${r.servings?`${r.servings} pers.`:'À préciser'}</span></div></div></a><button class="favorite ${state.favorites.includes(r.id)?'selected':''}" data-action="favorite" data-id="${esc(r.id)}" aria-label="${state.favorites.includes(r.id)?'Retirer des favoris':'Ajouter aux favoris'} : ${esc(r.title)}" aria-pressed="${state.favorites.includes(r.id)}">${icon('heart')}</button></article>`;}
@@ -387,7 +417,7 @@ function showImport(incoming){
 }
 function exportSelection(){dialogForm('Quelles recettes partager ?',`<p>Les photos voyagent avec les recettes dans un seul ZIP.</p><div class="dialog-list">${state.recipes.map(r=>`<label class="check-row"><input type="checkbox" name="recipe" value="${esc(r.id)}"><span>${esc(r.title)}</span></label>`).join('')}</div>`,'Préparer le ZIP',async data=>{const ids=data.getAll('recipe'),recipes=state.recipes.filter(r=>ids.includes(r.id));if(!recipes.length)throw new Error('Choisissez au moins une recette.');await exportRecipes(recipes);return false;});}
 function settings(){
-  const form=dialogForm('Votre carnet, à votre façon',`<div class="settings-options"><button type="button" class="button secondary" data-setting="backup">${icon('download')}Sauvegarder tout mon carnet</button><button type="button" class="button ghost" data-setting="import">${icon('upload')}Importer ou restaurer un ZIP</button><button type="button" class="button ghost" data-setting="categories">${icon('book')}Gérer mes catégories</button><button type="button" class="button ghost" data-setting="install">${icon('phone')}Installer sur mon téléphone</button><button type="button" class="button ghost" data-setting="help">${icon('leaf')}Comment ça marche ?</button></div><p class="mini-note" style="margin-top:20px">Sans compte. Vos recettes et vos photos restent dans ce navigateur. Une sauvegarde ZIP permet de changer de téléphone ou de récupérer le carnet si les données du site sont effacées.</p><p class="version">Popote · version 0.1.0 · Application web</p>`,null,null,{cancel:'Fermer'});
+  const form=dialogForm('Votre carnet, à votre façon',`<div class="settings-options"><button type="button" class="button secondary" data-setting="backup">${icon('download')}Sauvegarder tout mon carnet</button><button type="button" class="button ghost" data-setting="import">${icon('upload')}Importer ou restaurer un ZIP</button><button type="button" class="button ghost" data-setting="categories">${icon('book')}Gérer mes catégories</button><button type="button" class="button ghost" data-setting="install">${icon('phone')}Installer sur mon téléphone</button><button type="button" class="button ghost" data-setting="help">${icon('leaf')}Comment ça marche ?</button></div><p class="mini-note" style="margin-top:20px">Sans compte. Vos recettes et vos photos restent dans ce navigateur. Une sauvegarde ZIP permet de changer de téléphone ou de récupérer le carnet si les données du site sont effacées.</p><p class="version">Popote · version 0.2.0 · Application web</p>`,null,null,{cancel:'Fermer'});
   form.querySelectorAll('[data-setting]').forEach(button=>button.onclick=async()=>{try{switch(button.dataset.setting){case'backup':await exportRecipes(state.recipes,true);break;case'import':modal.close();chooseImport();break;case'categories':manageCategories();break;case'install':installHelp();break;case'help':showHelp();break;}}catch(error){toast(error.message,true);}});
 }
 function manageCategories(){const form=dialogForm('Mes catégories',`<div class="dialog-list">${allCategories().map(c=>`<div class="category-item"><span>${esc(c)}</span>${!CATEGORIES.includes(c)?`<button type="button" data-remove-category="${esc(c)}" aria-label="Supprimer ${esc(c)}">${icon('trash')}</button>`:''}</div>`).join('')}</div><label class="field">Nouvelle catégorie<input name="category" maxlength="80" placeholder="Ex. Brunch" required></label><p class="mini-note">Supprimer une catégorie personnelle range ses recettes dans « Autre ».</p>`,'Ajouter',async data=>{const value=String(data.get('category')).trim();if(!value)return false;await commit(next=>{if(!allCategories().some(c=>fold(c)===fold(value)))next.categories.push(value);});render();manageCategories();return false;});form.querySelectorAll('[data-remove-category]').forEach(button=>button.onclick=async()=>{try{const name=button.dataset.removeCategory;await commit(next=>{next.categories=next.categories.filter(c=>c!==name);for(const r of next.recipes)if(r.category===name)r.category='Autre';});if(category===name)category='';render();manageCategories();}catch(error){toast(error.message,true);}});}
@@ -470,11 +500,26 @@ async function setupSW(){
     if(registration.waiting)render();
   }catch(error){console.warn('Hors connexion non préparé',error);toast('Le mode hors connexion n’a pas pu être préparé. Réessayez avec Internet.',true);}
 }
+async function loadBuiltinImages(recipes){
+  const additions=new Map();let missing=0;
+  const ids=[...referencedImages(recipes)].filter(id=>/^dish-[a-z-]+\.jpg$/.test(id)&&!images.has(id));
+  await Promise.all(ids.map(async id=>{try{const response=await fetch(new URL(id,base));if(!response.ok)throw new Error('Photo indisponible');const blob=await response.blob();if(!blob.size)throw new Error('Photo vide');additions.set(id,blob);}catch{missing++;}}));
+  if(missing)toast('Certaines photos seront chargées à la prochaine connexion.');
+  return additions;
+}
 async function start(){
   try{
     const saved=await readAll();images=saved.images;
-    if(saved.state){state=saved.state;}
-    else{const response=await fetch(new URL('seeds.json',base));if(!response.ok)throw new Error('Les recettes de départ sont indisponibles.');const recipes=await response.json();recipes.forEach(validateRecipe);state={schema:1,recipes,favorites:[],categories:[],progress:Object.create(null),timers:[]};await write(state);}
+    state=saved.state;
+    if(!state||(state.catalogRevision??1)<CATALOG_REVISION){
+      try{
+        const response=await fetch(new URL('seeds.json',base));if(!response.ok)throw new Error('Les recettes de départ sont indisponibles.');
+        const recipes=await response.json();recipes.forEach(validateRecipe);
+        if(state){const legacyResponse=await fetch(new URL('catalog-legacy.json',base));if(!legacyResponse.ok)throw new Error('La mise à jour des recettes attend une connexion.');const legacy=await legacyResponse.json();const update=updateCatalog(state,legacy,recipes);state=update.state;if(update.replaced||update.preserved)toast(`${update.replaced+update.preserved} recettes familiales mises à jour pour 4 personnes.${update.preserved?' Vos versions modifiées ont été conservées.':''}`);}
+        else state={schema:1,catalogRevision:CATALOG_REVISION,recipes,favorites:[],categories:[],progress:Object.create(null),timers:[]};
+      }catch(error){if(!state)throw error;toast('Les nouvelles recettes seront récupérées à la prochaine connexion.');}
+    }
+    const additions=await loadBuiltinImages(state.recipes);await write(state,additions);for(const [id,blob] of additions)images.set(id,blob);
     route=location.hash.slice(1)||'home';render();await tick();setInterval(tick,1000);setupSW();
   }catch(error){console.error(error);app.innerHTML=`<main id="main"><h1>Le carnet n’a pas pu s’ouvrir</h1><p class="prose">${esc(error.message)}</p><p>Vérifiez que le stockage du navigateur est autorisé, puis rechargez la page.</p><button class="button" onclick="location.reload()">Réessayer</button></main>`;}
 }
