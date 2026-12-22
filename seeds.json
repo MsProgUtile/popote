@@ -7059,5 +7059,1109 @@
     "catalogRevision": 6,
     "introducedIn": 6,
     "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-tartiflette-traditionnelle",
+    "title": "Tartiflette traditionnelle à la raclette",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "55 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nGrande poêle\nGrand plat à gratin\nFour",
+    "notes": "Variante familiale de la tartiflette traditionnelle : ajout de 400 g de fromage à raclette pour 4 personnes au-dessus de la première couche de pommes de terre, avant la seconde couche. Les 750 g de reblochon restent sur le dessus. Version généreuse, sans crème ajoutée.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-tartiflette-traditionnelle.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-tartiflette-traditionnelle-i0",
+        "quantity": "1500",
+        "unit": "g",
+        "name": "pommes de terre à chair ferme",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i1",
+        "quantity": "750",
+        "unit": "g",
+        "name": "reblochon",
+        "detail": "pour le dessus",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "fromage à raclette",
+        "detail": "en tranches, entre les deux couches",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i3",
+        "quantity": "300",
+        "unit": "g",
+        "name": "lardons fumés",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i4",
+        "quantity": "300",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i5",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin blanc sec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i6",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "seulement si nécessaire",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-tartiflette-traditionnelle-s0",
+        "title": "Cuire les pommes de terre",
+        "text": "Laver les pommes de terre. Les cuire avec leur peau dans une grande casserole d’eau salée pendant 20 à 25 minutes : elles doivent rester suffisamment fermes pour être coupées. Égoutter, laisser tiédir, puis éplucher et couper en rondelles.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-s1",
+        "title": "Préparer les oignons et la garniture",
+        "text": "Émincer les oignons. Faire revenir les lardons dans une grande poêle, puis ajouter les oignons. Laisser fondre environ 10 minutes en remuant.",
+        "minutes": "13",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-s2",
+        "title": "Réduire le liquide",
+        "text": "Verser le vin blanc et laisser réduire 3 à 5 minutes. Ajouter les pommes de terre et mélanger délicatement. Poivrer et goûter avant de saler : les fromages et les lardons apportent déjà du sel.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-s3",
+        "title": "Monter les deux couches",
+        "text": "Préchauffer le four à 200 °C. Frotter un grand plat à gratin avec l’ail. Répartir la moitié des pommes de terre aux lardons et aux oignons au fond. Recouvrir cette première couche avec les 400 g de fromage à raclette en tranches. Ajouter ensuite le reste des pommes de terre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-s4",
+        "title": "Ajouter le fromage du dessus",
+        "text": "Couper le reblochon dans l’épaisseur. Poser les morceaux sur les pommes de terre, croûte vers le haut. Le reblochon reste sur le dessus et la raclette entre les deux couches.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-traditionnelle-s5",
+        "title": "Gratiner",
+        "text": "Enfourner 20 à 25 minutes à 200 °C jusqu’à ce que les fromages soient bien fondus et le dessus gratiné. Servir chaud.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-tartiflette-halal",
+    "title": "Tartiflette halal au poulet fumé et à la raclette",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "1 h",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nGrande poêle\nGrand plat à gratin\nFour",
+    "notes": "Version sans porc ni vin : poulet fumé certifié halal et bouillon de légumes sans alcool. Choisir les deux fromages conformes aux exigences halal des convives, notamment pour la présure ou la certification. Les 400 g de raclette se placent au-dessus de la première couche de pommes de terre ; les 750 g de fromage à tartiflette couvrent la seconde couche.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-tartiflette-halal.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-tartiflette-halal-i0",
+        "quantity": "1500",
+        "unit": "g",
+        "name": "pommes de terre à chair ferme",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i1",
+        "quantity": "750",
+        "unit": "g",
+        "name": "fromage à tartiflette",
+        "detail": "certifié halal ou conforme aux exigences des convives, pour le dessus",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "fromage à raclette",
+        "detail": "adapté aux exigences halal des convives, entre les deux couches",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i3",
+        "quantity": "300",
+        "unit": "g",
+        "name": "poulet fumé",
+        "detail": "certifié halal, en dés",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i4",
+        "quantity": "300",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i5",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "bouillon de légumes",
+        "detail": "sans alcool, reconstitué",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i6",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i7",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tartiflette-halal-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "seulement si nécessaire",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-tartiflette-halal-s0",
+        "title": "Cuire les pommes de terre",
+        "text": "Laver les pommes de terre. Les cuire avec leur peau dans une grande casserole d’eau salée pendant 20 à 25 minutes : elles doivent rester suffisamment fermes pour être coupées. Égoutter, laisser tiédir, puis éplucher et couper en rondelles.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-halal-s1",
+        "title": "Préparer les oignons et la garniture",
+        "text": "Émincer les oignons. Chauffer l’huile et les faire fondre environ 10 minutes sans les brûler. Ajouter les dés de poulet fumé certifié halal et faire revenir 3 minutes.",
+        "minutes": "13",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-halal-s2",
+        "title": "Réduire le liquide",
+        "text": "Verser le bouillon de légumes sans alcool et laisser réduire 3 à 5 minutes. Ajouter les pommes de terre, mélanger délicatement et poivrer. La préparation doit être moelleuse sans baigner dans le liquide. Goûter avant de saler.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-halal-s3",
+        "title": "Monter les deux couches",
+        "text": "Préchauffer le four à 200 °C. Frotter un grand plat à gratin avec l’ail. Répartir la moitié des pommes de terre au poulet et aux oignons au fond. Recouvrir cette première couche avec les 400 g de fromage à raclette adapté aux exigences halal des convives. Ajouter ensuite le reste des pommes de terre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-halal-s4",
+        "title": "Ajouter le fromage du dessus",
+        "text": "Répartir le fromage à tartiflette conforme aux exigences halal des convives sur le dessus, coupé dans l’épaisseur si son format le permet, croûte vers le haut. Ce fromage s’ajoute à la raclette placée au milieu.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tartiflette-halal-s5",
+        "title": "Gratiner",
+        "text": "Enfourner 20 à 25 minutes à 200 °C jusqu’à ce que les fromages soient bien fondus et le dessus gratiné. Servir chaud.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-crepes-maison",
+    "title": "Crêpes maison au beurre",
+    "category": "Dessert",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "30 min",
+    "rest": "1 h",
+    "difficulty": "Facile",
+    "equipment": "Grand saladier\nFouet\nLouche\nPoêle à crêpes\nSpatule",
+    "notes": "La référence pour 4 personnes donne environ 16 grandes crêpes, selon le diamètre de la poêle et l’épaisseur. Correction validée : 100 g de beurre fondu, incorporés à la fin de la préparation de la pâte, après le lait et avant le repos. Les garnitures restent au choix et ne sont pas incluses dans les courses.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-crepes-maison.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-crepes-maison-i0",
+        "quantity": "300",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i1",
+        "quantity": "4",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i2",
+        "quantity": "75",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "fondu et tiédi, ajouté à la fin",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i4",
+        "quantity": "30",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i5",
+        "quantity": "8",
+        "unit": "g",
+        "name": "sucre vanillé",
+        "detail": "environ 1 sachet",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-crepes-maison-i7",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile neutre",
+        "detail": "pour graisser légèrement la poêle",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-crepes-maison-s0",
+        "title": "Mélanger les ingrédients secs",
+        "text": "Dans un grand saladier, mélanger la farine, le sucre, le sucre vanillé et la pincée de sel.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-crepes-maison-s1",
+        "title": "Ajouter les œufs et le lait",
+        "text": "Creuser un puits et ajouter les œufs. Fouetter en incorporant progressivement le lait, d’abord en petites quantités, pour éviter les grumeaux. La pâte doit être fluide. La mixer brièvement si nécessaire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-crepes-maison-s2",
+        "title": "Ajouter le beurre à la fin",
+        "text": "Faire fondre les 100 g de beurre puis les laisser tiédir. Lorsque la pâte aux œufs et au lait est homogène, incorporer le beurre fondu en dernier, en fouettant.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-crepes-maison-s3",
+        "title": "Laisser reposer",
+        "text": "Couvrir et laisser reposer la pâte 1 heure au réfrigérateur. La remuer doucement avant de cuire les crêpes.",
+        "minutes": "60",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-crepes-maison-s4",
+        "title": "Chauffer la poêle",
+        "text": "Chauffer une poêle à crêpes et la graisser très légèrement avec un peu de l’huile prévue, à l’aide d’un papier absorbant. Verser une petite louche et incliner la poêle pour répartir la pâte finement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-crepes-maison-s5",
+        "title": "Cuire les crêpes",
+        "text": "Cuire environ 1 minute sur la première face, jusqu’à ce que les bords se détachent, puis retourner et cuire 20 à 30 secondes sur l’autre face. Répéter jusqu’à épuisement de la pâte, en graissant seulement si nécessaire. Empiler les crêpes et les couvrir pour les garder souples.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-quiche-lorraine",
+    "title": "Quiche lorraine traditionnelle",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à tarte de 26 à 28 cm\nFour\nPapier cuisson et poids de cuisson\nPoêle\nSaladier\nFouet",
+    "notes": "Version traditionnelle sans fromage râpé. Variante halal : remplacer les 250 g de lardons fumés de porc par 250 g de lardons de dinde certifiés halal, en conservant le reste de la recette. Vérifier également que la pâte brisée convient aux convives. Cette alternative figure uniquement dans les notes pour éviter de compter deux charcuteries dans la liste de courses. Moule de 26 à 28 cm avec un bord assez haut pour contenir l’appareil.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-quiche-lorraine.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-quiche-lorraine-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "pâte brisée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i1",
+        "quantity": "250",
+        "unit": "g",
+        "name": "lardons fumés",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i2",
+        "quantity": "4",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i3",
+        "quantity": "30",
+        "unit": "cl",
+        "name": "crème fraîche entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i4",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait entier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i5",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-lorraine-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "uniquement si nécessaire",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-quiche-lorraine-s0",
+        "title": "Foncer le moule",
+        "text": "Préchauffer le four à 180 °C. Étaler la pâte dans le moule et piquer le fond. Couvrir de papier cuisson puis de poids de cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-lorraine-s1",
+        "title": "Précuire la pâte",
+        "text": "Enfourner 10 minutes, retirer les poids et le papier, puis poursuivre 5 minutes pour sécher légèrement le fond.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-lorraine-s2",
+        "title": "Dorer les lardons",
+        "text": "Faire revenir les lardons dans une poêle, puis les égoutter sur du papier absorbant. Pour la variante halal indiquée dans les notes, utiliser les lardons de dinde certifiés halal.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-lorraine-s3",
+        "title": "Faire l’appareil",
+        "text": "Battre les œufs avec la crème, le lait, la muscade et le poivre. Saler très peu, uniquement si nécessaire, selon les lardons. Ne pas ajouter de fromage râpé.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-lorraine-s4",
+        "title": "Garnir et cuire",
+        "text": "Répartir les lardons sur le fond précuit, puis verser l’appareil sans dépasser le bord. Cuire à 180 °C pendant 30 à 40 minutes : le dessus doit être doré et le centre pris.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-lorraine-s5",
+        "title": "Laisser reposer",
+        "text": "Sortir du four et attendre 10 minutes avant de découper, pour que les parts se tiennent. Servir chaud ou tiède.",
+        "minutes": "10",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-tomates-farcies-traditionnelles",
+    "title": "Tomates farcies traditionnelles",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "1 h",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grand plat à four\nSaladier\nPoêle\nCasserole\nCouteau",
+    "notes": "Référence généreuse : une très grosse tomate et 150 g de farce de viande par personne, avec 75 g de riz cru en accompagnement. Si les tomates sont plus petites, en prévoir deux par personne en conservant le même poids total. La chair à saucisse contient du porc. Le riz est cuit séparément pour garder une cuisson maîtrisée.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-tomates-farcies-traditionnelles.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "chair à saucisse de porc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "veau haché",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i2",
+        "quantity": "4",
+        "unit": "",
+        "name": "très grosses tomates à farcir",
+        "detail": "environ 1,2 à 1,5 kg au total",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i3",
+        "quantity": "150",
+        "unit": "g",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i4",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i5",
+        "quantity": "60",
+        "unit": "g",
+        "name": "pain de mie",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i6",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i7",
+        "quantity": "1",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i8",
+        "quantity": "15",
+        "unit": "g",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i9",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i10",
+        "quantity": "2",
+        "unit": "branches",
+        "name": "thym",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-i13",
+        "quantity": "300",
+        "unit": "g",
+        "name": "riz",
+        "detail": "poids cru, cuit séparément",
+        "group": "Accompagnement"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-tomates-farcies-traditionnelles-s0",
+        "title": "Préparer les tomates",
+        "text": "Laver les tomates et couper un chapeau. Les évider sans percer la peau, réserver leur chair et les laisser égoutter à l’envers pendant la préparation de la farce.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-s1",
+        "title": "Faire fondre l’oignon",
+        "text": "Faire tremper le pain de mie dans le lait. Émincer l’oignon et le faire fondre dans une cuillère à soupe d’huile pendant 5 à 8 minutes. Laisser tiédir.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-s2",
+        "title": "Mélanger la farce",
+        "text": "Dans un saladier, mélanger les 400 g de chair à saucisse de porc et les 200 g de veau haché avec l’oignon tiédi, l’ail haché, le pain imbibé, l’œuf et le persil ciselé. Poivrer et saler modérément, la chair à saucisse étant déjà assaisonnée.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-s3",
+        "title": "Farcir et mettre au four",
+        "text": "Préchauffer le four à 180 °C. Garnir les tomates sans trop tasser et les placer dans un plat. Répartir autour la chair de tomate concassée et le thym. Remettre les chapeaux, arroser avec les deux cuillères d’huile restantes et enfourner.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-s4",
+        "title": "Cuire à cœur",
+        "text": "Cuire 45 à 60 minutes à 180 °C, selon la taille des tomates. La farce doit être entièrement cuite à cœur. Prolonger si nécessaire en protégeant les chapeaux s’ils colorent trop. Arroser avec le jus du plat en cours de cuisson.",
+        "minutes": "60",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-traditionnelles-s5",
+        "title": "Cuire le riz et servir",
+        "text": "Pendant la fin de cuisson des tomates, cuire les 300 g de riz séparément selon les indications du paquet. Égoutter et servir avec les tomates et leur jus de cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-tomates-farcies-halal",
+    "title": "Tomates farcies halal au veau et au poulet",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "1 h",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grand plat à four\nSaladier\nPoêle\nCasserole\nCouteau",
+    "notes": "Version halal sans bœuf ni dinde : veau et haut de cuisse de poulet hachés certifiés halal. Le haut de cuisse garde la farce moelleuse. Référence : une très grosse tomate par personne, ou deux plus petites à poids total équivalent. Le riz est cuit séparément ; vérifier la cuisson complète de la farce à cœur.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-tomates-farcies-halal.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-tomates-farcies-halal-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "veau haché",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "haut de cuisse de poulet",
+        "detail": "désossé, haché, certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i2",
+        "quantity": "4",
+        "unit": "",
+        "name": "très grosses tomates à farcir",
+        "detail": "environ 1,2 à 1,5 kg au total",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i3",
+        "quantity": "150",
+        "unit": "g",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i4",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i5",
+        "quantity": "60",
+        "unit": "g",
+        "name": "pain de mie",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i6",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i7",
+        "quantity": "1",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i8",
+        "quantity": "15",
+        "unit": "g",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i9",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i10",
+        "quantity": "2",
+        "unit": "branches",
+        "name": "thym",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tomates-farcies-halal-i13",
+        "quantity": "300",
+        "unit": "g",
+        "name": "riz",
+        "detail": "poids cru, cuit séparément",
+        "group": "Accompagnement"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-tomates-farcies-halal-s0",
+        "title": "Préparer les tomates",
+        "text": "Laver les tomates et couper un chapeau. Les évider sans percer la peau, réserver leur chair et les laisser égoutter à l’envers pendant la préparation de la farce.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-halal-s1",
+        "title": "Faire fondre l’oignon",
+        "text": "Faire tremper le pain de mie dans le lait. Émincer l’oignon et le faire fondre dans une cuillère à soupe d’huile pendant 5 à 8 minutes. Laisser tiédir.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-halal-s2",
+        "title": "Mélanger la farce",
+        "text": "Dans un saladier, mélanger les 400 g de veau et les 200 g de haut de cuisse de poulet hachés certifiés halal, avec l’oignon tiédi, l’ail haché, le pain imbibé, l’œuf et le persil ciselé. Saler et poivrer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-halal-s3",
+        "title": "Farcir et mettre au four",
+        "text": "Préchauffer le four à 180 °C. Garnir les tomates sans trop tasser et les placer dans un plat. Répartir autour la chair de tomate concassée et le thym. Remettre les chapeaux, arroser avec les deux cuillères d’huile restantes et enfourner.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-halal-s4",
+        "title": "Cuire à cœur",
+        "text": "Cuire 45 à 60 minutes à 180 °C, selon la taille des tomates. La farce doit être entièrement cuite à cœur. Prolonger si nécessaire en protégeant les chapeaux s’ils colorent trop. Arroser avec le jus du plat en cours de cuisson.",
+        "minutes": "60",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tomates-farcies-halal-s5",
+        "title": "Cuire le riz et servir",
+        "text": "Pendant la fin de cuisson des tomates, cuire les 300 g de riz séparément selon les indications du paquet. Égoutter et servir avec les tomates et leur jus de cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-parmentier-canard",
+    "title": "Parmentier de canard confit aux oignons",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "55 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nPresse-purée\nGrande poêle\nPlat à gratin\nFour",
+    "notes": "Correction validée : un oignon par personne, soit 4 oignons pour la référence de 4 personnes, à la place des échalotes. Choisir 4 grosses cuisses de canard confites pour obtenir environ 700 à 800 g de chair désossée. Prélever la graisse de cuisson sur les cuisses confites. La purée contient 50 g de beurre et la finition les 10 g restants.",
+    "source": "Carnet familial — recette validée et corrigée pour Popote",
+    "photo": "dish-parmentier-canard.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-parmentier-canard-i0",
+        "quantity": "4",
+        "unit": "",
+        "name": "grosses cuisses de canard confites",
+        "detail": "environ 700 à 800 g de chair après désossage",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i1",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "pommes de terre à purée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i2",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "lait entier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i3",
+        "quantity": "60",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i4",
+        "quantity": "4",
+        "unit": "",
+        "name": "oignons",
+        "detail": "un par personne",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i6",
+        "quantity": "15",
+        "unit": "g",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i7",
+        "quantity": "40",
+        "unit": "g",
+        "name": "chapelure",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i8",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "graisse de canard",
+        "detail": "à prélever sur les cuisses confites",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i9",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "selon le confit",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-canard-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-parmentier-canard-s0",
+        "title": "Effilocher le canard",
+        "text": "Réchauffer doucement les cuisses pour dégager la graisse. Prélever les deux cuillères de graisse nécessaires. Retirer la peau et les os, puis effilocher la chair. Vérifier soigneusement l’absence de petits os.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-canard-s1",
+        "title": "Cuire les pommes de terre",
+        "text": "Éplucher et couper les pommes de terre en morceaux réguliers. Les cuire à l’eau salée pendant 20 à 25 minutes, jusqu’à ce qu’elles soient tendres. Bien les égoutter.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-canard-s2",
+        "title": "Préparer la purée",
+        "text": "Écraser les pommes de terre au presse-purée. Incorporer progressivement le lait chaud, les 50 g de beurre prévus pour la purée et la muscade. Goûter et ajuster l’assaisonnement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-canard-s3",
+        "title": "Fondre les oignons et ajouter le canard",
+        "text": "Éplucher et émincer les 4 oignons. Les faire fondre dans les deux cuillères de graisse de canard à feu doux à moyen pendant 15 à 20 minutes, jusqu’à ce qu’ils soient tendres. Remuer régulièrement. Ajouter l’ail haché, puis le canard et le persil ciselé. Réchauffer quelques minutes et poivrer.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-canard-s4",
+        "title": "Monter le parmentier",
+        "text": "Préchauffer le four à 200 °C. Répartir le canard et les oignons au fond d’un plat à gratin. Couvrir de purée et tracer des sillons à la fourchette. Saupoudrer de chapelure et répartir les 10 g de beurre restants en petits morceaux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-canard-s5",
+        "title": "Faire gratiner",
+        "text": "Enfourner 20 à 25 minutes à 200 °C, jusqu’à ce que le dessus soit bien doré et le plat chaud à cœur. Servir dès la sortie du four.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 7,
+    "introducedIn": 7,
+    "updatedAt": "2026-12-22T19:40:00.000Z"
   }
 ]

@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.8.0";
+const APP_VERSION="0.9.0";
 
 
 // ----- core.js -----
@@ -274,9 +274,9 @@ function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
   // Prepared products are classified before their meat, vegetable or fruit names.
-  if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines de sesame|sriracha)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines de sesame|sriracha|chapelure)\b/))return SHOPPING_CATEGORIES[6];
   if(has(/\b(?:burrata|halloumi|feta|comte|chevre|bleu|roquefort|reblochon)\b/))return SHOPPING_CATEGORIES[4];
-  if(has(/\b(?:romaine|roquette|laitue|concombre|menthe|basilic|courge|manioc|radis|aneth|cerfeuil|mesclun)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\b(?:romaine|roquette|laitue|concombre|menthe|basilic|courge|manioc|radis|aneth|cerfeuil|mesclun|thym)\b/))return SHOPPING_CATEGORIES[2];
   if(has(/\bpasteque\b/))return SHOPPING_CATEGORIES[3];
   if(has(/\banchois\b/))return SHOPPING_CATEGORIES[1];
   if(has(/\bedamame\b/))return SHOPPING_CATEGORIES[5];
@@ -467,7 +467,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=6;
+const CATALOG_REVISION=7;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
