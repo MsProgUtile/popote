@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.5.1";
+const APP_VERSION="0.6.0";
 
 
 // ----- core.js -----
@@ -65,6 +65,9 @@ function cookingQuantity(item,base,people,category='') {
         else if(value>=0.125)value=0.125;
       }
     }
+    // Whole produce and pieces use whole units, including fractional reference quantities.
+    // Keep simple fractions for baking eggs and small aromatic measures.
+    if(count&&value>0&&!(pastry&&eggs)&&!/(bouquet|branche|pincee|botte|feuille|vanille)/.test(name+' '+unit))value=Math.max(1,Math.round(value));
     return kitchenNumber(value,fragments);
   }
   const parsed=numberOf(item.quantity);if(Number.isFinite(parsed))return format(parsed);
@@ -246,6 +249,50 @@ async function readZip(file) {
 }
 
 
+// ----- shopping-categories.js -----
+const SHOPPING_CATEGORIES=[
+  'Viandes et charcuterie',
+  'Poissons et fruits de mer',
+  'Légumes et herbes',
+  'Fruits',
+  'Crèmerie et œufs',
+  'Féculents et légumineuses',
+  'Épicerie salée et condiments',
+  'Épicerie sucrée et pâtisserie',
+  'Boulangerie',
+  'Boissons et vins',
+  'Autres'
+];
+function groceryWords(value){return fold(value).replace(/\u0153/g,'oe').replace(/[\u2018\u2019]/g,"'").replace(/\s+/g,' ').trim();}
+
+function isCookingWater(name){
+  const text=groceryWords(name).replace(/\([^)]*\)/g,'').trim();
+  return /^eau(?:\s+(?:chaude|froide|tiede|bouillante|fremissante|potable|filtree|du robinet|de cuisson|a temperature ambiante|plate|minerale|gazeuse|pour\b.*|selon\b.*|si besoin\b.*))*$/.test(text);
+}
+
+function shoppingCategory(name){
+  const text=groceryWords(name);
+  const has=pattern=>pattern.test(text);
+  // Prepared products are classified before their meat, vegetable or fruit names.
+  if(has(/\b(?:pate (?:sablee|brisee|feuilletee)|sirop|confiture)\b/))return SHOPPING_CATEGORIES[7];
+  if(has(/\b(?:bouillon|fond de|bisque|soupe de|sauce|vinaigre|moutarde|cornichon|harissa|concentre de tomates?|tomates? (?:concassees?|pelees?)|huile|mayonnaise|pate de curry|pate d'arachide)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:lait|creme) de coco\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:pain|pains|baguette|brioche|croissant|tortillas?)\b/))return SHOPPING_CATEGORIES[8];
+  if(has(/\bos a moelle\b/))return SHOPPING_CATEGORIES[0];
+  if(has(/\bjalapenos?\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:boeuf|veau|porc|agneau|poulet|dinde|canard|lapin|lardon|lardons|saucisse|saucisses|merguez|jambon|bacon|chorizo)\b/))return SHOPPING_CATEGORIES[0];
+  if(has(/\b(?:poisson|colin|saumon|haddock|thon|cabillaud|merlu|crevette|crevettes|moule|moules|saint-jacques|homard|crabe|sardine|sardines|truite)\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\b(?:pomme[s]? de terre|patate douce|carotte|carottes|courgette|courgettes|aubergine|aubergines|navet|navets|poireau|poireaux|oignon|oignons|ail|echalote|champignon|champignons|chou|choux|brocoli|salade|tomate|tomates|poivron|poivrons|celeri|pak-choi|haricot mungo|mini-epis|coriandre|persil|ciboulette|gingembre|citronnelle|bouquet garni|branche[s]? de thym)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\b(?:pomme|pommes|poire|poires|citron|citrons|orange|oranges|fraise|fraises|framboise|banane|mangue|peche|peches|abricot|kiwi|ananas|avocat|avocats)\b/))return SHOPPING_CATEGORIES[3];
+  if(has(/\b(?:lait|creme|beurre|fromage|mascarpone|emmental|parmesan|mozzarella|yaourt|oeuf|oeufs)\b/))return SHOPPING_CATEGORIES[4];
+  if(has(/\b(?:riz|semoule|lentille|lentilles|pois chiches|pates|lasagne|lasagnes|vermicelle|vermicelles|quinoa|boulgour)\b/))return SHOPPING_CATEGORIES[5];
+  if(has(/\b(?:sucre|chocolat|cacao|vanille|farine|fecule|gelatine|levure|miel|edulcorant|amande|amandes|biscuit|biscuits|pate sablee|pate brisee|sirop)\b/))return SHOPPING_CATEGORIES[7];
+  if(has(/\b(?:vin|cidre|biere|rhum|calvados|amaretto|marsala|cafe|jus|eau-de-vie)\b/))return SHOPPING_CATEGORIES[9];
+  if(has(/\b(?:sel|poivre|piment|paprika|safran|curry|cumin|curcuma|colombo|massale|muscade|herbes|girofle|laurier|epice|epices|ras el-hanout)\b/))return SHOPPING_CATEGORIES[6];
+  return SHOPPING_CATEGORIES[10];
+}
+
+
 // ----- shopping.js -----
 const shopPlurals=new Map(Object.entries({oeufs:'oeuf',oignons:'oignon',pommes:'pomme',carottes:'carotte',courgettes:'courgette',tomates:'tomate',citrons:'citron',verts:'vert',jaunes:'jaune',blancs:'blanc',poivrons:'poivron',rouges:'rouge',gousses:'gousse',branches:'branche',clous:'clou',feuilles:'feuille',tiges:'tige',champignons:'champignon',navets:'navet',poireaux:'poireau',filets:'filet'}));
 function shopWords(value){return fold(value).replace(/œ/g,'oe').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();}
@@ -286,7 +333,7 @@ function buildShoppingList(recipes,shopping){
   for(const selection of selected){
     const recipe=byId.get(selection.id),ratio=recipe.servings?selection.servings/recipe.servings:1;
     for(const ingredient of recipe.ingredients){
-      if(!ingredient.name?.trim())continue;
+      if(!ingredient.name?.trim()||isCookingWater(ingredient.name))continue;
       const name=shopName(ingredient.name),unit=shopUnit(ingredient.unit),quantity=shopNumber(ingredient.quantity);
       const numeric=Number.isFinite(quantity)&&quantity>=0;
       const unspecified=!String(ingredient.quantity??'').trim();
@@ -302,13 +349,16 @@ function buildShoppingList(recipes,shopping){
   return [...groups.values()].map(item=>{
     item.total=shopRound(item.total);
     let amount=item.total;
+    const whole=item.family==='count'||/^unit:(?:piece|unite|gousse|botte|bouquet|branche|feuille|pincee)s?$/.test(item.family);
+    if(item.numeric&&whole&&amount>0)amount=Math.max(1,Math.ceil(amount-1e-10));
     if(item.family==='mass'){item.unit=amount>=1000?'kg':'g';if(amount>=1000)amount/=1000;}
     if(item.family==='volume'){item.unit=amount>=1000?'l':amount>=10?'cl':'ml';if(amount>=1000)amount/=1000;else if(amount>=10)amount/=10;}
     item.quantity=item.numeric?shopFormat(amount):item.raw;
+    item.category=shoppingCategory(item.name);
     // Changed quantities are unchecked; an unchanged shopping need retains its check.
     item.key=JSON.stringify([item.identity,item.numeric?item.total:item.raw]);
     return item;
-  }).sort((a,b)=>a.name.localeCompare(b.name,'fr')||a.unit.localeCompare(b.unit,'fr'));
+  }).sort((a,b)=>SHOPPING_CATEGORIES.indexOf(a.category)-SHOPPING_CATEGORIES.indexOf(b.category)||a.name.localeCompare(b.name,'fr')||a.unit.localeCompare(b.unit,'fr'));
 }
 
 function reconcileShopping(value,recipes){
@@ -318,10 +368,28 @@ function reconcileShopping(value,recipes){
 function shoppingLine(item){return [item.quantity,item.unit,item.name].filter(Boolean).join(' ');}
 function shoppingText(recipes,value){
   const shopping=cleanShopping(value,recipes),items=buildShoppingList(recipes,shopping);
-  return ['MES COURSES — POPOTE','',...shopping.selections.map(s=>{const r=recipes.find(r=>r.id===s.id);return `${r.title} — ${r.servings?s.servings+' pers.':'quantités de la fiche'}`;}),'',...items.flatMap(item=>{
+  const lines=['MES COURSES — POPOTE','',...shopping.selections.map(s=>{
+    const r=recipes.find(r=>r.id===s.id);return `${r.title} — ${r.servings?s.servings+' pers.':'quantités de la fiche'}`;
+  })];
+  let category=null;
+  for(const item of items){
+    if(item.category!==category){category=item.category;lines.push('',category.toLocaleUpperCase('fr-FR'));}
+    lines.push(`${shopping.checked.includes(item.key)?'[x]':'[ ]'} ${shoppingLine(item)}`);
     const notes=[...new Set(item.sources.map(s=>s.detail).filter(Boolean))];
-    return [`${shopping.checked.includes(item.key)?'[x]':'[ ]'} ${shoppingLine(item)}`,...notes.map(n=>'    '+n),...(!item.numeric&&item.raw?item.sources.map(s=>`    ${s.title} : ${s.servings??'référence non précisée'}${s.servings?' pers.':''} ; quantité à adapter.`):[])];
-  })].join('\n');
+    lines.push(...notes.map(n=>'    '+n));
+    if(!item.numeric&&item.raw)lines.push(...item.sources.map(s=>`    ${s.title} : ${s.servings??'référence non précisée'}${s.servings?' pers.':''} ; quantité à adapter.`));
+  }
+  return lines.join('\n');
+}
+
+function shoppingRows(items,shopping){
+  let category=null;
+  return items.map(item=>{
+    const heading=item.category!==category?`<h3 class="shopping-category">${esc(item.category)}</h3>`:'';
+    category=item.category;
+    const count=new Set(item.sources.map(s=>s.recipeId)).size;
+    return heading+`<div class="shopping-item"><label class="check-row"><input type="checkbox" data-shop-check="${esc(item.key)}" ${shopping.checked.includes(item.key)?'checked':''}><span class="ingredient-text">${esc(shoppingLine(item))}</span></label><details class="shopping-sources"><summary>${count} recette${count>1?'s':''}${!item.numeric&&item.raw?' · quantité à adapter':''}</summary>${item.sources.map(s=>`<p>${esc(s.title)}${s.servings?' · '+s.servings+' pers.':''}${s.group?' · '+esc(s.group):''}${s.detail?' — '+esc(s.detail):''}${!item.numeric&&item.raw?' — '+esc([s.quantity,s.unit].filter(Boolean).join(' '))+' : à adapter pour les portions choisies.':''}</p>`).join('')}</details></div>`;
+  }).join('');
 }
 
 function shoppingPage(recipes,value,icon,pickerOpen=false,query=''){
@@ -329,7 +397,7 @@ function shoppingPage(recipes,value,icon,pickerOpen=false,query=''){
   return `<main id="main" class="shopping-page"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><span class="eyebrow">De bonnes choses à prévoir</span><h1>Mes courses</h1><p class="prose">Choisissez vos recettes et les portions pour préparer une seule liste à emporter.</p>
     <details class="recipe-section shopping-picker" id="shopping-picker" ${pickerOpen||!selected.size?'open':''}><summary>Choisir les recettes <span class="count">${selected.size} sélectionnée${selected.size>1?'s':''}</span></summary><label class="field shop-search">Rechercher une recette<input id="shopping-search" type="search" placeholder="Nom ou ingrédient" autocomplete="off" value="${esc(query)}"></label>
     <div class="shopping-recipes">${[...recipes].sort((a,b)=>a.title.localeCompare(b.title,'fr')).map(r=>{const s=selected.get(r.id);return `<div class="shopping-recipe" data-shop-filter="${esc(fold(r.title+' '+r.ingredients.map(i=>i.name).join(' ')))}"><label class="check-row"><input type="checkbox" data-shop-recipe="${esc(r.id)}" ${s?'checked':''}><span>${esc(r.title)}${!r.servings?'<small>Quantités de la fiche : portions de référence non précisées.</small>':''}</span></label>${r.servings?`<label class="shop-portions"><input type="number" min="1" max="1000" step="1" data-shop-servings="${esc(r.id)}" aria-label="Personnes pour ${esc(r.title)}" value="${s?.servings??r.servings}" ${s?'':'disabled'}><span>pers.</span></label>`:''}</div>`;}).join('')}</div><button class="button secondary" data-action="shopping-ready">${icon('check')}Voir ma liste</button></details>
-    <section class="recipe-section"><div class="section-title"><div><h2>À mettre dans le panier</h2><p>${selected.size} recette${selected.size>1?'s':''} · ${done} / ${items.length} achat${items.length>1?'s':''} coché${done>1?'s':''}</p></div></div>${selected.size?`<p class="mini-note">Quantités calculées selon les portions choisies. Les grammes et kilogrammes sont regroupés, comme les centilitres et litres. Les mesures en pièces restent séparées des poids.</p><div class="shopping-tools"><button class="button secondary small" data-action="shopping-copy">${icon('copy')}Copier la liste</button><button class="button ghost small" data-action="shopping-text">${icon('download')}Télécharger</button>${done?'<button class="text-button" data-action="shopping-uncheck">Tout décocher</button>':''}</div><div class="shopping-items">${items.map(item=>`<div class="shopping-item"><label class="check-row"><input type="checkbox" data-shop-check="${esc(item.key)}" ${shopping.checked.includes(item.key)?'checked':''}><span class="ingredient-text">${esc(shoppingLine(item))}</span></label><details class="shopping-sources"><summary>${new Set(item.sources.map(s=>s.recipeId)).size} recette${new Set(item.sources.map(s=>s.recipeId)).size>1?'s':''}${!item.numeric&&item.raw?' · quantité à adapter':''}</summary>${item.sources.map(s=>`<p>${esc(s.title)}${s.servings?' · '+s.servings+' pers.':''}${s.group?' · '+esc(s.group):''}${s.detail?' — '+esc(s.detail):''}${!item.numeric&&item.raw?' — '+esc([s.quantity,s.unit].filter(Boolean).join(' '))+' : à adapter pour les portions choisies.':''}</p>`).join('')}</details></div>`).join('')||'<p class="prose">Ces recettes ne contiennent pas encore d’ingrédients.</p>'}`:'<p class="prose">Cochez quelques recettes ci-dessus : leurs ingrédients apparaîtront ici.</p>'}</section><p class="footnote">${icon('check')}Votre sélection et vos achats cochés restent sur cet appareil.</p></main>`;
+    <section class="recipe-section"><div class="section-title"><div><h2>À mettre dans le panier</h2><p>${selected.size} recette${selected.size>1?'s':''} · ${done} / ${items.length} achat${items.length>1?'s':''} coché${items.length>1?'s':''}</p></div></div>${selected.size?`<p class="mini-note">Liste rangée par rayons, sans l’eau de cuisson. Les achats en pièces sont arrondis à l’unité supérieure après regroupement. Les poids et volumes gardent leurs unités.</p><div class="shopping-tools"><button class="button secondary small" data-action="shopping-copy">${icon('copy')}Copier la liste</button><button class="button ghost small" data-action="shopping-text">${icon('download')}Télécharger</button>${done?'<button class="text-button" data-action="shopping-uncheck">Tout décocher</button>':''}</div><div class="shopping-items">${shoppingRows(items,shopping)||'<p class="prose">Ces recettes ne contiennent pas encore d’ingrédients.</p>'}`:'<p class="prose">Cochez quelques recettes ci-dessus : leurs ingrédients apparaîtront ici.</p>'}</section><p class="footnote">${icon('check')}Votre sélection et vos achats cochés restent sur cet appareil.</p></main>`;
 }
 
 

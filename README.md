@@ -4,6 +4,10 @@ Les bonnes recettes se partagent.
 
 Application web installable, sans compte, avec 28 recettes familiales pour 4 personnes et 28 illustrations photographiques générées, dont le bœuf bourguignon. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
+## Courses par rayons — version 0.6.0
+
+Les courses sont triées par rayons, à l’écran comme dans la liste copiée ou téléchargée. L’eau ordinaire est retirée des achats. Les quantités en pièces sont arrondies à l’unité supérieure après regroupement ; les poids et volumes gardent leurs unités. La préparation conserve les quantités d’eau nécessaires.
+
 ## Courses communes
 
 Utiliser Préparer mes courses ou le panier en haut de page. Choisir plusieurs recettes, ajuster les portions de chacune puis ouvrir la liste : les ingrédients de même nom sont regroupés et les unités compatibles converties. Les variantes et mesures en pièces restent distinctes des poids. Cocher les achats, copier ou télécharger la liste. La sélection est conservée sur cet appareil et incluse dans les sauvegardes complètes.
@@ -14,7 +18,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.5.1.zip](./Popote-sources-v0.5.1.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.6.0.zip](./Popote-sources-v0.6.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 
