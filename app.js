@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.6.0";
+const APP_VERSION="0.7.0";
 
 
 // ----- core.js -----
@@ -274,6 +274,12 @@ function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
   // Prepared products are classified before their meat, vegetable or fruit names.
+  if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines de sesame|sriracha)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:burrata|halloumi|feta|comte|chevre|bleu|roquefort|reblochon)\b/))return SHOPPING_CATEGORIES[4];
+  if(has(/\b(?:romaine|roquette|laitue|concombre|menthe|basilic|courge|manioc|radis)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\bpasteque\b/))return SHOPPING_CATEGORIES[3];
+  if(has(/\banchois\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\bedamame\b/))return SHOPPING_CATEGORIES[5];
   if(has(/\b(?:pate (?:sablee|brisee|feuilletee)|sirop|confiture)\b/))return SHOPPING_CATEGORIES[7];
   if(has(/\b(?:bouillon|fond de|bisque|soupe de|sauce|vinaigre|moutarde|cornichon|harissa|concentre de tomates?|tomates? (?:concassees?|pelees?)|huile|mayonnaise|pate de curry|pate d'arachide)\b/))return SHOPPING_CATEGORIES[6];
   if(has(/\b(?:lait|creme) de coco\b/))return SHOPPING_CATEGORIES[6];
@@ -461,7 +467,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=4;
+const CATALOG_REVISION=5;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -481,7 +487,7 @@ function updateCatalog(current,legacy,revised){
       continue;
     }
     // Fill the eight previously empty covers, preserving personal photos and edits.
-    if(latest.introducedIn===3&&latest.photo){
+    if(previous<4&&latest.introducedIn===3&&latest.photo){
       for(const saved of next.recipes.filter(r=>r.id===latest.id||r.catalogOriginalId===latest.id)){
         if(!saved.photo){saved.photo=latest.photo;saved.photoCredit=latest.photoCredit;}
       }
