@@ -6163,5 +6163,901 @@
     "catalogRevision": 5,
     "introducedIn": 5,
     "updatedAt": "2026-12-22T18:00:00.000Z"
+  },
+  {
+    "id": "famille-veloute-esau-lard",
+    "title": "Velouté Ésaü au lard",
+    "category": "Soupe",
+    "servings": 8,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nMixeur plongeant\nLouche\nPoêle",
+    "notes": "Recette fournie pour 8 personnes : 300 g de lentilles vertes du Berry, 50 cl de crème et 6 tranches de lard fumé. Le trempage mentionné dans la recette est à prévoir en amont selon les indications des lentilles utilisées. Mesurer les lentilles sèches avant trempage pour calculer les 5 volumes d’eau ; 2 litres sont un repère à ajuster. Les lentilles cuisent généralement 25 à 30 minutes, à prolonger jusqu’à ce qu’elles soient tendres. La durée annoncée dans la recette d’origine est de 1 h 10, dont 50 minutes de cuisson. Le prix indicatif de 2,50 € par personne appartient à cette note d’origine et n’est pas un tarif actualisé.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-veloute-esau-lard.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-veloute-esau-lard-i0",
+        "quantity": "300",
+        "unit": "g",
+        "name": "lentilles vertes du Berry",
+        "detail": "poids sec",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "gros oignon rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "cumin moulu",
+        "detail": "bombée",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i4",
+        "quantity": "1",
+        "unit": "bouquet",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i5",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "crème fraîche épaisse",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i6",
+        "quantity": "6",
+        "unit": "tranches",
+        "name": "lard fumé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i7",
+        "quantity": "1",
+        "unit": "",
+        "name": "cube de bouillon de poule",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i8",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i9",
+        "quantity": "200",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "environ : mesurer 5 fois le volume des lentilles sèches",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster selon le bouillon et le lard",
+        "group": ""
+      },
+      {
+        "id": "famille-veloute-esau-lard-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-veloute-esau-lard-s0",
+        "title": "Faire revenir l’oignon",
+        "text": "Découper grossièrement l’oignon rouge. Chauffer l’huile d’olive dans une grande casserole et y faire revenir l’oignon quelques minutes, en remuant.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-veloute-esau-lard-s1",
+        "title": "Ajouter les lentilles et les aromates",
+        "text": "Égoutter les lentilles préalablement trempées. Retirer momentanément la casserole du feu et ajouter les lentilles. Ajouter les gousses d’ail débarrassées de leur germe, la moitié du persil et la cuillère bombée de cumin. Saler en tenant compte du bouillon et du lard, puis poivrer généreusement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-veloute-esau-lard-s2",
+        "title": "Faire revenir une minute",
+        "text": "Remuer, remettre sur le feu et faire revenir le tout pendant une minute.",
+        "minutes": "1",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-veloute-esau-lard-s3",
+        "title": "Cuire les lentilles",
+        "text": "Verser 5 fois le volume des lentilles sèches en eau, puis ajouter le cube de bouillon de poule. Couvrir et cuire à feu moyen, à petits bouillons, pendant 25 à 30 minutes. Vérifier la tendreté des lentilles et prolonger si nécessaire.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-veloute-esau-lard-s4",
+        "title": "Mixer et régler la consistance",
+        "text": "Quand les lentilles sont tendres, réserver une ou deux louches de bouillon de cuisson. Mixer finement le contenu de la casserole. Réincorporer seulement le bouillon réservé nécessaire pour obtenir la consistance souhaitée. Garder à feu très doux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-veloute-esau-lard-s5",
+        "title": "Griller le lard",
+        "text": "Couper les tranches de lard fumé en fines lamelles. Les faire griller quelques minutes dans une poêle chaude, ou sous le gril du four, jusqu’à ce qu’elles soient bien dorées.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-veloute-esau-lard-s6",
+        "title": "Dresser les bols",
+        "text": "Répartir le velouté chaud dans les bols. Ajouter au centre deux cuillères généreuses de crème fraîche, en répartissant la crème prévue entre les convives. Ajouter le lard grillé et le reste de persil ciselé. Servir immédiatement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "Velouté Ésaü au lard — recette fournie pour 8. Ingrédients : 300 g de lentilles vertes du Berry ; 1 gros oignon rouge ; 2 gousses d’ail ; 1 cuillère à soupe de cumin moulu ; 1 bouquet de persil ; 50 cl de crème fraîche épaisse ; 6 tranches de lard fumé ; 1 bouillon de poule. Préparation : 1 h 10 dont 50 minutes de cuisson. Coût annoncé : 2,50 € par personne. Faire revenir l’oignon dans une cuillère à soupe d’huile d’olive. Ajouter les lentilles trempées et égouttées hors du feu, puis l’ail, la moitié du persil et le cumin. Saler, poivrer, faire revenir une minute. Ajouter 5 fois le volume de lentilles en eau et le bouillon. Cuire à couvert 25 à 30 minutes. Réserver du bouillon, mixer et ajuster la consistance. Griller le lard en lamelles. Servir avec deux cuillères de crème, le lard et le persil.",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-creme-dubarry",
+    "title": "Crème Dubarry",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "30 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nFouet\nMixeur plongeant",
+    "notes": "Version onctueuse au chou-fleur, poireau et crème, avec liaison à la farine. Le poids du chou-fleur est donné après nettoyage. Réserver quelques petits bouquets cuits pour la présentation. Le bouillon de légumes est reconstitué selon son emballage ; ne pas ajouter d’eau en plus du litre indiqué.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-creme-dubarry.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-creme-dubarry-i0",
+        "quantity": "1000",
+        "unit": "g",
+        "name": "chou-fleur",
+        "detail": "poids nettoyé",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i1",
+        "quantity": "150",
+        "unit": "g",
+        "name": "blanc de poireau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i2",
+        "quantity": "40",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i3",
+        "quantity": "40",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i4",
+        "quantity": "100",
+        "unit": "cl",
+        "name": "bouillon de légumes",
+        "detail": "reconstitué",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i5",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i6",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "crème entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i7",
+        "quantity": "5",
+        "unit": "g",
+        "name": "cerfeuil",
+        "detail": "facultatif",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-dubarry-i10",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-creme-dubarry-s0",
+        "title": "Préparer les légumes",
+        "text": "Laver le poireau et l’émincer finement. Nettoyer le chou-fleur et peser les bouquets. Garder quelques petits bouquets pour la finition si souhaité.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-dubarry-s1",
+        "title": "Faire la liaison",
+        "text": "Faire fondre le beurre et y faire suer le poireau 5 minutes sans coloration. Ajouter la farine et remuer 2 minutes à feu doux.",
+        "minutes": "7",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-dubarry-s2",
+        "title": "Ajouter les liquides",
+        "text": "Verser progressivement le bouillon chaud en fouettant pour éviter les grumeaux, puis ajouter le lait. Incorporer le chou-fleur. Saler modérément, poivrer et ajouter la muscade.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-dubarry-s3",
+        "title": "Cuire doucement",
+        "text": "Porter au frémissement et laisser cuire 25 à 30 minutes, en remuant régulièrement pour éviter que le fond attache. Le chou-fleur doit devenir très tendre. Prélever quelques petits bouquets cuits pour la présentation.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-dubarry-s4",
+        "title": "Mixer et crémer",
+        "text": "Mixer très finement. Ajouter la crème, réchauffer doucement et rectifier l’assaisonnement. Si nécessaire, détendre avec un peu d’eau chaude. Servir avec les petits bouquets réservés et le cerfeuil.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-pates-thon-aneth",
+    "title": "Pâtes au thon, ail et aneth",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "15 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grande casserole\nGrande poêle\nPassoire\nLouche",
+    "notes": "Composition validée sans tomate ni crème. Le thon est pesé après égouttage et les pâtes avant cuisson. Prélever l’eau dans la casserole des pâtes : ce n’est pas un achat supplémentaire. Ajouter l’aneth à la fin pour garder son parfum.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-pates-thon-aneth.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-pates-thon-aneth-i0",
+        "quantity": "500",
+        "unit": "g",
+        "name": "pâtes",
+        "detail": "poids sec",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i1",
+        "quantity": "400",
+        "unit": "g",
+        "name": "thon en boîte",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i2",
+        "quantity": "6",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i3",
+        "quantity": "4",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i4",
+        "quantity": "15",
+        "unit": "g",
+        "name": "aneth frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i5",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "eau de cuisson",
+        "detail": "des pâtes, environ, à ajuster",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-thon-aneth-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-pates-thon-aneth-s0",
+        "title": "Préparer le thon et les aromates",
+        "text": "Égoutter le thon et l’émietter grossièrement. Éplucher et émincer l’ail. Laver, sécher et ciseler l’aneth.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-thon-aneth-s1",
+        "title": "Cuire les pâtes",
+        "text": "Porter une grande casserole d’eau salée à ébullition. Cuire les pâtes selon les indications du paquet pour les garder al dente. Prélever environ 20 cl d’eau de cuisson avant d’égoutter.",
+        "minutes": "12",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-thon-aneth-s2",
+        "title": "Parfumer l’huile",
+        "text": "Pendant la cuisson des pâtes, chauffer doucement l’huile d’olive dans une grande poêle. Ajouter l’ail et le laisser parfumer l’huile 2 à 3 minutes, sans le faire brunir.",
+        "minutes": "3",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-thon-aneth-s3",
+        "title": "Lier les pâtes au thon",
+        "text": "Ajouter le thon dans la poêle et un peu de l’eau réservée. Réchauffer doucement puis ajouter les pâtes égouttées. Mélanger 1 à 2 minutes en ajoutant progressivement juste assez d’eau de cuisson pour enrober les pâtes.",
+        "minutes": "2",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-thon-aneth-s4",
+        "title": "Terminer à l’aneth",
+        "text": "Retirer du feu, incorporer l’aneth, poivrer et goûter avant de saler. Servir aussitôt.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-raclette-halal",
+    "title": "Raclette halal",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "35 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Appareil à raclette\nCasserole\nPlateaux\nSaladier",
+    "notes": "Portions généreuses : 300 g de fromage, 400 g de pommes de terre et 180 g de charcuterie par personne. Choisir des charcuteries certifiées halal et un fromage conforme aux exigences halal des convives, en vérifiant notamment la présure ou la certification. La base utilise uniquement de la charcuterie de poulet.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-raclette-halal.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-raclette-halal-i0",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "fromage à raclette",
+        "detail": "adapté aux exigences halal des convives",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i1",
+        "quantity": "1600",
+        "unit": "g",
+        "name": "pommes de terre à chair ferme",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "cornichons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "petits oignons au vinaigre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i5",
+        "quantity": "300",
+        "unit": "g",
+        "name": "jambon de poulet",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i6",
+        "quantity": "240",
+        "unit": "g",
+        "name": "saucisson de poulet",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i7",
+        "quantity": "180",
+        "unit": "g",
+        "name": "poulet fumé",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i8",
+        "quantity": "3",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i9",
+        "quantity": "1",
+        "unit": "cl",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-raclette-halal-s0",
+        "title": "Cuire les pommes de terre",
+        "text": "Laver les pommes de terre et les mettre dans une casserole d’eau froide salée. Porter à ébullition et cuire 25 à 35 minutes selon leur taille, jusqu’à ce qu’une lame les traverse facilement. Égoutter et garder au chaud avec leur peau.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-halal-s1",
+        "title": "Préparer les plateaux",
+        "text": "Disposer séparément le jambon de poulet, le saucisson de poulet et le poulet fumé certifiés halal. Présenter le fromage adapté aux exigences halal des convives, les cornichons et les petits oignons égouttés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-halal-s2",
+        "title": "Assaisonner la salade",
+        "text": "Laver et essorer la salade. Mélanger l’huile d’olive avec le jus de citron, poivrer et assaisonner juste avant le service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-halal-s3",
+        "title": "Faire fondre et servir",
+        "text": "Préchauffer l’appareil à raclette selon sa notice. Chacun fait fondre le fromage dans son poêlon, puis le verse sur les pommes de terre. Servir avec les charcuteries, les condiments et la salade.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-raclette-traditionnelle",
+    "title": "Raclette traditionnelle à la charcuterie",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "35 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Appareil à raclette\nCasserole\nPlateaux\nSaladier",
+    "notes": "Version conviviale avec charcuterie de porc : jambon blanc, jambon cru, rosette et coppa. Portions généreuses par personne : 300 g de fromage, 400 g de pommes de terre et 180 g de charcuterie. La salade est assaisonnée à l’huile de noix et au vinaigre de vin.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-raclette-traditionnelle.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-raclette-traditionnelle-i0",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "fromage à raclette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i1",
+        "quantity": "1600",
+        "unit": "g",
+        "name": "pommes de terre à chair ferme",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "cornichons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "petits oignons au vinaigre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i5",
+        "quantity": "240",
+        "unit": "g",
+        "name": "jambon blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i6",
+        "quantity": "240",
+        "unit": "g",
+        "name": "jambon cru",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i7",
+        "quantity": "120",
+        "unit": "g",
+        "name": "rosette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i8",
+        "quantity": "120",
+        "unit": "g",
+        "name": "coppa",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i9",
+        "quantity": "3",
+        "unit": "cl",
+        "name": "huile de noix",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i10",
+        "quantity": "1",
+        "unit": "cl",
+        "name": "vinaigre de vin",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-raclette-traditionnelle-s0",
+        "title": "Cuire les pommes de terre",
+        "text": "Laver les pommes de terre et les mettre dans une casserole d’eau froide salée. Porter à ébullition et cuire 25 à 35 minutes selon leur taille, jusqu’à ce qu’une lame les traverse facilement. Égoutter et garder au chaud avec leur peau.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-traditionnelle-s1",
+        "title": "Préparer les plateaux",
+        "text": "Disposer le jambon blanc, le jambon cru, la rosette et la coppa sur un plateau. Préparer les tranches de fromage, les cornichons et les petits oignons égouttés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-traditionnelle-s2",
+        "title": "Assaisonner la salade",
+        "text": "Laver et essorer la salade. Mélanger l’huile de noix avec le vinaigre de vin, poivrer et assaisonner juste avant le service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-traditionnelle-s3",
+        "title": "Faire fondre et servir",
+        "text": "Préchauffer l’appareil à raclette selon sa notice. Chacun fait fondre le fromage dans son poêlon, puis le verse sur les pommes de terre. Servir avec les charcuteries, les condiments et la salade.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-bruschettas-charcuterie",
+    "title": "Bruschettas à la charcuterie, tomates cerises et basilic",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Grille-pain ou four\nCouteau\nSaladier\nBol",
+    "notes": "Quantités validées : 4 grandes tartines au total pour 4 personnes, soit une par personne. Utiliser de grandes tranches de pain de campagne d’environ 100 g chacune. Prévoir 4 à 6 gousses d’ail selon leur taille et le goût ; la liste est calculée sur 5 gousses. Les 16 cl d’huile sont répartis entre tomates, pain et salade. Variante : remplacer le jambon cru par le même poids de charcuterie de poulet certifiée halal, sans cumuler les deux dans les courses.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-bruschettas-charcuterie.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-bruschettas-charcuterie-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "pain de campagne",
+        "detail": "4 grandes tranches",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i1",
+        "quantity": "600",
+        "unit": "g",
+        "name": "tomates cerises",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "jambon cru",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i3",
+        "quantity": "16",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i4",
+        "quantity": "5",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "4 à 6 selon le goût",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i5",
+        "quantity": "30",
+        "unit": "g",
+        "name": "basilic frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i6",
+        "quantity": "200",
+        "unit": "g",
+        "name": "mesclun",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i7",
+        "quantity": "2",
+        "unit": "cl",
+        "name": "vinaigre balsamique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-bruschettas-charcuterie-s0",
+        "title": "Préparer la garniture",
+        "text": "Laver et couper les tomates cerises en deux ou en quartiers. Ciseler ou déchirer le basilic. Mélanger les tomates avec 8 cl d’huile d’olive et le basilic. Poivrer et saler légèrement, le jambon étant déjà salé.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-s1",
+        "title": "Préparer l’ail et le mesclun",
+        "text": "Éplucher les gousses d’ail. En réserver pour frotter le pain et hacher finement le reste à incorporer aux tomates, selon le goût. Laver et essorer le mesclun.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-s2",
+        "title": "Griller le pain",
+        "text": "Faire griller les quatre grandes tranches au grille-pain ou sous le gril du four en les surveillant. Frotter le pain encore chaud avec l’ail réservé puis répartir 4 cl d’huile sur les tartines.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-s3",
+        "title": "Assaisonner la salade",
+        "text": "Fouetter les 4 cl d’huile restants avec le vinaigre balsamique, un peu de sel et du poivre. Mélanger avec le mesclun juste avant de servir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-bruschettas-charcuterie-s4",
+        "title": "Garnir et servir",
+        "text": "Répartir les tomates et leur jus sur le pain grillé. Ajouter le jambon cru en chiffonnade. Servir immédiatement les quatre grandes bruschettas avec le mesclun pour garder le pain croustillant.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
   }
 ]
