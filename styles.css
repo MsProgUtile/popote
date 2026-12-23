@@ -90,3 +90,10 @@ dialog.photo-viewer{width:min(1100px,calc(100% - 24px));max-height:94dvh;padding
 .update-notice{margin:12px auto;padding:12px 18px;max-width:1180px;background:var(--sage);border-radius:12px;color:var(--green);font-size:.875rem}.update-notice[hidden]{display:none}
 .button[data-action="fridge-reset"],.button[data-action="shopping-reset"]{background:var(--green);color:#fff;border:1px solid var(--green)}
 .button[data-action="fridge-reset"]:hover,.button[data-action="shopping-reset"]:hover{background:#356859;color:#fff;border-color:#356859}
+
+/* Keep category text inside its button, including with larger mobile text. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.search-wrap{min-width:0}
+.filters{min-width:0;max-width:100%;flex-wrap:nowrap;overflow-x:auto}
+.filters>.chip{flex:0 0 auto;width:max-content;max-width:none;white-space:nowrap;line-height:1.4}
+@media(max-width:700px){.shopping-invite>.button{flex:1 1 14rem;min-width:0;width:auto}}

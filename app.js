@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.16.4";
+const APP_VERSION="0.16.5";
 
 
 // ----- core.js -----
@@ -712,7 +712,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=12;
+const CATALOG_REVISION=13;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -753,11 +753,13 @@ function updateCatalog(current,legacy,revised){
     if(previous>=(latest.catalogRevision??2))continue;
     // A deleted recipe stays deleted. Personal additions are never touched.
     if(index<0)continue;
+    if(same(next.recipes[index],latest))continue;
     const old=legacy.find(r=>r.id===latest.id);
     if(old&&same(next.recipes[index],old)){
+      const previousServings=next.recipes[index].servings;
       next.recipes[index]=clone(latest);replaced++;
       const progress=next.progress[latest.id];
-      if(progress){progress.ingredients=progress.ingredients.filter(id=>latest.ingredients.some(i=>i.id===id));progress.steps=progress.steps.filter(id=>latest.steps.some(s=>s.id===id));progress.servings=null;}
+      if(progress){progress.ingredients=progress.ingredients.filter(id=>latest.ingredients.some(i=>i.id===id));progress.steps=progress.steps.filter(id=>latest.steps.some(s=>s.id===id));if(previousServings!==latest.servings)progress.servings=null;}
     }else if(!next.recipes.some(r=>r.catalogOriginalId===latest.id&&r.catalogRevision===latest.catalogRevision)){
       // Keep the user's edited version, and add the revised recipe alongside it.
       const fresh=clone(latest);fresh.id=uid();fresh.catalogOriginalId=latest.id;next.recipes.push(fresh);next.progress[fresh.id]=newProgress();preserved++;

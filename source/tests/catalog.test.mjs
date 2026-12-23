@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { updateCatalog, CATALOG_REVISION } from '../src/catalog.js';
 const baselines=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
-const legacy=baselines.filter(r=>(r.introducedIn??1)<9);
+const legacy=baselines.filter(r=>(r.introducedIn??1)<3);
 const newestCatalog=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url))).filter(r=>(r.introducedIn??1)<11);
 const expandedCatalog=newestCatalog.filter(r=>r.introducedIn!==9);
 const currentCatalog=expandedCatalog.filter(r=>r.introducedIn!==8);

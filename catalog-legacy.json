@@ -2849,5 +2849,109 @@
     "catalogRevision": 9,
     "introducedIn": 9,
     "updatedAt": "2026-12-23T12:00:00.000Z"
+  },
+  {
+    "id": "famille-mousse-chocolat",
+    "title": "Mousse au chocolat noir 70 %",
+    "category": "Dessert",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "5 min",
+    "rest": "4 h minimum",
+    "difficulty": "Facile",
+    "equipment": "Deux saladiers\nBatteur\nSpatule\nCasserole pour bain-marie",
+    "notes": "Quatre grandes coupes. Pour retrouver la version à 6 œufs, sélectionner 6 personnes. Les œufs restent crus : utiliser des œufs très frais, réfrigérer aussitôt et consommer dans les 24 heures. Utiliser des œufs pasteurisés si nécessaire.",
+    "source": "Recette familiale proposée et validée pour le carnet Popote",
+    "photo": "dish-mousse-chocolat.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-mousse-chocolat-i0",
+        "quantity": "140",
+        "unit": "g",
+        "name": "chocolat noir 70 %",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i1",
+        "quantity": "4",
+        "unit": "",
+        "name": "œufs",
+        "detail": "très frais, à température ambiante",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i2",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre doux",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i3",
+        "quantity": "20",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "à ajuster selon le chocolat",
+        "group": ""
+      },
+      {
+        "id": "famille-mousse-chocolat-i4",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-mousse-chocolat-s0",
+        "group": "",
+        "title": "Faire fondre",
+        "text": "Casser le chocolat et le faire fondre doucement au bain-marie, sans que le saladier touche l’eau. Ajouter le beurre, mélanger et laisser tiédir.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s1",
+        "group": "",
+        "title": "Séparer les œufs",
+        "text": "Séparer les blancs des jaunes dans deux récipients propres. Incorporer les jaunes un à un au chocolat tiède, jamais brûlant.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s2",
+        "group": "",
+        "title": "Monter les blancs",
+        "text": "Battre les blancs avec la pincée de sel. Quand ils moussent, ajouter le sucre progressivement et fouetter jusqu’à obtenir des blancs fermes mais souples.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s3",
+        "group": "",
+        "title": "Incorporer",
+        "text": "Mélanger un tiers des blancs au chocolat pour l’assouplir. Incorporer délicatement le reste à la spatule, en soulevant du fond vers le haut.",
+        "minutes": "",
+        "photos": []
+      },
+      {
+        "id": "famille-mousse-chocolat-s4",
+        "group": "",
+        "title": "Réfrigérer",
+        "text": "Répartir dans quatre grandes coupes. Couvrir et placer immédiatement au réfrigérateur pendant au moins 4 heures.",
+        "minutes": "240",
+        "photos": []
+      }
+    ],
+    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 3,
+    "introducedIn": 3
   }
 ]

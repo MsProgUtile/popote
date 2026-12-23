@@ -3612,27 +3612,11 @@
         "group": ""
       },
       {
-        "id": "famille-mousse-chocolat-i2",
-        "quantity": "20",
-        "unit": "g",
-        "name": "beurre doux",
-        "detail": "",
-        "group": ""
-      },
-      {
-        "id": "famille-mousse-chocolat-i3",
-        "quantity": "20",
-        "unit": "g",
-        "name": "sucre",
-        "detail": "à ajuster selon le chocolat",
-        "group": ""
-      },
-      {
-        "id": "famille-mousse-chocolat-i4",
-        "quantity": "1",
-        "unit": "pincée",
-        "name": "sel",
-        "detail": "",
+        "id": "famille-mousse-chocolat-eau",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "eau",
+        "detail": "pour faire fondre le chocolat",
         "group": ""
       }
     ],
@@ -3641,7 +3625,7 @@
         "id": "famille-mousse-chocolat-s0",
         "group": "",
         "title": "Faire fondre",
-        "text": "Casser le chocolat et le faire fondre doucement au bain-marie, sans que le saladier touche l’eau. Ajouter le beurre, mélanger et laisser tiédir.",
+        "text": "Casser le chocolat dans un saladier et ajouter l’eau. Faire fondre doucement au bain-marie en mélangeant jusqu’à obtenir une texture lisse, puis laisser tiédir.",
         "minutes": "",
         "photos": []
       },
@@ -3657,7 +3641,7 @@
         "id": "famille-mousse-chocolat-s2",
         "group": "",
         "title": "Monter les blancs",
-        "text": "Battre les blancs avec la pincée de sel. Quand ils moussent, ajouter le sucre progressivement et fouetter jusqu’à obtenir des blancs fermes mais souples.",
+        "text": "Battre les blancs seuls dans un récipient propre, jusqu’à obtenir des blancs fermes mais souples.",
         "minutes": "",
         "photos": []
       },
@@ -3673,15 +3657,15 @@
         "id": "famille-mousse-chocolat-s4",
         "group": "",
         "title": "Réfrigérer",
-        "text": "Répartir dans quatre grandes coupes. Couvrir et placer immédiatement au réfrigérateur pendant au moins 4 heures.",
+        "text": "Répartir dans les coupes, couvrir et placer immédiatement au réfrigérateur pendant au moins 4 heures.",
         "minutes": "240",
         "photos": []
       }
     ],
-    "updatedAt": "2026-12-21T21:00:00.000Z",
+    "updatedAt": "2026-12-23T20:45:00.000Z",
     "originalText": "",
     "importWarning": "",
-    "catalogRevision": 3,
+    "catalogRevision": 13,
     "introducedIn": 3
   },
   {

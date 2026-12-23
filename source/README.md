@@ -1,5 +1,11 @@
 # Popote
 
+## Version 0.16.5 - Affichage mobile et mousse familiale
+
+Les catégories gardent la largeur de leur texte dans la barre défilante, y compris avec de grandes polices. Le redimensionnement automatique du texte mobile est stabilisé sans désactiver le zoom ou les tailles d’affichage de Popote. Les raccourcis frigo et courses passent à la ligne quand la largeur manque.
+
+La mousse familiale contient uniquement chocolat noir, œufs et eau. La révision de catalogue 13 remplace la fiche standard, conserve les portions choisies, les favoris et les données personnelles. Une version modifiée reste intacte, accompagnée de la fiche corrigée ; une suppression reste respectée. Les calories sont recalculées depuis les ingrédients. Validation : 91 tests et cache hors connexion avec les 134 photos.
+
 ## Version 0.16.4 - Fichiers complets et ZIP accessible
 
 Le téléchargement du ZIP avec photos est de nouveau visible directement sur la fiche. Les téléchargements utilisent des liens natifs avec nom de fichier, conservés tant que la fenêtre reste ouverte. Le partage transmet désormais un vrai fichier texte complet (.txt), sans placer la longue recette dans le corps du message susceptible d’être tronqué. Le texte inclut la note d’origine intégrale et les quantités affichées ; le ZIP conserve les données de référence pour l’import.
