@@ -1,3 +1,18 @@
+// Coalesce simultaneous focus/online/manual checks; avoid repeated mobile radio wakeups.
+export function hasUnfinishedTimers(timers,now=Date.now()){
+  return timers.some(timer=>timer.end===null||Number(timer.end)>now);
+}
+export function createUpdateChecks({getRegistration,isOnline,now=()=>Date.now(),cooldown=15000}){
+  let last=-Infinity,pending=null;
+  return function check(force=false){
+    if(pending)return pending;
+    const registration=getRegistration();
+    if(!registration||!isOnline()||(!force&&now()-last<cooldown))return Promise.resolve(false);
+    last=now();
+    pending=Promise.resolve().then(()=>registration.update()).then(()=>true,()=>false).finally(()=>{pending=null;});
+    return pending;
+  };
+}
 // Activate a downloaded update only when the page can safely pause its work.
 export function createAutoUpdates({canApply,settle,reload,schedule=callback=>setTimeout(callback,1000)}){
   let waiting=null,changed=false,running=false,reloaded=false,retry=null;
@@ -24,3 +39,4 @@ export function createAutoUpdates({canApply,settle,reload,schedule=callback=>set
     reconsider(){void run();}
   };
 }
+

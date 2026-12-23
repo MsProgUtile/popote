@@ -770,6 +770,21 @@ function updateCatalog(current,legacy,revised){
 
 
 // ----- updates.js -----
+// Coalesce simultaneous focus/online/manual checks; avoid repeated mobile radio wakeups.
+function hasUnfinishedTimers(timers,now=Date.now()){
+  return timers.some(timer=>timer.end===null||Number(timer.end)>now);
+}
+function createUpdateChecks({getRegistration,isOnline,now=()=>Date.now(),cooldown=15000}){
+  let last=-Infinity,pending=null;
+  return function check(force=false){
+    if(pending)return pending;
+    const registration=getRegistration();
+    if(!registration||!isOnline()||(!force&&now()-last<cooldown))return Promise.resolve(false);
+    last=now();
+    pending=Promise.resolve().then(()=>registration.update()).then(()=>true,()=>false).finally(()=>{pending=null;});
+    return pending;
+  };
+}
 // Activate a downloaded update only when the page can safely pause its work.
 function createAutoUpdates({canApply,settle,reload,schedule=callback=>setTimeout(callback,1000)}){
   let waiting=null,changed=false,running=false,reloaded=false,retry=null;
@@ -835,7 +850,7 @@ const icons={
 };
 const icon=name=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]??icons.pot}</svg>`;
 let state,images=new Map(),urls=new Map(),route='',draft=null,dirty=false,search='',category='',favoritesOnly=false,wake=null,kitchen=false,promptInstall=null,registration=null;
-let pendingImages=new Map(),queue=Promise.resolve(),audio=null,pendingWrites=0,activeActions=0,lastInteraction=0;
+let pendingImages=new Map(),queue=Promise.resolve(),audio=null,pendingWrites=0,activeActions=0,lastInteraction=0,updateMessage='',appReady=false;
 const app=document.querySelector('#app'),modal=document.querySelector('#modal');
 const urlFor=id=>{if(!id)return '';if(!urls.has(id)){const blob=pendingImages.get(id)??images.get(id);if(blob)urls.set(id,URL.createObjectURL(blob));}return urls.get(id)??'';};
 function toast(message,error=false){const el=document.createElement('div');el.className='toast'+(error?' error':'');el.textContent=message;document.querySelector('#toasts').append(el);setTimeout(()=>el.remove(),error?8000:4500);}
@@ -882,7 +897,7 @@ photoViewer.addEventListener('close',()=>{
   document.body.classList.remove('photo-viewing');photoViewer.querySelector('img').removeAttribute('src');
   if(photoOpener?.isConnected)photoOpener.focus({preventScroll:true});photoOpener=null;
 });
-function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span><button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header>`;}
+function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span><button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header><div id="app-update-status" class="update-notice" role="status" aria-live="polite" ${updateMessage?'':'hidden'}>${esc(updateMessage)}</div>`;}
 function nav(){return `<nav class="bottom-nav" aria-label="Navigation principale"><button data-action="home" class="${!favoritesOnly&&!draft&&route==='home'?'active':''}">${icon('book')}Mon carnet</button><button data-action="favorites" class="${favoritesOnly?'active':''}">${icon('heart')}Favoris</button><button data-action="new" class="add-nav">${icon('plus')}Créer</button><button data-action="fridge" class="${route==='fridge'?'active':''}">${icon('fridge')}Mon frigo</button><button data-action="settings">${icon('more')}Plus</button></nav>`;}
 function card(r){return `<article class="recipe-card"><div class="recipe-link">${photo(r,'recipe-thumb')}<a class="recipe-info" href="#recipe/${esc(r.id)}" data-nav><span class="category-label">${esc(r.category)}</span><h3>${esc(r.title)}</h3><div class="recipe-meta">${r.prep||r.cook?`<span>${icon('clock')}${esc(r.prep||r.cook)}</span>`:''}<span>${icon('people')}${r.servings?`${r.servings} pers.`:'À préciser'}</span>${energyBadge(r)}</div></a></div><button class="favorite ${state.favorites.includes(r.id)?'selected':''}" data-action="favorite" data-id="${esc(r.id)}" aria-label="${state.favorites.includes(r.id)?'Retirer des favoris':'Ajouter aux favoris'} : ${esc(r.title)}" aria-pressed="${state.favorites.includes(r.id)}">${icon('heart')}</button></article>`;}
 function filtered(){return state.recipes.filter(r=>matches(r,search,category,favoritesOnly,state.favorites)).sort((a,b)=>a.title.localeCompare(b.title,'fr'));}
@@ -950,7 +965,7 @@ async function exportRecipes(recipes,personal=false){
   const backup=personal?{favorites:state.favorites,categories:state.categories,progress:Object.entries(state.progress).map(([id,p])=>({id,...p})),shopping:reconcileShopping(state.shopping,state.recipes),fridge:cleanFridge(state.fridge)}:null;
   const blob=await exportArchive(recipes,images,backup),name=`popote-${personal?'sauvegarde':recipes.length===1?fold(recipes[0].title).replace(/[^a-z0-9]+/g,'-').slice(0,55):'recettes'}-${new Date().toISOString().slice(0,10)}.zip`;
   const file=new File([blob],name,{type:'application/zip'}),canShare=Boolean(navigator.canShare?.({files:[file]}));
-  const form=dialogForm(personal?'Votre sauvegarde est prête':'La recette se partage',`<p>${recipes.length} recette${recipes.length>1?'s':''}, avec les photos.</p><p class="mini-note">${(blob.size/1024/1024).toLocaleString('fr-FR',{maximumFractionDigits:1})} Mo · ${canShare?'Choisissez WhatsApp dans le menu de partage, ou enregistrez le fichier.':'Téléchargez le ZIP, puis joignez-le dans WhatsApp.'}</p><div class="settings-options">${canShare?`<button type="button" class="button" id="share-ready">${icon('share')}Partager…</button>`:''}<button type="button" class="button secondary" id="download-ready">${icon('download')}Télécharger le ZIP</button></div>`,null,null,{cancel:'Fermer'});
+  const form=dialogForm(personal?'Votre sauvegarde est prête':'La recette se partage',`<p>${recipes.length} recette${recipes.length>1?'s':''}, avec les photos.</p><p class="mini-note">${(blob.size/1024/1024).toLocaleString('fr-FR',{maximumFractionDigits:1})} Mo · ${canShare?'Choisissez WhatsApp dans le menu de partage, ou enregistrez le fichier.':'Téléchargez le ZIP, puis joignez-le dans WhatsApp.'}</p><div class="settings-options"><button type="button" class="button secondary" data-setting="update">Vérifier les mises à jour</button>${canShare?`<button type="button" class="button" id="share-ready">${icon('share')}Partager…</button>`:''}<button type="button" class="button secondary" id="download-ready">${icon('download')}Télécharger le ZIP</button></div>`,null,null,{cancel:'Fermer'});
   form.querySelector('#download-ready').onclick=()=>{download(blob,name);toast('Le ZIP est prêt dans vos téléchargements.');};
   if(canShare)form.querySelector('#share-ready').onclick=()=>navigator.share({files:[file],title:BRAND.name}).catch(error=>{if(error.name!=='AbortError')toast('Partage indisponible. Téléchargez le ZIP pour le joindre dans WhatsApp.',true);});
 }
@@ -998,7 +1013,10 @@ function settings(){
   const displaySelect=form.querySelector('#display-size');
   displaySelect.value=document.documentElement.dataset.displaySize;
   displaySelect.onchange=()=>applyDisplaySize(displaySelect.value);
-  form.querySelectorAll('[data-setting]').forEach(button=>button.onclick=async()=>{try{switch(button.dataset.setting){case'backup':await exportRecipes(state.recipes,true);break;case'import':modal.close();chooseImport();break;case'categories':manageCategories();break;case'install':installHelp();break;case'help':showHelp();break;}}catch(error){toast(error.message,true);}});
+  form.querySelectorAll('[data-setting]').forEach(button=>button.onclick=async()=>{try{switch(button.dataset.setting){case'update':{
+modal.close();const checked=await checkForUpdates(true);
+toast(checked?(registration?.installing?'Téléchargement de la mise à jour…':registration?.waiting?'Mise à jour prête. Elle s’appliquera automatiquement.':'Vérification effectuée.'):(navigator.onLine?'La vérification est momentanément indisponible. Réessayez dans quelques instants.':'Vous êtes hors connexion. Votre carnet reste disponible.'));break;
+}case'backup':await exportRecipes(state.recipes,true);break;case'import':modal.close();chooseImport();break;case'categories':manageCategories();break;case'install':installHelp();break;case'help':showHelp();break;}}catch(error){toast(error.message,true);}});
 }
 function manageCategories(){const form=dialogForm('Mes catégories',`<div class="dialog-list">${allCategories().map(c=>`<div class="category-item"><span>${esc(c)}</span>${!CATEGORIES.includes(c)?`<button type="button" data-remove-category="${esc(c)}" aria-label="Supprimer ${esc(c)}">${icon('trash')}</button>`:''}</div>`).join('')}</div><label class="field">Nouvelle catégorie<input name="category" maxlength="80" placeholder="Ex. Brunch" required></label><p class="mini-note">Supprimer une catégorie personnelle range ses recettes dans « Autre ».</p>`,'Ajouter',async data=>{const value=String(data.get('category')).trim();if(!value)return false;await commit(next=>{if(!allCategories().some(c=>fold(c)===fold(value)))next.categories.push(value);});render();manageCategories();return false;});form.querySelectorAll('[data-remove-category]').forEach(button=>button.onclick=async()=>{try{const name=button.dataset.removeCategory;await commit(next=>{next.categories=next.categories.filter(c=>c!==name);for(const r of next.recipes)if(r.category===name)r.category='Autre';});if(category===name)category='';render();manageCategories();}catch(error){toast(error.message,true);}});}
 function installHelp(){const form=dialogForm('Popote sur votre écran d’accueil',`<p><strong>Sur iPhone :</strong> ouvrez le lien dans Safari, touchez le bouton de partage, puis « Sur l’écran d’accueil » ou « Ajouter à l’écran d’accueil ».</p><p><strong>Sur Android :</strong> ouvrez le menu du navigateur, puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p>${promptInstall?'<button type="button" class="button" id="install-now">Installer Popote</button>':''}<p class="mini-note">Chargez une première fois le carnet avec Internet pour préparer l’accès hors connexion. Les données de deux navigateurs ou appareils ne se synchronisent pas automatiquement : utilisez les ZIP.</p>`,null,null,{cancel:'Fermer'});if(promptInstall)form.querySelector('#install-now').onclick=async()=>{await promptInstall.prompt();promptInstall=null;modal.close();};}
@@ -1127,18 +1145,22 @@ document.addEventListener('visibilitychange',async()=>{if(document.visibilitySta
 function safeForUpdate(){
   const field=document.activeElement;
   const typing=field?.matches('textarea,select,input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit])')||field?.isContentEditable;
-  return Boolean(state)&&!draft&&!dirty&&!modal.open&&!photoViewer.open&&!kitchen&&!state.timers.length&&!pendingWrites&&!activeActions&&!typing&&!document.querySelector('#zip-picker,#photo-picker')&&document.visibilityState==='visible'&&Date.now()-lastInteraction>=2000;
+  return appReady&&Boolean(state)&&!draft&&!dirty&&!modal.open&&!photoViewer.open&&!kitchen&&!hasUnfinishedTimers(state.timers)&&!pendingWrites&&!activeActions&&!typing&&!document.querySelector('#zip-picker,#photo-picker')&&document.visibilityState==='visible'&&Date.now()-lastInteraction>=2000;
 }
 const autoUpdates=createAutoUpdates({canApply:safeForUpdate,settle:()=>queue,reload:()=>location.reload()});
+const updateChecks=createUpdateChecks({getRegistration:()=>registration,isOnline:()=>navigator.onLine});
+function showUpdateStatus(message){
+  updateMessage=message;
+  const notice=document.querySelector('#app-update-status');
+  if(notice){notice.textContent=message;notice.hidden=!message;}
+}
 for(const type of ['pointerdown','keydown','input','change'])document.addEventListener(type,()=>{lastInteraction=Date.now();},{capture:true,passive:true});
 modal.addEventListener('close',()=>autoUpdates.reconsider());
 photoViewer.addEventListener('close',()=>autoUpdates.reconsider());
-let lastUpdateCheck=0;
 async function checkForUpdates(force=false){
   autoUpdates.reconsider();
-  if(!registration||!navigator.onLine||(!force&&Date.now()-lastUpdateCheck<60000))return;
-  lastUpdateCheck=Date.now();
-  try{await registration.update();}catch{/* An offline visit must keep working. */}
+  if(!force&&document.visibilityState!=='visible')return false;
+  return updateChecks(force);
 }
 window.addEventListener('focus',()=>checkForUpdates());
 window.addEventListener('online',()=>checkForUpdates(true));
@@ -1147,15 +1169,26 @@ async function setupSW(){
   if(!('serviceWorker'in navigator))return;
   try{
     let controllerSeen=Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener('message',event=>{
+      const data=event.data;
+      if(data?.type!=='POPOTE_UPDATE_PROGRESS'||!Number.isInteger(data.completed)||!Number.isInteger(data.total)||data.total<1||data.completed<0||data.completed>data.total)return;
+      showUpdateStatus(`Mise à jour : ${Math.round(data.completed/data.total*100)} % des fichiers préparés…`);
+    });
     navigator.serviceWorker.addEventListener('controllerchange',()=>{
-      if(controllerSeen)autoUpdates.controllerChanged();
+      if(controllerSeen)autoUpdates.controllerChanged();else showUpdateStatus('');
       controllerSeen=true;
     });
     registration=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.pathname,updateViaCache:'none'});
     const observe=worker=>{
       if(!worker)return;
+      let installedOnce=false;
       const installed=()=>{
-        if(worker.state==='installed'&&navigator.serviceWorker.controller)autoUpdates.available(registration.waiting??worker);
+        if(worker.state==='redundant'&&!installedOnce)showUpdateStatus('Mise à jour interrompue. Une nouvelle tentative sera faite automatiquement.');
+        if(worker.state==='installed'&&navigator.serviceWorker.controller){
+          installedOnce=true;
+          showUpdateStatus('Mise à jour prête. Elle s’appliquera dès que votre activité en cours sera terminée.');
+          autoUpdates.available(registration.waiting??worker);
+        }
       };
       worker.addEventListener('statechange',installed);installed();
     };
@@ -1163,7 +1196,7 @@ async function setupSW(){
     observe(registration.installing);
     if(registration.waiting)autoUpdates.available(registration.waiting);
     await checkForUpdates(true);
-    setInterval(()=>checkForUpdates(),15*60*1000);
+    setInterval(()=>checkForUpdates(),60000);
   }catch(error){console.warn('Hors connexion non préparé',error);}
 }
 async function loadBuiltinImages(recipes){
@@ -1188,9 +1221,10 @@ async function start(){
     state.shopping=reconcileShopping(state.shopping,state.recipes);
     state.fridge=cleanFridge(state.fridge);
     const additions=await loadBuiltinImages(state.recipes);await write(state,additions);for(const [id,blob] of additions)images.set(id,blob);
-    route=location.hash.slice(1)||'home';render();await tick();setInterval(tick,1000);setupSW();
+    route=location.hash.slice(1)||'home';render();await tick();setInterval(tick,1000);appReady=true;autoUpdates.reconsider();
   }catch(error){console.error(error);app.innerHTML=`<main id="main"><h1>Le carnet n’a pas pu s’ouvrir</h1><p class="prose">${esc(error.message)}</p><p>Vérifiez que le stockage du navigateur est autorisé, puis rechargez la page.</p><button class="button" onclick="location.reload()">Réessayer</button></main>`;}
 }
+void setupSW();
 start();
 
 
