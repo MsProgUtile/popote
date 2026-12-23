@@ -10,7 +10,7 @@ await fs.cp('public', root, { recursive:true });
 // Source modules stay separate in the development project.
 const {version}=JSON.parse(await fs.readFile('package.json','utf8'));
 await fs.writeFile('src/version.js',`export const APP_VERSION=${JSON.stringify(version)};\n`);
-const moduleOrder=['version','core','db','images','zip','shopping-categories','ingredient-names','shopping','fridge','archive','catalog','updates','app'];
+const moduleOrder=['version','core','nutrition','db','images','zip','shopping-categories','ingredient-names','shopping','fridge','archive','catalog','updates','app'];
 let bundle='// Popote — bundle généré depuis les modules sources.\n';
 for(const name of moduleOrder){
   let code=await fs.readFile(`src/${name}.js`,'utf8');
@@ -25,14 +25,13 @@ await fs.writeFile(path.join(root,'index.html'),(await fs.readFile('index.html',
 await fs.writeFile(path.join(root,'.nojekyll'),'');
 async function walk(dir, prefix='') { let files=[]; for (const f of await fs.readdir(dir, {withFileTypes:true})) { const rel=prefix+f.name; if (f.isDirectory()) files.push(...await walk(path.join(dir,f.name),rel+'/')); else files.push(rel); } return files; }
 const files = (await walk(root)).sort();
-const hash = createHash('sha256'); for (const file of files) hash.update(await fs.readFile(path.join(root,file)));
-const cacheVersion = hash.digest('hex').slice(0,12);
-const sw = `const CACHE='popote-${cacheVersion}';
-const FILES=${JSON.stringify(files.map(f=>'./'+f))};
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(file=>new Request(file,{cache:'reload'}))))));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('popote-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('message',e=>{if(e.data==='SKIP_WAITING') self.skipWaiting()});
-self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).origin!==self.location.origin)return;event.respondWith(caches.open(CACHE).then(cache=>cache.match(event.request).then(cached=>cached||fetch(event.request).catch(()=>event.request.mode==='navigate'?cache.match(new URL('./index.html',self.location).href):Response.error()))))});
-`;
+const template=await fs.readFile('src/sw-template.js','utf8');
+const hash=createHash('sha256').update(template),assets=[];
+for(const file of files){
+  const bytes=await fs.readFile(path.join(root,file));hash.update(file).update(bytes);
+  assets.push({url:'./'+file,hash:createHash('sha256').update(bytes).digest('hex')});
+}
+const cacheVersion=hash.digest('hex').slice(0,12);
+const sw=template.replace('__CACHE_VERSION__',cacheVersion).replace('__ASSETS__',JSON.stringify(assets));
 await fs.writeFile(path.join(root,'sw.js'),sw);
-console.log(`Compilation ${version} (${cacheVersion}) : ${files.length+1} fichiers, ressources hors connexion incluses.`);
+console.log(`Compilation ${version} (${cacheVersion}) : ${files.length+1} fichiers, cache différentiel hors connexion.`);

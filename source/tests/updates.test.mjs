@@ -1,7 +1,27 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createAutoUpdates } from '../src/updates.js';
+import { createAutoUpdates, createUpdateChecks, hasUnfinishedTimers } from '../src/updates.js';
 const turn=()=>new Promise(resolve=>setImmediate(resolve));
+test('un minuteur terminé ne bloque plus les mises à jour, les minuteurs en cours ou en pause restent protégés',()=>{
+  assert.equal(hasUnfinishedTimers([{end:999}],1000),false);
+  assert.equal(hasUnfinishedTimers([{end:1000}],1000),false);
+  assert.equal(hasUnfinishedTimers([{end:1001}],1000),true);
+  assert.equal(hasUnfinishedTimers([{end:null,remaining:100}],1000),true);
+});
+test('les recherches mobiles simultanées sont regroupées et le délai de rappel est court',async()=>{
+  let time=0,calls=0,finish;
+  const check=createUpdateChecks({getRegistration:()=>({update:()=>{calls++;return new Promise(resolve=>{finish=resolve;});}}),isOnline:()=>true,now:()=>time});
+  const first=check();assert.equal(check(true),first);await turn();assert.equal(calls,1);finish();assert.equal(await first,true);
+  time=14999;assert.equal(await check(),false);assert.equal(calls,1);
+  time=15000;const next=check();await turn();finish();await next;assert.equal(calls,2);
+});
+test('un contrôle manuel contourne le délai, les échecs et le mode hors connexion restent sans effet sur le carnet',async()=>{
+  let online=false,calls=0,fail=true;
+  const check=createUpdateChecks({getRegistration:()=>({update:async()=>{calls++;if(fail)throw Error('offline');}}),isOnline:()=>online,now:()=>10});
+  assert.equal(await check(true),false);assert.equal(calls,0);
+  online=true;assert.equal(await check(),false);assert.equal(calls,1);
+  fail=false;assert.equal(await check(true),true);assert.equal(calls,2);
+});
 function fixture(){
   const state={safe:true,reloads:0,messages:[],scheduled:[],settle:async()=>{}};
   const worker={state:'installed',postMessage:m=>state.messages.push(m)};
@@ -43,3 +63,4 @@ test('une erreur transitoire d’activation attend la prochaine tentative sûre'
 test('un worker abandonné ne recharge pas le carnet',async()=>{
   const {state,worker,updates}=fixture();worker.state='redundant';updates.available(worker);await turn();assert.deepEqual(state.messages,[]);assert.equal(state.reloads,0);
 });
+

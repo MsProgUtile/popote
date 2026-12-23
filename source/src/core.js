@@ -96,6 +96,9 @@ export function clock(milliseconds) {
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
 }
 export function validateRecipe(r) {
+  if(r?.caloriesPerPerson!==undefined&&r.caloriesPerPerson!==null&&String(r.caloriesPerPerson).trim()!==''){
+    const kcal=Number(r.caloriesPerPerson);if(!Number.isFinite(kcal)||kcal<0||kcal>100000)throw new Error('Calories par personne invalides.');
+  }
   if (!r || typeof r !== 'object' || !r.id || typeof r.id !== 'string' || typeof r.title !== 'string' || !r.title.trim()) throw new Error('Une recette doit avoir un titre et un identifiant.');
   const validId = id => typeof id === 'string' && /^[a-zA-Z0-9_-]{1,100}$/.test(id) && !['__proto__','constructor','prototype'].includes(id);
   if (!validId(r.id) || r.title.length > 300 || !Array.isArray(r.ingredients) || !Array.isArray(r.steps) || r.ingredients.length > 500 || r.steps.length > 300) throw new Error('Recette trop volumineuse ou mal formée.');
@@ -109,3 +112,4 @@ export function validateRecipe(r) {
   }
   return r;
 }
+

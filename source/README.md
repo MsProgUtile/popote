@@ -1,5 +1,14 @@
 # Popote
 
+## Version 0.16.2 — Filtre Mon frigo et calories
+
+Mises à jour mobiles accélérées : recherche à l’ouverture et au retour dans l’application, contrôle toutes les minutes au premier plan, réutilisation des images inchangées, progression visible et bouton de vérification manuelle. Les minuteurs terminés ne bloquent plus l’actualisation.
+
+Calories estimées par personne dans les fiches et les listes, total adapté au nombre de convives, omissions signalées et valeur facultative à renseigner dans Modifier. Calcul local, disponible hors connexion. Les valeurs sont indicatives ; voir source/docs/NUTRITION.md.
+
+Le filtre « Type de recette » propose toutes les recettes ou une catégorie (entrée, plat principal, dessert, soupe, sauce, etc.), y compris les catégories personnelles. Le classement et le nombre de recettes réalisables portent sur la catégorie choisie. Les ingrédients cochés et les données du carnet sont conservés.
+
+
 ## Version 0.16.1 — 134 recettes illustrées
 
 55 nouvelles couvertures générées par IA et optimisées en JPEG. La révision de catalogue 12 remplit uniquement les couvertures absentes des fiches et variantes de la révision 11 ; elle conserve les photos personnelles, les modifications et les suppressions. Les 134 images sont incluses dans le cache hors connexion.

@@ -11,12 +11,12 @@ async function network(request){
 }
 const caches={keys:async()=>[...storage.keys()],delete:async name=>storage.delete(name),open:async name=>{
   if(!storage.has(name))storage.set(name,new Map());const entries=storage.get(name);
-  return {match:async request=>entries.get(key(request))?.clone(),addAll:async requests=>{
+  return {match:async request=>entries.get(key(request))?.clone(),put:async(request,response)=>{entries.set(key(request),response.clone());},addAll:async requests=>{
     const responses=await Promise.all(requests.map(network));
     requests.forEach((request,i)=>entries.set(key(request),responses[i]));
   }};
 }};
-const context={caches,fetch:network,Request:class extends Request{constructor(url,options){super(new URL(url,base),options)}},Response,URL,
+const context={caches,fetch:network,crypto:globalThis.crypto,Request:class extends Request{constructor(url,options){super(new URL(url,base),options)}},Response,URL,
   self:{location:new URL(base+'sw.js'),clients:{claim:async()=>{}},addEventListener:(name,handler)=>events.set(name,handler),skipWaiting:()=>{}}};
 vm.runInNewContext(await fs.readFile(new URL('../dist/sw.js',import.meta.url),'utf8'),context);
 await caches.open('popote-old');await caches.open('unrelated-app');
