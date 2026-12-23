@@ -19,3 +19,7 @@ export async function preparePhoto(file) {
 export function referencedImages(recipes) {
   return new Set(recipes.flatMap(r => [r.photo, ...r.steps.flatMap(s => s.photos ?? [])]).filter(Boolean));
 }
+export function builtinImageIds(recipes, images) {
+  return [...referencedImages(recipes)].filter(id=>/^dish-[a-z0-9-]+\.jpg$/.test(id)&&!images.has(id));
+}
+

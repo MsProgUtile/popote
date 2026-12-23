@@ -2,8 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {updateCatalog,CATALOG_REVISION} from '../src/catalog.js';
+import {builtinImageIds} from '../src/images.js';
 const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
 const legacy=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
+test('the image loader accepts all 134 covers including numbered filenames and preserves saved images',()=>{
+  const saved=new Map(recipes.filter(r=>r.introducedIn!==11).map(r=>[r.photo,new Blob(['saved'])]));
+  const missing=builtinImageIds(recipes,saved);assert.equal(missing.length,55);
+  assert.deepEqual(new Set(missing),new Set(recipes.filter(r=>r.introducedIn===11).map(r=>r.photo)));
+  const personal=[{photo:'personal.jpg',steps:[{photos:['../dish-outside.jpg','https://example.com/dish-outside.jpg','dish-popote-016-0.jpg']}]}];
+  assert.deepEqual(builtinImageIds(personal,new Map()),['dish-popote-016-0.jpg']);
+  saved.set('dish-popote-016-0.jpg',new Blob(['personal']));assert.ok(!builtinImageIds(recipes,saved).includes('dish-popote-016-0.jpg'));
+});
 test('134 covers, 55 additions, unique local assets',async()=>{
   assert.equal(recipes.length,134);
   assert.equal(recipes.filter(r=>r.introducedIn===11).length,55);

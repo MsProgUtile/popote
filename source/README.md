@@ -4,7 +4,7 @@
 
 55 nouvelles couvertures générées par IA et optimisées en JPEG. La révision de catalogue 12 remplit uniquement les couvertures absentes des fiches et variantes de la révision 11 ; elle conserve les photos personnelles, les modifications et les suppressions. Les 134 images sont incluses dans le cache hors connexion.
 
-Validation : `npm test` (67 tests), `npm run build`, puis `node scripts/verify-offline.mjs` pour vérifier l’installation du cache et les réponses hors connexion de l’application, du catalogue et des 134 images. Le contenu culinaire et les 79 couvertures précédentes sont conservés.
+Validation : `npm test` (68 tests), `npm run build`, puis `node scripts/verify-offline.mjs` pour vérifier l’installation du cache et les réponses hors connexion de l’application, du catalogue et des 134 images. Le contenu culinaire et les 79 couvertures précédentes sont conservés.
 
 ## Version 0.14.1 — salade familiale corrigée
 

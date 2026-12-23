@@ -183,6 +183,9 @@ async function preparePhoto(file) {
 function referencedImages(recipes) {
   return new Set(recipes.flatMap(r => [r.photo, ...r.steps.flatMap(s => s.photos ?? [])]).filter(Boolean));
 }
+function builtinImageIds(recipes, images) {
+  return [...referencedImages(recipes)].filter(id=>/^dish-[a-z0-9-]+\.jpg$/.test(id)&&!images.has(id));
+}
 
 
 
@@ -1046,7 +1049,7 @@ async function setupSW(){
 }
 async function loadBuiltinImages(recipes){
   const additions=new Map();let missing=0;
-  const ids=[...referencedImages(recipes)].filter(id=>/^dish-[a-z-]+\.jpg$/.test(id)&&!images.has(id));
+  const ids=builtinImageIds(recipes,images);
   await Promise.all(ids.map(async id=>{try{const response=await fetch(new URL(id,base));if(!response.ok)throw new Error('Photo indisponible');const blob=await response.blob();if(!blob.size)throw new Error('Photo vide');additions.set(id,blob);}catch{missing++;}}));
   if(missing)toast('Certaines photos seront chargées à la prochaine connexion.');
   return additions;

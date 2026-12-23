@@ -3,7 +3,7 @@ import { createAutoUpdates } from './updates.js';
 import { APP_VERSION } from './version.js';
 import { BRAND, CATEGORIES, uid, fold, esc, clone, blankRecipe, newProgress, ingredientLine, matches, move, clock, validateRecipe } from './core.js';
 import { readAll, write } from './db.js';
-import { preparePhoto, referencedImages } from './images.js';
+import { preparePhoto, referencedImages, builtinImageIds } from './images.js';
 import { exportArchive, importArchive } from './archive.js';
 import { CATALOG_REVISION, updateCatalog } from './catalog.js';
 import { cleanShopping, reconcileShopping, buildShoppingList, shoppingPage, shoppingText } from './shopping.js';
@@ -375,7 +375,7 @@ async function setupSW(){
 }
 async function loadBuiltinImages(recipes){
   const additions=new Map();let missing=0;
-  const ids=[...referencedImages(recipes)].filter(id=>/^dish-[a-z-]+\.jpg$/.test(id)&&!images.has(id));
+  const ids=builtinImageIds(recipes,images);
   await Promise.all(ids.map(async id=>{try{const response=await fetch(new URL(id,base));if(!response.ok)throw new Error('Photo indisponible');const blob=await response.blob();if(!blob.size)throw new Error('Photo vide');additions.set(id,blob);}catch{missing++;}}));
   if(missing)toast('Certaines photos seront chargées à la prochaine connexion.');
   return additions;
@@ -399,3 +399,4 @@ async function start(){
   }catch(error){console.error(error);app.innerHTML=`<main id="main"><h1>Le carnet n’a pas pu s’ouvrir</h1><p class="prose">${esc(error.message)}</p><p>Vérifiez que le stockage du navigateur est autorisé, puis rechargez la page.</p><button class="button" onclick="location.reload()">Réessayer</button></main>`;}
 }
 start();
+
