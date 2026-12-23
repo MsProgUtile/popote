@@ -12139,5 +12139,4718 @@
     "catalogRevision": 10,
     "introducedIn": 9,
     "updatedAt": "2026-12-23T12:45:00.000Z"
+  },
+  {
+    "id": "popote-016-0",
+    "title": "Sauce poivre",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Steak, magret. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-0-i0",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-0-i1",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-0-i2",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "poivre vert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-0-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-0-i4",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-0-s0",
+        "title": "Préparer",
+        "text": "Faire suer l’échalote au beurre. Ajouter le poivre écrasé et le fond, réduire de moitié.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-0-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter la crème et mijoter 5 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-1",
+    "title": "Sauce roquefort",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Viande, pâtes. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-1-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "roquefort",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-1-i1",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-1-i2",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-1-s0",
+        "title": "Préparer",
+        "text": "Émietter le fromage dans la crème chaude.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-1-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Remuer à feu doux 5 min sans ébullition forte.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-2",
+    "title": "Sauce normande au camembert",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poulet, porc. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-2-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "camembert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-2-i1",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-2-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-2-i3",
+        "quantity": "5",
+        "unit": "cl",
+        "name": "cidre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-2-i4",
+        "quantity": "15",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-2-s0",
+        "title": "Préparer",
+        "text": "Suer l’échalote au beurre, verser le cidre et réduire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-2-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter la crème et le camembert en dés, faire fondre doucement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-3",
+    "title": "Sauce gorgonzola",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Gnocchis, pâtes. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-3-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "gorgonzola",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-3-i1",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-3-i2",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-3-s0",
+        "title": "Préparer",
+        "text": "Chauffer la crème à feu doux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-3-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le fromage en morceaux, remuer jusqu’à obtenir une sauce lisse.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-4",
+    "title": "Sauce maroilles",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poulet, frites. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-4-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "maroilles",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-4-i1",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-4-i2",
+        "quantity": "5",
+        "unit": "cl",
+        "name": "bière blonde",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-4-s0",
+        "title": "Préparer",
+        "text": "Chauffer la bière et la crème.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-4-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le fromage en dés, faire fondre doucement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-5",
+    "title": "Sauce champignons",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Volaille. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-5-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "champignon de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-5-i1",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-5-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-5-i3",
+        "quantity": "25",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-5-s0",
+        "title": "Préparer",
+        "text": "Émincer les champignons et les faire dorer au beurre avec l’échalote.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-5-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter la crème, réduire 5 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-6",
+    "title": "Sauce moutarde à l’ancienne",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Porc, poulet. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-6-i0",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-6-i1",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "moutarde à l’ancienne",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-6-i2",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "bouillon de volaille",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-6-s0",
+        "title": "Préparer",
+        "text": "Réduire le bouillon de moitié.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-6-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter crème et moutarde, chauffer doucement 5 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-7",
+    "title": "Sauce vin rouge",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Viande grillée. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-7-i0",
+        "quantity": "30",
+        "unit": "cl",
+        "name": "vin rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-7-i1",
+        "quantity": "2",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-7-i2",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-7-i3",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-7-s0",
+        "title": "Préparer",
+        "text": "Réduire le vin et les échalotes des deux tiers.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-7-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le fond, réduire jusqu’à consistance nappante, monter au beurre hors du feu.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-8",
+    "title": "Sauce vin blanc",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-8-i0",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "vin blanc sec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-8-i1",
+        "quantity": "2",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-8-i2",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fumet de poisson",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-8-i3",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-8-i4",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-8-s0",
+        "title": "Préparer",
+        "text": "Réduire vin et échalotes des deux tiers, ajouter le fumet et réduire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-8-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter la crème, mijoter puis incorporer le beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-9",
+    "title": "Sauce bordelaise",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Entrecôte. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-9-i0",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "vin rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-9-i1",
+        "quantity": "2",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-9-i2",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-9-i3",
+        "quantity": "50",
+        "unit": "g",
+        "name": "moelle de bœuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-9-i4",
+        "quantity": "1",
+        "unit": "branche",
+        "name": "thym",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-9-i5",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-9-s0",
+        "title": "Préparer",
+        "text": "Réduire vin, échalotes et thym des trois quarts. Ajouter le fond et réduire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-9-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Filtrer, incorporer le beurre et la moelle pochée en dés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-10",
+    "title": "Sauce échalote",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Bavette. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-10-i0",
+        "quantity": "4",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-10-i1",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-10-i2",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-10-i3",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-10-s0",
+        "title": "Préparer",
+        "text": "Faire suer les échalotes émincées dans la moitié du beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-10-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter vin et fond, réduire puis monter au beurre restant.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-11",
+    "title": "Sauce marchand de vin",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Steak. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-11-i0",
+        "quantity": "30",
+        "unit": "cl",
+        "name": "vin rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-11-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-11-i2",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-11-i3",
+        "quantity": "40",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-11-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-11-s0",
+        "title": "Préparer",
+        "text": "Réduire le vin avec les échalotes presque à sec.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-11-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le fond, réduire puis fouetter avec le beurre froid et le persil.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-12",
+    "title": "Sauce chasseur",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Volaille. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-12-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "champignon de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-12-i1",
+        "quantity": "2",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-12-i2",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-12-i3",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-12-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "concentré de tomate",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-12-i5",
+        "quantity": "25",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-12-i6",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-12-s0",
+        "title": "Préparer",
+        "text": "Dorer les champignons et échalotes au beurre, déglacer au vin.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-12-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Réduire, ajouter fond et tomate, mijoter 10 min, finir au persil.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-13",
+    "title": "Sauce charcutière",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Porc. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-13-i0",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-13-i1",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-13-i2",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-13-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-13-i4",
+        "quantity": "60",
+        "unit": "g",
+        "name": "cornichon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-13-i5",
+        "quantity": "20",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-13-s0",
+        "title": "Préparer",
+        "text": "Suer l’oignon au beurre, déglacer au vin et réduire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-13-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le fond, réduire puis incorporer moutarde et cornichons en julienne hors du feu.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-14",
+    "title": "Sauce robert",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Porc grillé. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-14-i0",
+        "quantity": "2",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-14-i1",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-14-i2",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fond de veau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-14-i3",
+        "quantity": "25",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-14-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-14-s0",
+        "title": "Préparer",
+        "text": "Suer les oignons au beurre sans coloration, déglacer au vin.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-14-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le fond, réduire puis incorporer la moutarde hors du feu.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-15",
+    "title": "Sauce tartare",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson frit. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-15-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-15-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "cornichon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-15-i2",
+        "quantity": "20",
+        "unit": "g",
+        "name": "câpre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-15-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-15-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-15-i5",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-15-s0",
+        "title": "Préparer",
+        "text": "Hacher finement cornichons, câpres, échalote et herbes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-15-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger à la mayonnaise et réfrigérer 30 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-16",
+    "title": "Sauce blanche froide aux herbes",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Kebab, crudités. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-16-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "yaourt grec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-16-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-16-i2",
+        "quantity": "1",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-16-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-16-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-16-i5",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-16-s0",
+        "title": "Préparer",
+        "text": "Hacher l’ail et les herbes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-16-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger tous les ingrédients, assaisonner et laisser au frais 30 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-17",
+    "title": "Sauce mayonnaise maison",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Œufs, crustacés. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-17-i0",
+        "quantity": "1",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-17-i1",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "huile neutre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-17-i2",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-17-i3",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "vinaigre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-17-i4",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-17-s0",
+        "title": "Préparer",
+        "text": "Mélanger jaune, moutarde et sel.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-17-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Fouetter en versant l’huile goutte à goutte puis en filet, finir au vinaigre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-18",
+    "title": "Sauce aïoli",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson, légumes. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-18-i0",
+        "quantity": "2",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-18-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-18-i2",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "huile d’olive douce",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-18-i3",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-18-s0",
+        "title": "Préparer",
+        "text": "Écraser l’ail en pâte et mélanger au jaune.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-18-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Monter à l’huile en filet au fouet, finir au citron.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-19",
+    "title": "Sauce cocktail",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Crevettes, avocat. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-19-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-19-i1",
+        "quantity": "60",
+        "unit": "g",
+        "name": "ketchup",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-19-i2",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "sauce Worcestershire",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-19-i3",
+        "quantity": "4",
+        "unit": "gouttes",
+        "name": "sauce Tabasco",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-19-i4",
+        "quantity": "0.5",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-19-i5",
+        "quantity": "1",
+        "unit": "cl",
+        "name": "cognac",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-19-s0",
+        "title": "Préparer",
+        "text": "Mélanger mayonnaise, ketchup et Worcestershire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-19-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter Tabasco, paprika et cognac facultatif, réfrigérer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-20",
+    "title": "Sauce rémoulade",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Céleri, poisson. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-20-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-20-i1",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-20-i2",
+        "quantity": "30",
+        "unit": "g",
+        "name": "cornichon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-20-i3",
+        "quantity": "15",
+        "unit": "g",
+        "name": "câpre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-20-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "estragon",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-20-s0",
+        "title": "Préparer",
+        "text": "Hacher cornichons, câpres et estragon.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-20-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger à la mayonnaise et à la moutarde.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-21",
+    "title": "Sauce gribiche",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Tête de veau, asperges. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-21-i0",
+        "quantity": "2",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-21-i1",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "huile neutre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-21-i2",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-21-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "vinaigre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-21-i4",
+        "quantity": "30",
+        "unit": "g",
+        "name": "cornichon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-21-i5",
+        "quantity": "20",
+        "unit": "g",
+        "name": "câpre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-21-i6",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-21-s0",
+        "title": "Préparer",
+        "text": "Cuire les œufs 10 min, écraser les jaunes avec moutarde et vinaigre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-21-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Monter à l’huile, ajouter blancs hachés, cornichons, câpres et persil.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-22",
+    "title": "Sauce samouraï",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Frites. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-22-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-22-i1",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "harissa",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-22-i2",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-22-s0",
+        "title": "Préparer",
+        "text": "Mélanger la mayonnaise et la harissa progressivement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-22-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le citron et ajuster le piquant.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-23",
+    "title": "Sauce américaine froide",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Frites, burgers. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-23-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-23-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "ketchup",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-23-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-23-i3",
+        "quantity": "30",
+        "unit": "g",
+        "name": "cornichon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-23-i4",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-23-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "vinaigre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-23-s0",
+        "title": "Préparer",
+        "text": "Hacher finement échalote et cornichons.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-23-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger tous les ingrédients et laisser au frais.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-24",
+    "title": "Sauce césar",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Salade César. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-24-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-24-i1",
+        "quantity": "30",
+        "unit": "g",
+        "name": "parmesan",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-24-i2",
+        "quantity": "3",
+        "unit": "filet",
+        "name": "d’anchois",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-24-i3",
+        "quantity": "1",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-24-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-24-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "sauce Worcestershire",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-24-s0",
+        "title": "Préparer",
+        "text": "Écraser ail et anchois.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-24-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger avec mayonnaise, parmesan râpé, citron et Worcestershire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-25",
+    "title": "Sauce béchamel",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Gratins. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-25-i0",
+        "quantity": "50",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-25-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-25-i2",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-25-i3",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "noix de muscade",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-25-s0",
+        "title": "Préparer",
+        "text": "Faire fondre le beurre, ajouter la farine et cuire 2 min sans colorer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-25-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Verser le lait progressivement en fouettant, cuire 5 à 8 min, assaisonner.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-26",
+    "title": "Sauce mornay",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Gratins. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-26-i0",
+        "quantity": "40",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-26-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-26-i2",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-26-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "gruyère",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-26-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-26-s0",
+        "title": "Préparer",
+        "text": "Faire un roux beurre-farine, ajouter le lait et épaissir en fouettant.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-26-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Hors du feu ajouter fromage râpé et jaune, sans refaire bouillir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-27",
+    "title": "Sauce hollandaise",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Asperges, poisson. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-27-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-27-i1",
+        "quantity": "150",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-27-i2",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-27-i3",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-27-s0",
+        "title": "Préparer",
+        "text": "Clarifier le beurre. Fouetter jaunes et eau au bain-marie doux jusqu’à épaississement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-27-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Hors du feu incorporer le beurre tiède en filet puis le citron.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-28",
+    "title": "Sauce béarnaise",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Viande grillée. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-28-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-28-i1",
+        "quantity": "150",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-28-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-28-i3",
+        "quantity": "5",
+        "unit": "cl",
+        "name": "vinaigre de vin",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-28-i4",
+        "quantity": "5",
+        "unit": "cl",
+        "name": "vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-28-i5",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "estragon",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-28-s0",
+        "title": "Préparer",
+        "text": "Réduire vin, vinaigre, échalotes et moitié de l’estragon presque à sec. Laisser tiédir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-28-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter les jaunes, fouetter au bain-marie doux, monter au beurre clarifié et finir à l’estragon.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-29",
+    "title": "Sauce beurre blanc nantais",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-29-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-29-i1",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "vin blanc sec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-29-i2",
+        "quantity": "3",
+        "unit": "cl",
+        "name": "vinaigre de vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-29-i3",
+        "quantity": "180",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-29-s0",
+        "title": "Préparer",
+        "text": "Réduire échalotes, vin et vinaigre jusqu’à quelques cuillerées de liquide.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-29-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Incorporer le beurre froid en dés au fouet sur feu très doux, sans bouillir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-30",
+    "title": "Sauce suprême",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Volaille. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-30-i0",
+        "quantity": "40",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-30-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-30-i2",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "bouillon de volaille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-30-i3",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-30-s0",
+        "title": "Préparer",
+        "text": "Faire un roux blanc puis ajouter le bouillon progressivement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-30-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mijoter 15 min, ajouter la crème et réduire doucement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-31",
+    "title": "Sauce beurre citronné",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-31-i0",
+        "quantity": "120",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-31-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-31-i2",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-31-s0",
+        "title": "Préparer",
+        "text": "Faire fondre le beurre doucement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-31-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le jus du citron et le persil, servir aussitôt.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-32",
+    "title": "Sauce américaine aux crustacés",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Homard, lotte. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-32-i0",
+        "quantity": "500",
+        "unit": "g",
+        "name": "carcasses de crustacés",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "carotte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i3",
+        "quantity": "2",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i4",
+        "quantity": "3",
+        "unit": "cl",
+        "name": "cognac",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i5",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i6",
+        "quantity": "200",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i7",
+        "quantity": "30",
+        "unit": "cl",
+        "name": "fumet de poisson",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i8",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-32-i9",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-32-s0",
+        "title": "Préparer",
+        "text": "Faire revenir les carcasses concassées dans l’huile, ajouter les légumes hachés. Hors du feu ajouter le cognac, puis le vin et réduire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-32-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter tomate et fumet, mijoter 25 min, écraser puis filtrer finement. Réduire et monter au beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-33",
+    "title": "Sauce tomate maison",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Pâtes. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-33-i0",
+        "quantity": "800",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-33-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-33-i2",
+        "quantity": "2",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-33-i3",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-33-i4",
+        "quantity": "1",
+        "unit": "branche",
+        "name": "basilic",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-33-s0",
+        "title": "Préparer",
+        "text": "Suer oignon et ail dans l’huile.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-33-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter tomates, mijoter 30 min et finir au basilic.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-34",
+    "title": "Sauce provençale",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson, légumes. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-34-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-34-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-34-i2",
+        "quantity": "2",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-34-i3",
+        "quantity": "80",
+        "unit": "g",
+        "name": "olive noire",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-34-i4",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-34-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "herbes de Provence",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-34-s0",
+        "title": "Préparer",
+        "text": "Suer oignon et ail dans l’huile.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-34-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter tomate, olives et herbes, mijoter 25 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-35",
+    "title": "Sauce pesto vert",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Pâtes. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-35-i0",
+        "quantity": "50",
+        "unit": "g",
+        "name": "basilic",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-35-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "pignon de pin",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-35-i2",
+        "quantity": "60",
+        "unit": "g",
+        "name": "parmesan",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-35-i3",
+        "quantity": "1",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-35-i4",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-35-s0",
+        "title": "Préparer",
+        "text": "Mixer brièvement basilic, pignons, ail et parmesan.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-35-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter l’huile en filet sans chauffer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-36",
+    "title": "Sauce pesto rouge",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Pâtes, tartines. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-36-i0",
+        "quantity": "120",
+        "unit": "g",
+        "name": "tomate séchée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-36-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "amande",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-36-i2",
+        "quantity": "50",
+        "unit": "g",
+        "name": "parmesan",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-36-i3",
+        "quantity": "1",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-36-i4",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-36-s0",
+        "title": "Préparer",
+        "text": "Mixer tomates égouttées, amandes, parmesan et ail.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-36-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter progressivement l’huile jusqu’à la texture souhaitée.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-37",
+    "title": "Sauce arrabbiata",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Penne. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-37-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-37-i1",
+        "quantity": "3",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-37-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "piment rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-37-i3",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-37-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-37-s0",
+        "title": "Préparer",
+        "text": "Faire revenir ail et piment émincés dans l’huile sans brûler.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-37-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter tomate, mijoter 25 min, finir au persil.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-38",
+    "title": "Sauce vierge",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Poisson grillé. Conserver au réfrigérateur ; consommer sous 24 h, particulièrement si œuf cru.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-38-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "tomate",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-38-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-38-i2",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-38-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-38-i4",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "basilic",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-38-s0",
+        "title": "Préparer",
+        "text": "Épépiner les tomates et couper en petits dés, ciseler échalote et basilic.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-38-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger avec huile et jus de citron, laisser reposer 20 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-39",
+    "title": "Sauce trois fromages",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Pâtes. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-39-i0",
+        "quantity": "80",
+        "unit": "g",
+        "name": "gorgonzola",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-39-i1",
+        "quantity": "80",
+        "unit": "g",
+        "name": "parmesan",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-39-i2",
+        "quantity": "80",
+        "unit": "g",
+        "name": "comté",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-39-i3",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-39-s0",
+        "title": "Préparer",
+        "text": "Chauffer la crème à feu doux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-39-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter les fromages râpés ou émiettés, remuer jusqu’à fonte complète.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-40",
+    "title": "Sauce blanche chaude",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Légumes, volaille. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-40-i0",
+        "quantity": "40",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-40-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-40-i2",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "bouillon de volaille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-40-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-40-s0",
+        "title": "Préparer",
+        "text": "Faire un roux blanc sans coloration.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-40-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter progressivement le bouillon en fouettant, mijoter 10 min et finir au citron.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-41",
+    "title": "Sauce normande classique",
+    "category": "Sauce",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Accompagnement : Sole, poisson. Servir chaud. Réfrigérer rapidement les restes et consommer sous 48 h ; les émulsions au beurre ou aux jaunes sont meilleures immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-41-i0",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "fumet de poisson",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-41-i1",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-41-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-41-i3",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-41-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-41-s0",
+        "title": "Préparer",
+        "text": "Réduire le fumet de moitié, ajouter la crème et réduire légèrement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-41-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Hors du feu incorporer les jaunes battus, chauffer doucement sans bouillir, finir au beurre et au citron.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-100",
+    "title": "Financiers aux amandes",
+    "category": "Dessert",
+    "servings": 12,
+    "prep": "15 min",
+    "cook": "15 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Saladier, fouet, moules, four",
+    "notes": "Les financiers, madeleines et cannelés se dégustent frais ; le moelleux coulant se sert immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-100-i0",
+        "quantity": "100",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-100-i1",
+        "quantity": "100",
+        "unit": "g",
+        "name": "poudre d’amande",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-100-i2",
+        "quantity": "120",
+        "unit": "g",
+        "name": "sucre glace",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-100-i3",
+        "quantity": "40",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-100-i4",
+        "quantity": "4",
+        "unit": "",
+        "name": "blanc d’œuf",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-100-s0",
+        "title": "Préparer",
+        "text": "Faire chauffer le beurre jusqu’à couleur noisette, filtrer et laisser tiédir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-100-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mélanger les poudres, incorporer les blancs non montés puis le beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-100-s2",
+        "title": "Terminer et servir",
+        "text": "Répartir dans 12 moules, cuire à 180 °C 12 à 15 min. Démouler tiède.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-101",
+    "title": "Moelleux au chocolat cœur coulant",
+    "category": "Dessert",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "9 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Saladier, fouet, moules, four",
+    "notes": "Les financiers, madeleines et cannelés se dégustent frais ; le moelleux coulant se sert immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-101-i0",
+        "quantity": "120",
+        "unit": "g",
+        "name": "chocolat noir",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-101-i1",
+        "quantity": "100",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-101-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-101-i3",
+        "quantity": "2",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-101-i4",
+        "quantity": "60",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-101-i5",
+        "quantity": "30",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-101-s0",
+        "title": "Préparer",
+        "text": "Faire fondre chocolat et beurre ensemble, laisser tiédir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-101-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Fouetter œufs, jaunes et sucre, incorporer chocolat puis farine. Verser dans quatre ramequins beurrés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-101-s2",
+        "title": "Terminer et servir",
+        "text": "Cuire à 200 °C 8 à 10 min selon les moules : bords pris, centre tremblant. Attendre 1 min avant de démouler. Servir immédiatement ; préférer des œufs pasteurisés si le centre reste peu cuit.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-102",
+    "title": "Madeleines traditionnelles",
+    "category": "Dessert",
+    "servings": 12,
+    "prep": "15 min",
+    "cook": "10 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Saladier, fouet, moules, four",
+    "notes": "Les financiers, madeleines et cannelés se dégustent frais ; le moelleux coulant se sert immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-102-i0",
+        "quantity": "2",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-102-i1",
+        "quantity": "100",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-102-i2",
+        "quantity": "120",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-102-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-102-i4",
+        "quantity": "5",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-102-i5",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-102-s0",
+        "title": "Préparer",
+        "text": "Fouetter œufs et sucre, ajouter farine, levure, zeste et beurre fondu tiède.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-102-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Réfrigérer la pâte au moins 1 h.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-102-s2",
+        "title": "Terminer et servir",
+        "text": "Remplir les moules aux trois quarts, cuire 4 min à 220 °C puis 6 min à 180 °C.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-103",
+    "title": "Cannelés bordelais",
+    "category": "Dessert",
+    "servings": 12,
+    "prep": "20 min",
+    "cook": "60 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Saladier, fouet, moules, four",
+    "notes": "Les financiers, madeleines et cannelés se dégustent frais ; le moelleux coulant se sert immédiatement.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-103-i0",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i2",
+        "quantity": "1",
+        "unit": "gousse",
+        "name": "vanille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i4",
+        "quantity": "220",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i6",
+        "quantity": "2",
+        "unit": "",
+        "name": "jaune d’œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-103-i7",
+        "quantity": "5",
+        "unit": "cl",
+        "name": "rhum",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-103-s0",
+        "title": "Préparer",
+        "text": "Chauffer lait, beurre et vanille. Mélanger farine, sucre et œufs sans fouetter fortement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-103-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Verser le lait tiède progressivement, ajouter le rhum, réfrigérer 24 h.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-103-s2",
+        "title": "Terminer et servir",
+        "text": "Remplir les moules graissés, cuire 10 min à 240 °C puis 50 min à 180 °C, démouler chaud.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-104",
+    "title": "Soupe à l’oignon gratinée",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "50 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-104-i0",
+        "quantity": "800",
+        "unit": "g",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-104-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-104-i2",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-104-i3",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "vin blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-104-i4",
+        "quantity": "1",
+        "unit": "l",
+        "name": "bouillon de volaille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-104-i5",
+        "quantity": "8",
+        "unit": "tranche",
+        "name": "pain",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-104-i6",
+        "quantity": "160",
+        "unit": "g",
+        "name": "gruyère",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-104-s0",
+        "title": "Préparer",
+        "text": "Émincer les oignons, les caraméliser doucement au beurre 25 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-104-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter farine, vin puis bouillon, mijoter 25 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-104-s2",
+        "title": "Terminer et servir",
+        "text": "Répartir dans bols allant au four, couvrir de pain grillé et fromage, gratiner.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-105",
+    "title": "Velouté de potimarron aux châtaignes",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "30 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-105-i0",
+        "quantity": "900",
+        "unit": "g",
+        "name": "potimarron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-105-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "châtaigne cuite",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-105-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-105-i3",
+        "quantity": "75",
+        "unit": "cl",
+        "name": "bouillon de légumes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-105-i4",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-105-i5",
+        "quantity": "25",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-105-s0",
+        "title": "Préparer",
+        "text": "Laver et épépiner le potimarron, couper en dés. Suer l’oignon au beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-105-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter potimarron, châtaignes et bouillon, cuire 25 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-105-s2",
+        "title": "Terminer et servir",
+        "text": "Mixer avec la crème, ajuster la texture et assaisonner.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-106",
+    "title": "Soupe poireaux pommes de terre",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "30 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-106-i0",
+        "quantity": "500",
+        "unit": "g",
+        "name": "poireau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-106-i1",
+        "quantity": "500",
+        "unit": "g",
+        "name": "pomme de terre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-106-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-106-i3",
+        "quantity": "1",
+        "unit": "l",
+        "name": "bouillon de légumes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-106-i4",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-106-i5",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-106-s0",
+        "title": "Préparer",
+        "text": "Laver et émincer les poireaux, peler les pommes de terre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-106-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Suer oignon et poireaux au beurre, ajouter pommes de terre et bouillon, cuire 25 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-106-s2",
+        "title": "Terminer et servir",
+        "text": "Mixer ou laisser en morceaux, ajouter la crème.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-107",
+    "title": "Velouté de champignons à la crème",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-107-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "champignon de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-107-i1",
+        "quantity": "2",
+        "unit": "",
+        "name": "échalote",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-107-i2",
+        "quantity": "30",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-107-i3",
+        "quantity": "70",
+        "unit": "cl",
+        "name": "bouillon de légumes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-107-i4",
+        "quantity": "20",
+        "unit": "cl",
+        "name": "crème fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-107-i5",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "persil",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-107-s0",
+        "title": "Préparer",
+        "text": "Émincer et dorer les champignons avec les échalotes au beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-107-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter le bouillon, cuire 20 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-107-s2",
+        "title": "Terminer et servir",
+        "text": "Mixer avec la crème et parsemer de persil.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-108",
+    "title": "Soupe de poissons rouille et croûtons",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "40 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-108-i0",
+        "quantity": "1",
+        "unit": "kg",
+        "name": "poisson de roche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "poireau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i3",
+        "quantity": "3",
+        "unit": "gousse",
+        "name": "ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i4",
+        "quantity": "400",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i5",
+        "quantity": "1",
+        "unit": "l",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "safran",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i7",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i8",
+        "quantity": "150",
+        "unit": "g",
+        "name": "rouille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-108-i9",
+        "quantity": "150",
+        "unit": "g",
+        "name": "croûton",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-108-s0",
+        "title": "Préparer",
+        "text": "Faire revenir les légumes et l’ail dans l’huile, ajouter poissons nettoyés, tomate, eau et safran.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-108-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mijoter 35 min, écraser les poissons puis passer au moulin et au tamis fin pour éliminer toutes les arêtes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-108-s2",
+        "title": "Terminer et servir",
+        "text": "Réchauffer et servir avec rouille et croûtons.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-109",
+    "title": "Phở vietnamien au poulet",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "60 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-109-i0",
+        "quantity": "1",
+        "unit": "kg",
+        "name": "cuisse de poulet",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i1",
+        "quantity": "2",
+        "unit": "l",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i3",
+        "quantity": "50",
+        "unit": "g",
+        "name": "gingembre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i4",
+        "quantity": "2",
+        "unit": "étoile",
+        "name": "badiane",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i5",
+        "quantity": "1",
+        "unit": "bâton",
+        "name": "cannelle",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i6",
+        "quantity": "300",
+        "unit": "g",
+        "name": "nouille de riz",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i7",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "sauce nuoc-mâm",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i8",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron vert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-109-i9",
+        "quantity": "20",
+        "unit": "g",
+        "name": "coriandre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-109-s0",
+        "title": "Préparer",
+        "text": "Griller oignon et gingembre coupés, mettre dans l’eau avec poulet et épices.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-109-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Mijoter 50 min, écumer, vérifier la cuisson du poulet, filtrer et assaisonner au nuoc-mâm.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-109-s2",
+        "title": "Terminer et servir",
+        "text": "Cuire les nouilles séparément, répartir avec poulet effiloché, bouillon chaud, coriandre et citron.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-110",
+    "title": "Harira marocaine",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-110-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "agneau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pois chiche cuit",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i2",
+        "quantity": "100",
+        "unit": "g",
+        "name": "lentille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i3",
+        "quantity": "400",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i5",
+        "quantity": "2",
+        "unit": "branche",
+        "name": "céleri",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i6",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "gingembre moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i7",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "curcuma",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i8",
+        "quantity": "1.2",
+        "unit": "l",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i9",
+        "quantity": "30",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i10",
+        "quantity": "50",
+        "unit": "g",
+        "name": "vermicelle",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-110-i11",
+        "quantity": "20",
+        "unit": "g",
+        "name": "coriandre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-110-s0",
+        "title": "Préparer",
+        "text": "Faire revenir viande en dés, oignon, céleri et épices dans un filet d’huile.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-110-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter tomate, lentilles et eau, mijoter 40 min. Ajouter pois chiches et vermicelles.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-110-s2",
+        "title": "Terminer et servir",
+        "text": "Délayer farine dans un peu d’eau froide, incorporer en remuant, cuire 5 min et finir à la coriandre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-111",
+    "title": "Minestrone italien",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "40 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-111-i0",
+        "quantity": "2",
+        "unit": "",
+        "name": "carotte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i1",
+        "quantity": "2",
+        "unit": "branche",
+        "name": "céleri",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i3",
+        "quantity": "2",
+        "unit": "",
+        "name": "courgette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i4",
+        "quantity": "400",
+        "unit": "g",
+        "name": "tomate concassée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i5",
+        "quantity": "250",
+        "unit": "g",
+        "name": "haricot blanc cuit",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i6",
+        "quantity": "100",
+        "unit": "g",
+        "name": "petite pâte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i7",
+        "quantity": "1.2",
+        "unit": "l",
+        "name": "bouillon de légumes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i8",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-111-i9",
+        "quantity": "50",
+        "unit": "g",
+        "name": "parmesan",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-111-s0",
+        "title": "Préparer",
+        "text": "Couper les légumes en dés, faire revenir oignon, carottes et céleri dans l’huile.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-111-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter tomate, bouillon et courgettes, mijoter 25 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-111-s2",
+        "title": "Terminer et servir",
+        "text": "Ajouter haricots et pâtes, cuire selon le paquet, servir avec parmesan.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+    "id": "popote-016-112",
+    "title": "Tom Kha Gai au poulet",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole, couteau, fouet ou cuillère",
+    "notes": "Réfrigérer rapidement et consommer sous 48 h.",
+    "source": "Recette maison — Popote",
+    "photo": "",
+    "ingredients": [
+      {
+        "id": "popote-016-112-i0",
+        "quantity": "500",
+        "unit": "g",
+        "name": "filet de poulet",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i1",
+        "quantity": "60",
+        "unit": "cl",
+        "name": "lait de coco",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i2",
+        "quantity": "40",
+        "unit": "cl",
+        "name": "bouillon de volaille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i3",
+        "quantity": "2",
+        "unit": "tige",
+        "name": "citronnelle",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i4",
+        "quantity": "40",
+        "unit": "g",
+        "name": "galanga",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i5",
+        "quantity": "200",
+        "unit": "g",
+        "name": "champignon de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i6",
+        "quantity": "4",
+        "unit": "feuille",
+        "name": "de combava",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i7",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "sauce nuoc-mâm",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i8",
+        "quantity": "2",
+        "unit": "",
+        "name": "citron vert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "popote-016-112-i9",
+        "quantity": "1",
+        "unit": "",
+        "name": "piment rouge",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "popote-016-112-s0",
+        "title": "Préparer",
+        "text": "Infuser citronnelle écrasée, galanga en tranches et combava dans le bouillon et le lait de coco 10 min.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-112-s1",
+        "title": "Poursuivre la préparation",
+        "text": "Ajouter poulet en lamelles et champignons, mijoter jusqu’à cuisson complète du poulet.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "popote-016-112-s2",
+        "title": "Terminer et servir",
+        "text": "Hors du feu ajouter nuoc-mâm, jus de citron et piment. Retirer les aromates fibreux avant de servir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 11,
+    "introducedIn": 11,
+    "updatedAt": "2026-12-23T12:00:00Z"
   }
 ]
