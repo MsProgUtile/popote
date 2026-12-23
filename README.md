@@ -4,6 +4,10 @@ Les bonnes recettes se partagent.
 
 Application web installable, sans compte, avec 50 recettes familiales et 50 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
+## Mon frigo — version 0.10.0
+
+Cochez les ingrédients présents chez vous depuis la liste des recettes, rangée par rayons et sans doublons usuels. Les recettes sont classées par pourcentage d’ingrédients présents puis par nombre de manquants. Condiments courants ignorés par défaut, option pour les inclure. Ajout des seuls ingrédients manquants aux courses, avec conservation des achats existants. Cases enregistrées localement et incluses dans les sauvegardes complètes. Les quantités et précisions restent à vérifier dans la fiche.
+
 ## Neuf nouvelles recettes — version 0.7.0
 
 Salade César, tortillas de blé, tartines burrata-pêche et poulet avec variante halloumi, rouleaux de printemps, tarte aux fromages sans pâte, thiéboudiène rouge au poisson, bowl saumon-avocat, salade thaïe et salade pastèque-feta-menthe. Les ajouts conservent les variantes personnelles et la liste de courses ; les adaptations et étapes complétées sont signalées dans les fiches.
@@ -22,7 +26,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.9.0.zip](./Popote-sources-v0.9.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.10.0.zip](./Popote-sources-v0.10.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 

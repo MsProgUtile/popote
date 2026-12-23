@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.9.0";
+const APP_VERSION="0.10.0";
 
 
 // ----- core.js -----
@@ -329,7 +329,8 @@ function cleanShopping(value,recipes){
     const r=byId.get(item?.id);if(!r||seen.has(r.id))continue;
     seen.add(r.id);
     const servings=Number.isInteger(item.servings)&&item.servings>=1&&item.servings<=1000?item.servings:r.servings??1;
-    selections.push({id:r.id,servings});
+    const excluded=[...new Set((Array.isArray(item.excluded)?item.excluded:[]).filter(id=>r.ingredients.some(i=>i.id===id)))];
+    selections.push({id:r.id,servings,...(excluded.length?{excluded}: {})});
   }
   return {selections,checked:Array.isArray(value?.checked)?value.checked.filter(k=>typeof k==='string'):[]};
 }
@@ -339,7 +340,7 @@ function buildShoppingList(recipes,shopping){
   for(const selection of selected){
     const recipe=byId.get(selection.id),ratio=recipe.servings?selection.servings/recipe.servings:1;
     for(const ingredient of recipe.ingredients){
-      if(!ingredient.name?.trim()||isCookingWater(ingredient.name))continue;
+      if(!ingredient.name?.trim()||isCookingWater(ingredient.name)||selection.excluded?.includes(ingredient.id))continue;
       const name=shopName(ingredient.name),unit=shopUnit(ingredient.unit),quantity=shopNumber(ingredient.quantity);
       const numeric=Number.isFinite(quantity)&&quantity>=0;
       const unspecified=!String(ingredient.quantity??'').trim();
@@ -375,7 +376,7 @@ function shoppingLine(item){return [item.quantity,item.unit,item.name].filter(Bo
 function shoppingText(recipes,value){
   const shopping=cleanShopping(value,recipes),items=buildShoppingList(recipes,shopping);
   const lines=['MES COURSES — POPOTE','',...shopping.selections.map(s=>{
-    const r=recipes.find(r=>r.id===s.id);return `${r.title} — ${r.servings?s.servings+' pers.':'quantités de la fiche'}`;
+    const r=recipes.find(r=>r.id===s.id);return `${r.title} — ${r.servings?s.servings+' pers.':'quantités de la fiche'}${s.excluded?.length?' (ingrédients manquants seulement)':''}`;
   })];
   let category=null;
   for(const item of items){
@@ -402,8 +403,86 @@ function shoppingPage(recipes,value,icon,pickerOpen=false,query=''){
   const shopping=cleanShopping(value,recipes),selected=new Map(shopping.selections.map(s=>[s.id,s])),items=buildShoppingList(recipes,shopping),done=items.filter(i=>shopping.checked.includes(i.key)).length;
   return `<main id="main" class="shopping-page"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><span class="eyebrow">De bonnes choses à prévoir</span><h1>Mes courses</h1><p class="prose">Choisissez vos recettes et les portions pour préparer une seule liste à emporter.</p>
     <details class="recipe-section shopping-picker" id="shopping-picker" ${pickerOpen||!selected.size?'open':''}><summary>Choisir les recettes <span class="count">${selected.size} sélectionnée${selected.size>1?'s':''}</span></summary><label class="field shop-search">Rechercher une recette<input id="shopping-search" type="search" placeholder="Nom ou ingrédient" autocomplete="off" value="${esc(query)}"></label>
-    <div class="shopping-recipes">${[...recipes].sort((a,b)=>a.title.localeCompare(b.title,'fr')).map(r=>{const s=selected.get(r.id);return `<div class="shopping-recipe" data-shop-filter="${esc(fold(r.title+' '+r.ingredients.map(i=>i.name).join(' ')))}"><label class="check-row"><input type="checkbox" data-shop-recipe="${esc(r.id)}" ${s?'checked':''}><span>${esc(r.title)}${!r.servings?'<small>Quantités de la fiche : portions de référence non précisées.</small>':''}</span></label>${r.servings?`<label class="shop-portions"><input type="number" min="1" max="1000" step="1" data-shop-servings="${esc(r.id)}" aria-label="Personnes pour ${esc(r.title)}" value="${s?.servings??r.servings}" ${s?'':'disabled'}><span>pers.</span></label>`:''}</div>`;}).join('')}</div><button class="button secondary" data-action="shopping-ready">${icon('check')}Voir ma liste</button></details>
+    <div class="shopping-recipes">${[...recipes].sort((a,b)=>a.title.localeCompare(b.title,'fr')).map(r=>{const s=selected.get(r.id);return `<div class="shopping-recipe" data-shop-filter="${esc(fold(r.title+' '+r.ingredients.map(i=>i.name).join(' ')))}"><label class="check-row"><input type="checkbox" data-shop-recipe="${esc(r.id)}" ${s?'checked':''}><span>${esc(r.title)}${s?.excluded?.length?'<small>Ingrédients manquants seulement · choix conservé depuis Mon frigo.</small>':''}${!r.servings?'<small>Quantités de la fiche : portions de référence non précisées.</small>':''}</span></label>${r.servings?`<label class="shop-portions"><input type="number" min="1" max="1000" step="1" data-shop-servings="${esc(r.id)}" aria-label="Personnes pour ${esc(r.title)}" value="${s?.servings??r.servings}" ${s?'':'disabled'}><span>pers.</span></label>`:''}${s?.excluded?.length?`<button class="text-button small" data-action="shopping-full" data-id="${esc(r.id)}">Inclure tous les ingrédients</button>`:''}</div>`;}).join('')}</div><button class="button secondary" data-action="shopping-ready">${icon('check')}Voir ma liste</button></details>
     <section class="recipe-section"><div class="section-title"><div><h2>À mettre dans le panier</h2><p>${selected.size} recette${selected.size>1?'s':''} · ${done} / ${items.length} achat${items.length>1?'s':''} coché${items.length>1?'s':''}</p></div></div>${selected.size?`<p class="mini-note">Liste rangée par rayons, sans l’eau de cuisson. Les achats en pièces sont arrondis à l’unité supérieure après regroupement. Les poids et volumes gardent leurs unités.</p><div class="shopping-tools"><button class="button secondary small" data-action="shopping-copy">${icon('copy')}Copier la liste</button><button class="button ghost small" data-action="shopping-text">${icon('download')}Télécharger</button>${done?'<button class="text-button" data-action="shopping-uncheck">Tout décocher</button>':''}</div><div class="shopping-items">${shoppingRows(items,shopping)||'<p class="prose">Ces recettes ne contiennent pas encore d’ingrédients.</p>'}`:'<p class="prose">Cochez quelques recettes ci-dessus : leurs ingrédients apparaîtront ici.</p>'}</section><p class="footnote">${icon('check')}Votre sélection et vos achats cochés restent sur cet appareil.</p></main>`;
+}
+
+
+// ----- fridge.js -----
+const fridgePlurals=new Map(Object.entries({oeufs:'oeuf',oignons:'oignon',carottes:'carotte',courgettes:'courgette',tomates:'tomate',citrons:'citron',verts:'vert',jaunes:'jaune',blancs:'blanc',poivrons:'poivron',rouges:'rouge',gousses:'gousse',branches:'branche',clous:'clou',feuilles:'feuille',tiges:'tige',champignons:'champignon',navets:'navet',poireaux:'poireau',filets:'filet',avocats:'avocat',peches:'peche',jaunes:'jaune',pommes:'pomme',crevettes:'crevette',lentilles:'lentille',saucisses:'saucisse',amandes:'amande'}));
+function fridgeKey(value){
+  let key=fold(String(value??'')).replace(/œ/g,'oe').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+  key=key.replace(/[a-z]+/g,w=>fridgePlurals.get(w)??w).replace(/^(?:(?:tres )?(?:petit|petite|petits|petites|gros|grosse|grosses|grand|grande|grandes)\s+)+/,'');
+  if(/^(?:gousse d'|d')?ail$/.test(key))return 'ail';
+  if(/^oeuf(?: battus?| entier)?$/.test(key))return 'oeuf';
+  if(/^pomme de terre\b/.test(key))return 'pomme de terre';
+  if(/^(?:blanc|filet) de poulet$/.test(key))return 'filet de poulet';
+  if(/^beurre(?: doux)?(?: mou)?$/.test(key))return 'beurre';
+  if(/^farine(?: de ble)?$/.test(key))return 'farine';
+  if(/^lait(?: entier)?$/.test(key))return 'lait';
+  if(/^tomate(?: a farcir)?$/.test(key))return 'tomate';
+  if(/^avocat(?: mur)?$/.test(key))return 'avocat';
+  if(/^thon (?:au naturel|en boite)$/.test(key))return 'thon en boite';
+  if(/^creme fraiche(?: entiere| normande| de normandie)?$/.test(key))return 'creme fraiche';
+  if(/^creme fraiche epaisse(?: de normandie)?$/.test(key))return 'creme fraiche epaisse';
+  if(/^(?:bouquet de )?coriandre$/.test(key))return 'coriandre';
+  if(/^(?:branche de )?thym$/.test(key))return 'thym';
+  if(/^(?:bouquets? de )?chou-fleur$/.test(key))return 'chou-fleur';
+  if(/^blanc de poireau$/.test(key))return 'blanc de poireau';
+  if(/^(?:pincee de )?(?:sel|muscade)$/.test(key))return key.replace('pincee de ','');
+  if(/^(?:basilic|aneth|persil|menthe|coriandre|gingembre)(?: frais)?$/.test(key))return key.replace(/ frais$/,'');
+  if(/^ciboulette(?: ciselee)?$/.test(key))return 'ciboulette';
+  if(/^parmesan (?:rape|en copeaux)$/.test(key))return 'parmesan';
+  return key;
+}
+const fridgeLabels=new Map(Object.entries({'oeuf':'Œufs','ail':'Ail','oignon':'Oignons','pomme de terre':'Pommes de terre','filet de poulet':'Filets de poulet','beurre':'Beurre','lait':'Lait','farine':'Farine','tomate':'Tomates','avocat':'Avocats','thon en boite':'Thon en boîte','creme fraiche':'Crème fraîche','creme fraiche epaisse':'Crème fraîche épaisse','coriandre':'Coriandre fraîche','thym':'Thym frais','chou-fleur':'Chou-fleur','basilic':'Basilic frais','aneth':'Aneth frais','parmesan':'Parmesan','persil':'Persil frais','menthe':'Menthe fraîche'}));
+function isFridgeCondiment(ingredient){
+  const key=fridgeKey(typeof ingredient==='string'?ingredient:ingredient.name);
+  return /^(?:(?:gros )?sel(?: et poivre(?: blanc)?)?|poivre(?: et sel)?|muscade|cumin(?: moulu)?|curcuma|curry(?: doux| en poudre)?|paprika(?: doux)?|safran|colombo|massale|ras el-hanout|herbes de provence|clou de girofle|feuille de laurier|huile(?: d'olive| neutre| de noix)?|vinaigre(?: balsamique| de cidre| de vin)?|.+ seche(?:e|es|s)?|piment en poudre)$/.test(key);
+}
+function cleanFridge(value){
+  return {checked:[...new Set((Array.isArray(value?.checked)?value.checked:[]).filter(v=>typeof v==='string'&&v.trim()&&v.length<=300).slice(0,10000).map(fridgeKey))],includeCondiments:value?.includeCondiments===true};
+}
+function fridgeCatalog(recipes){
+  const groups=new Map();
+  for(const recipe of recipes)for(const ingredient of recipe.ingredients){
+    if(!ingredient.name?.trim()||isCookingWater(ingredient.name))continue;
+    const key=fridgeKey(ingredient.name);if(!key)continue;
+    if(!groups.has(key))groups.set(key,{key,name:fridgeLabels.get(key)??ingredient.name.trim(),condiment:isFridgeCondiment(ingredient),category:shoppingCategory(ingredient.name)});
+  }
+  return [...groups.values()].sort((a,b)=>SHOPPING_CATEGORIES.indexOf(a.category)-SHOPPING_CATEGORIES.indexOf(b.category)||a.name.localeCompare(b.name,'fr'));
+}
+function matchFridgeRecipe(recipe,value){
+  const fridge=cleanFridge(value),checked=new Set(fridge.checked),groups=new Map();
+  for(const ingredient of recipe.ingredients){
+    if(!ingredient.name?.trim()||isCookingWater(ingredient.name)||(!fridge.includeCondiments&&isFridgeCondiment(ingredient)))continue;
+    const key=fridgeKey(ingredient.name);
+    if(!groups.has(key))groups.set(key,{key,name:fridgeLabels.get(key)??ingredient.name.trim(),ids:[]});
+    groups.get(key).ids.push(ingredient.id);
+  }
+  const items=[...groups.values()],present=items.filter(i=>checked.has(i.key)),missing=items.filter(i=>!checked.has(i.key));
+  return {recipe,total:items.length,present,missing,ratio:items.length?present.length/items.length:0};
+}
+function rankFridgeRecipes(recipes,value){
+  return recipes.map(r=>matchFridgeRecipe(r,value)).sort((a,b)=>b.ratio-a.ratio||Number(b.total>0)-Number(a.total>0)||a.missing.length-b.missing.length||a.recipe.title.localeCompare(b.recipe.title,'fr'));
+}
+function addFridgeMissing(shopping,recipes,recipeId,value,servings){
+  const recipe=recipes.find(r=>r.id===recipeId);if(!recipe)return reconcileShopping(shopping,recipes);
+  const match=matchFridgeRecipe(recipe,value),missingIds=new Set(match.missing.flatMap(i=>i.ids)),next=cleanShopping(shopping,recipes);
+  if(!missingIds.size)return next;
+  const excluded=recipe.ingredients.filter(i=>!missingIds.has(i.id)).map(i=>i.id),existing=next.selections.find(s=>s.id===recipeId);
+  if(existing){if(existing.excluded?.length){existing.excluded=existing.excluded.filter(id=>excluded.includes(id));if(!existing.excluded.length)delete existing.excluded;}}
+  else next.selections.push({id:recipeId,servings:Number.isInteger(servings)&&servings>0&&servings<=1000?servings:recipe.servings??1,...(excluded.length?{excluded}: {})});
+  return reconcileShopping(next,recipes);
+}
+function fridgeResults(recipes,value,card){
+  const rows=rankFridgeRecipes(recipes,value),available=rows.filter(r=>r.total>0&&!r.missing.length).length;
+  return `<div class="section-heading"><h2>Les recettes de mon frigo <span class="count" role="status">${available} avec tous les ingrédients</span></h2></div><p class="mini-note">Tri par pourcentage d’ingrédients présents, puis par nombre d’ingrédients manquants. Vérifiez les quantités et les précisions des ingrédients dans chaque recette (variété, halal, cuisson…).</p><div class="fridge-results">${rows.map(m=>`<div class="fridge-result"><div class="fridge-score ${m.total&&!m.missing.length?'complete':''}"><strong>${m.total?(m.missing.length?Math.min(99,Math.round(m.ratio*100)):100)+' %':'À compléter'}</strong><span>${m.present.length} / ${m.total} ingrédient${m.total>1?'s':''} présent${m.present.length>1?'s':''}</span></div>${card(m.recipe)}<div class="fridge-missing">${m.total?(m.missing.length?`<p><strong>Il manque :</strong> ${m.missing.map(i=>esc(i.name)).join(', ')}.</p><button class="button secondary small" data-action="fridge-missing" data-id="${esc(m.recipe.id)}">Ajouter les manquants aux courses</button>`:'<p class="fridge-ready">Tous les ingrédients sont présents. Vérifiez les quantités avant de cuisiner.</p>'):'<p>Cette recette ne contient pas d’ingrédient à comparer.</p>'}</div></div>`).join('')||'<p class="prose">Ajoutez une recette pour retrouver ses ingrédients ici.</p>'}</div>`;
+}
+function fridgePage(recipes,value,icon,card,query='',pickerOpen=true){
+  const fridge=cleanFridge(value),checked=new Set(fridge.checked),items=fridgeCatalog(recipes).filter(i=>fridge.includeCondiments||!i.condiment);
+  let category=null;
+  return `<main id="main" class="fridge-page"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><span class="eyebrow">Cuisiner avec ce que j’ai</span><h1>Mon frigo</h1><p class="prose">Cochez les ingrédients que vous avez au frigo ou dans les placards. Retrouvez les recettes les plus proches, sans saisir de quantités.</p><label class="check-row fridge-condiments"><input type="checkbox" id="fridge-condiments" ${fridge.includeCondiments?'checked':''}><span>Vérifier aussi les condiments</span></label><p class="mini-note">Par défaut : sel, poivre, épices sèches, huiles et vinaigres courants ignorés. La crème, le beurre, le bouillon, l’ail, les sauces et les herbes fraîches restent à vérifier.</p><div class="fridge-layout"><details id="fridge-picker" class="recipe-section" ${pickerOpen?'open':''}><summary>Ce que j’ai chez moi <span id="fridge-count" class="count">${items.filter(i=>checked.has(i.key)).length} / ${items.length} cochés</span></summary><label class="field">Rechercher un ingrédient<input type="search" id="fridge-search" value="${esc(query)}" placeholder="Ex. œufs, lait, oignons" autocomplete="off"></label><div class="fridge-inventory">${items.map(item=>{const heading=item.category!==category?`<h3 class="fridge-category" data-fridge-category="${esc(item.category)}">${esc(item.category)}</h3>`:'';category=item.category;return heading+`<label class="check-row" data-fridge-filter="${esc(fold(item.name+' '+item.key))}" data-fridge-row-category="${esc(item.category)}"><input type="checkbox" data-fridge-key="${esc(item.key)}" ${checked.has(item.key)?'checked':''}><span>${esc(item.name)}</span></label>`;}).join('')}</div><p id="fridge-no-match" class="mini-note" hidden>Aucun ingrédient ne correspond.</p><button class="button secondary small" data-action="fridge-ready">Voir les recettes</button><p class="mini-note">Vos cases sont mémorisées sur cet appareil et incluses dans les sauvegardes complètes. Aucune quantité n’est déduite automatiquement.</p></details><section id="fridge-results" aria-label="Recettes classées par ingrédients présents">${fridgeResults(recipes,fridge,card)}</section></div></main>`;
 }
 
 
@@ -460,6 +539,7 @@ async function importArchive(file) {
     // Whitelist only local preferences; never merge arbitrary imported object keys.
     personal={favorites:Array.isArray(p.favorites)?p.favorites.filter(v=>typeof v==='string'):[],categories:Array.isArray(p.categories)?p.categories.filter(v=>typeof v==='string'&&v.length<=80):[],progress:[]};
     if(Array.isArray(p.progress)) for(const item of p.progress) if(item&&typeof item.id==='string') personal.progress.push({id:item.id,ingredients:Array.isArray(item.ingredients)?item.ingredients.filter(v=>typeof v==='string'):[],steps:Array.isArray(item.steps)?item.steps.filter(v=>typeof v==='string'):[],servings:Number.isFinite(item.servings)&&item.servings>0&&item.servings<=1000?item.servings:null});
+    if(p.fridge)personal.fridge=cleanFridge(p.fridge);
     if(p.shopping)personal.shopping=cleanShopping(p.shopping,recipes);
   }
   return {recipes,images,personal,manifest};
@@ -512,10 +592,12 @@ function updateCatalog(current,legacy,revised){
 
 
 // ----- app.js -----
+let fridgeSearch='',fridgePickerOpen=true;
 let shoppingPickerOpen=false,shoppingSearch='';
 const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./styles.css',import.meta.url).href;document.head.append(style);
 const base=new URL('./',import.meta.url);
 const icons={
+  fridge:'<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M8 5v2m0 7v3"/>',
   cart:'<path d="M3 3h2l3 12h11l3-9H6M9 21h.01M19 21h.01"/>',
   pot:'<path d="M5 10h14v4a7 7 0 0 1-14 0zM3 10h18M2 13h3m14 0h3M10 6c-3-3 3-3 0-6m5 6c-3-3 3-3 0-6"/>',
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
@@ -591,12 +673,12 @@ photoViewer.addEventListener('close',()=>{
   document.body.classList.remove('photo-viewing');photoViewer.querySelector('img').removeAttribute('src');
   if(photoOpener?.isConnected)photoOpener.focus({preventScroll:true});photoOpener=null;
 });
-function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span>${registration?.waiting?'<button class="update-button" data-action="update">Mise à jour disponible</button>':''}<button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header>`;}
-function nav(){return `<nav class="bottom-nav" aria-label="Navigation principale"><button data-action="home" class="${!favoritesOnly&&!draft?'active':''}">${icon('book')}Mon carnet</button><button data-action="favorites" class="${favoritesOnly?'active':''}">${icon('heart')}Favoris</button><button data-action="new" class="add-nav">${icon('plus')}Créer</button><button data-action="import">${icon('download')}Importer</button><button data-action="settings">${icon('more')}Plus</button></nav>`;}
+function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span>${registration?.waiting?'<button class="update-button" data-action="update">Mise à jour disponible</button>':''}<button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header>`;}
+function nav(){return `<nav class="bottom-nav" aria-label="Navigation principale"><button data-action="home" class="${!favoritesOnly&&!draft&&route==='home'?'active':''}">${icon('book')}Mon carnet</button><button data-action="favorites" class="${favoritesOnly?'active':''}">${icon('heart')}Favoris</button><button data-action="new" class="add-nav">${icon('plus')}Créer</button><button data-action="fridge" class="${route==='fridge'?'active':''}">${icon('fridge')}Mon frigo</button><button data-action="settings">${icon('more')}Plus</button></nav>`;}
 function card(r){return `<article class="recipe-card"><div class="recipe-link">${photo(r,'recipe-thumb')}<a class="recipe-info" href="#recipe/${esc(r.id)}" data-nav><span class="category-label">${esc(r.category)}</span><h3>${esc(r.title)}</h3><div class="recipe-meta">${r.prep||r.cook?`<span>${icon('clock')}${esc(r.prep||r.cook)}</span>`:''}<span>${icon('people')}${r.servings?`${r.servings} pers.`:'À préciser'}</span></div></a></div><button class="favorite ${state.favorites.includes(r.id)?'selected':''}" data-action="favorite" data-id="${esc(r.id)}" aria-label="${state.favorites.includes(r.id)?'Retirer des favoris':'Ajouter aux favoris'} : ${esc(r.title)}" aria-pressed="${state.favorites.includes(r.id)}">${icon('heart')}</button></article>`;}
 function filtered(){return state.recipes.filter(r=>matches(r,search,category,favoritesOnly,state.favorites)).sort((a,b)=>a.title.localeCompare(b.title,'fr'));}
 function results(){const list=filtered();return list.length?list.map(card).join(''):`<div class="empty">${icon(favoritesOnly?'heart':'search')}<h2>${favoritesOnly?'Vos petits coups de cœur':'Rien dans le carnet… pour l’instant'}</h2><p>${favoritesOnly?'Touchez le cœur d’une recette pour la retrouver ici.':'Essayez un autre mot, ou ajoutez votre recette.'}</p><button class="button secondary" data-action="new">${icon('plus')}Créer une recette</button></div>`;}
-function home(){return `<main id="main"><section class="hero"><div><span class="eyebrow">Un peu de vous dans chaque plat</span><h1>${favoritesOnly?'Vos recettes<br><em>coup de cœur.</em>':'Les bonnes recettes<br>font les <em>beaux moments.</em>'}</h1><p>Un carnet à garder près de soi.<br>Et de bonnes choses à partager.</p></div><div class="hero-stamp" aria-hidden="true">${icon('pot')}<span>FAIT AVEC AMOUR</span></div></section><div class="toolbar"><div class="search-wrap">${icon('search')}<label class="sr-only" for="search">Rechercher une recette ou un ingrédient</label><input id="search" type="search" placeholder="Une recette, un ingrédient…" value="${esc(search)}" autocomplete="off"></div><button class="button secondary" data-action="import">${icon('download')}Importer un ZIP</button></div><div class="filters" aria-label="Catégories"><button class="chip ${!category?'active':''}" data-action="category" data-category="" aria-pressed="${!category}">Toutes les recettes</button>${allCategories().map(c=>`<button class="chip ${category===c?'active':''}" data-action="category" data-category="${esc(c)}" aria-pressed="${category===c}">${esc(c)}</button>`).join('')}</div><div class="shopping-invite"><button class="button secondary" data-action="shopping">${icon('cart')}Préparer mes courses</button></div><div class="section-heading"><h2>${favoritesOnly?'Mes favoris':'Mon carnet'}<span class="count" id="recipe-count">${filtered().length} recette${filtered().length>1?'s':''}</span></h2><button class="text-button" data-action="export-select" style="font-size:12px">Exporter</button></div><div class="recipes-grid" id="recipe-results">${results()}</div><p class="footnote">${icon('leaf')} Vos recettes restent sur cet appareil. Pensez à sauvegarder votre carnet.</p></main>`;}
+function home(){return `<main id="main"><section class="hero"><div><span class="eyebrow">Un peu de vous dans chaque plat</span><h1>${favoritesOnly?'Vos recettes<br><em>coup de cœur.</em>':'Les bonnes recettes<br>font les <em>beaux moments.</em>'}</h1><p>Un carnet à garder près de soi.<br>Et de bonnes choses à partager.</p></div><div class="hero-stamp" aria-hidden="true">${icon('pot')}<span>FAIT AVEC AMOUR</span></div></section><div class="toolbar"><div class="search-wrap">${icon('search')}<label class="sr-only" for="search">Rechercher une recette ou un ingrédient</label><input id="search" type="search" placeholder="Une recette, un ingrédient…" value="${esc(search)}" autocomplete="off"></div><button class="button secondary" data-action="import">${icon('download')}Importer un ZIP</button></div><div class="filters" aria-label="Catégories"><button class="chip ${!category?'active':''}" data-action="category" data-category="" aria-pressed="${!category}">Toutes les recettes</button>${allCategories().map(c=>`<button class="chip ${category===c?'active':''}" data-action="category" data-category="${esc(c)}" aria-pressed="${category===c}">${esc(c)}</button>`).join('')}</div><div class="shopping-invite"><button class="button secondary" data-action="fridge">${icon('fridge')}Mon frigo</button><button class="button secondary" data-action="shopping">${icon('cart')}Préparer mes courses</button></div><div class="section-heading"><h2>${favoritesOnly?'Mes favoris':'Mon carnet'}<span class="count" id="recipe-count">${filtered().length} recette${filtered().length>1?'s':''}</span></h2><button class="text-button" data-action="export-select" style="font-size:12px">Exporter</button></div><div class="recipes-grid" id="recipe-results">${results()}</div><p class="footnote">${icon('leaf')} Vos recettes restent sur cet appareil. Pensez à sauvegarder votre carnet.</p></main>`;}
 function detail(r){
   const p=progressFor(r.id),people=p.servings??r.servings,done=r.ingredients.filter(i=>p.ingredients.includes(i.id)).length;let igroup=null,sgroup=null;
   return `<main id="main"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><section class="detail-top">${photo(r,'detail-cover')}<div class="detail-title"><span class="eyebrow">${esc(r.category)} · Le carnet familial</span><h1>${esc(r.title)}</h1><div class="detail-tags">${[['Préparation',r.prep],['Cuisson',r.cook],['Repos',r.rest]].filter(([,v])=>v).map(([label,v])=>`<span class="pill">${icon('clock')}${label} : ${esc(v)}</span>`).join('')}${r.difficulty?`<span class="pill">${esc(r.difficulty)}</span>`:''}</div><div class="detail-actions"><button class="button secondary" data-action="shopping-add" data-id="${esc(r.id)}">${icon('cart')}Ajouter aux courses</button><button class="button" data-action="share" data-id="${esc(r.id)}">${icon('share')}Partager le ZIP</button><button class="button ghost" data-action="edit">${icon('edit')}Modifier</button><button class="icon-button favorite-detail ${state.favorites.includes(r.id)?'selected':''}" data-action="favorite" data-id="${esc(r.id)}" aria-label="${state.favorites.includes(r.id)?'Retirer des favoris':'Ajouter aux favoris'}" aria-pressed="${state.favorites.includes(r.id)}">${icon('heart')}</button><button class="icon-button" data-action="recipe-more" aria-label="Autres actions de la recette">${icon('more')}</button></div><div class="jump-links"><a href="#ingredients" data-scroll="ingredients">La liste de courses</a><a href="#preparation" data-scroll="preparation">La préparation</a></div></div></section><div class="detail-content">${r.importWarning?`<details class="original-note"><summary>Cette note de famille contient des points à vérifier</summary><p class="prose">${esc(r.importWarning)}</p></details>`:''}<div class="kitchen-bar">${icon('pot')}<div><strong>On passe en cuisine ?</strong><p id="wake-status">${kitchen?(wake?'L’écran reste allumé pendant la préparation.':'Mode cuisine actif ; maintien de l’écran non disponible.'):'Gardez votre recette sous les yeux.'}</p></div><button class="button small" data-action="kitchen" aria-pressed="${kitchen}">${kitchen?'Désactiver':'Mode cuisine'}</button></div><section class="recipe-section" id="ingredients"><div class="section-title"><div><h2>La liste de courses</h2><p id="ingredient-count">${done} / ${r.ingredients.length} ingrédient${r.ingredients.length>1?'s':''} coché${done>1?'s':''}</p></div>${r.servings?`<div class="serving-control" aria-label="Nombre de personnes"><button data-action="servings" data-delta="-1" aria-label="Une personne de moins">−</button><label class="sr-only" for="servings">Personnes</label><input id="servings" inputmode="numeric" type="number" min="1" max="1000" value="${people}"><span class="mini-note">pers.</span><button data-action="servings" data-delta="1" aria-label="Une personne de plus">+</button></div>`:'<span class="pill">Portions à préciser dans Modifier</span>'}</div>${r.servings&&people!==r.servings?'<p class="mini-note">Quantités arrondies pour faciliter la cuisine.</p>':''}<div id="ingredient-list">${r.ingredients.map(i=>{let group='';if(i.group!==igroup){igroup=i.group;if(igroup)group=`<h3 class="group-title">${esc(igroup)}</h3>`;}return group+`<label class="check-row"><input type="checkbox" data-check="ingredient" data-id="${esc(i.id)}" ${p.ingredients.includes(i.id)?'checked':''}><span class="ingredient-text">${esc(ingredientLine(i,r.servings,people,r.category))}</span></label>`;}).join('')||'<p class="mini-note">Ajoutez les ingrédients en modifiant la recette.</p>'}</div><div class="progress-track" aria-hidden="true"><span id="ingredient-progress" style="width:${r.ingredients.length?done/r.ingredients.length*100:0}%"></span></div></section>${r.equipment?`<section class="recipe-section"><h2>À portée de main</h2><p class="prose">${esc(r.equipment)}</p></section>`:''}<section class="recipe-section" id="preparation"><div class="section-title"><div><h2>À vous de jouer</h2><p>Toutes les étapes, à votre rythme.</p></div></div>${r.steps.map((s,index)=>{let group='';if(s.group!==sgroup){sgroup=s.group;if(sgroup)group=`<h3 class="group-title">${esc(sgroup)}</h3>`;}return group+`<article class="step ${p.steps.includes(s.id)?'completed':''}" id="step-${esc(s.id)}"><span class="step-number" aria-hidden="true">${index+1}</span><div>${s.title?`<h3>${esc(s.title)}</h3>`:''}<div class="prose">${esc(s.text)}</div>${s.photos?.length?`<div class="step-photos">${s.photos.map(id=>`<button type="button" class="photo-open" data-photo-id="${esc(id)}" data-photo-title="${esc(r.title)} — étape ${index+1}" aria-label="Agrandir la photo de l’étape ${index+1}"><img src="${esc(urlFor(id))}" alt="Photo de l’étape ${index+1}" loading="lazy"></button>`).join('')}</div>`:''}<div class="step-actions"><label class="check-row"><input type="checkbox" data-check="step" data-id="${esc(s.id)}" ${p.steps.includes(s.id)?'checked':''}><span>Étape terminée</span></label><button class="button ghost small" data-action="timer" data-step="${esc(s.id)}">${icon('clock')}${s.minutes?esc(s.minutes)+' min':'Minuteur'}</button></div></div></article>`;}).join('')||'<p class="prose">Cette note ne contient pas encore d’étapes. Vous pouvez les ajouter avec « Modifier ».</p>'}</section>${r.notes?`<section class="recipe-section"><h2>Les petits secrets</h2><p class="prose">${esc(r.notes)}</p></section>`:''}${r.originalText?`<details class="original-note"><summary>Lire la note d’origine</summary><div class="prose">${esc(r.originalText)}</div></details>`:''}${r.source?`<p class="footnote">${icon('book')}${esc(r.source)}</p>`:''}</div></main>`;
@@ -606,10 +688,23 @@ function smallField(label,collection,index,key,value,extra=''){return `<label cl
 function photoButtons(index=null){return `<div class="photo-actions"><button type="button" class="button secondary small" data-action="add-photo" ${index!==null?`data-step-index="${index}"`:''}>${icon('image')}Galerie</button><button type="button" class="button ghost small" data-action="camera" ${index!==null?`data-step-index="${index}"`:''}>${icon('camera')}Prendre une photo</button>${index===null&&draft.photo?'<button type="button" class="text-button" data-action="remove-cover">Retirer</button>':''}</div>`;}
 function rowActions(collection,index,length){return `<div class="row-actions"><button type="button" data-action="move" data-collection="${collection}" data-index="${index}" data-delta="-1" aria-label="Monter ${collection==='ingredients'?'l’ingrédient':'l’étape'} ${index+1}" ${!index?'disabled':''}>${icon('up')}</button><button type="button" data-action="move" data-collection="${collection}" data-index="${index}" data-delta="1" aria-label="Descendre ${collection==='ingredients'?'l’ingrédient':'l’étape'} ${index+1}" ${index===length-1?'disabled':''}>${icon('down')}</button><button type="button" class="remove" data-action="remove-row" data-collection="${collection}" data-index="${index}" aria-label="Supprimer ${collection==='ingredients'?'l’ingrédient':'l’étape'} ${index+1}">${icon('trash')}</button></div>`;}
 function editor(){return `<main id="main"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><div class="editor-header"><div><span class="eyebrow">À transmettre, à refaire, à savourer</span><h1>${state.recipes.some(r=>r.id===draft.id)?'Votre recette':'Une nouvelle recette'}</h1></div></div><form id="recipe-form"><section class="recipe-section"><div class="section-title"><h2>L’essentiel</h2></div><div class="form-grid">${field('Titre de la recette','title',draft.title,'required maxlength="300" full')}<label class="field">Catégorie<select data-field="category" aria-label="Catégorie">${allCategories().map(c=>`<option ${draft.category===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>${field('Nombre de personnes de référence','servings',draft.servings??'','type="number" min="1" max="1000" placeholder="Non précisé"')}${field('Préparation','prep',draft.prep,'placeholder="Ex. 20 min"')}${field('Cuisson','cook',draft.cook,'placeholder="Ex. 45 à 60 min"')}${field('Repos','rest',draft.rest,'placeholder="Ex. 2 h"')}${field('Difficulté (facultatif)','difficulty',draft.difficulty,'placeholder="Ex. Facile"')}<div class="field full"><span>Photo principale</span>${draft.photo?`<button type="button" class="editor-photo photo-open" data-photo-id="${esc(draft.photo)}" data-photo-title="${esc(draft.title||'Photo principale')}" aria-label="Agrandir la photo principale"><img src="${esc(urlFor(draft.photo))}" alt="Photo principale"></button>`:''}${photoButtons()}</div><label class="field full">Matériel nécessaire<textarea data-field="equipment" placeholder="Une cocotte, un fouet…">${esc(draft.equipment)}</textarea></label></div></section><section class="recipe-section"><div class="section-title"><div><h2>Les ingrédients</h2><p>Les quantités seront adaptées au nombre de personnes.</p></div></div><p class="editor-sub">Utilisez le champ « Groupe » pour réunir les ingrédients : pour la sauce, pour la garniture… Laissez-le vide si vous n’en avez pas besoin.</p>${draft.ingredients.map((i,n)=>`<div class="editor-row"><div class="ingredient-fields">${smallField('Quantité','ingredients',n,'quantity',i.quantity,'placeholder="250"')}${smallField('Unité','ingredients',n,'unit',i.unit,'placeholder="g, cl…"')}${smallField('Ingrédient','ingredients',n,'name',i.name,'required placeholder="Crème fraîche"')}${smallField('Groupe (facultatif)','ingredients',n,'group',i.group,'full placeholder="Pour la sauce"')}${smallField('Précisions (facultatif)','ingredients',n,'detail',i.detail,'full placeholder="Entière, coupé en dés…"')}</div>${rowActions('ingredients',n,draft.ingredients.length)}</div>`).join('')}<button type="button" class="button secondary" data-action="add-ingredient">${icon('plus')}Ajouter un ingrédient</button></section><section class="recipe-section"><div class="section-title"><div><h2>La préparation</h2><p>Chaque étape peut avoir ses photos et son minuteur.</p></div></div>${draft.steps.map((s,n)=>`<div class="editor-row"><span class="eyebrow">Étape ${n+1}</span><div class="form-grid" style="margin-top:12px">${smallField('Titre (facultatif)','steps',n,'title',s.title,'full placeholder="Préparer la sauce"')}<label class="field full">Instructions<textarea data-collection="steps" data-index="${n}" data-field="text" required placeholder="Décrivez cette étape…">${esc(s.text)}</textarea></label>${smallField('Groupe (facultatif)','steps',n,'group',s.group,'placeholder="Préparation du poisson"')}${smallField('Minuteur en minutes (facultatif)','steps',n,'minutes',s.minutes,'type="number" min="0.0167" max="1440" step="any"')}<div class="field full"><span>Photos de l’étape</span>${s.photos?.length?`<div class="step-photos">${s.photos.map(id=>`<div class="photo-mini-wrap"><button type="button" class="photo-open" data-photo-id="${esc(id)}" data-photo-title="Photo de l’étape ${n+1}" aria-label="Agrandir la photo de l’étape ${n+1}"><img src="${esc(urlFor(id))}" alt="Photo de l’étape ${n+1}"></button><button type="button" data-action="remove-step-photo" data-step-index="${n}" data-photo="${esc(id)}" aria-label="Retirer la photo">×</button></div>`).join('')}</div>`:''}${photoButtons(n)}</div></div>${rowActions('steps',n,draft.steps.length)}</div>`).join('')}<button type="button" class="button secondary" data-action="add-step">${icon('plus')}Ajouter une étape</button></section><section class="recipe-section"><div class="form-grid"><label class="field full">Notes et astuces<textarea data-field="notes">${esc(draft.notes)}</textarea></label>${field('Source (facultatif)','source',draft.source,'full placeholder="Recette de famille, livre, site…"')}</div></section><div class="save-bar"><span id="draft-status">${dirty?'Modifications à enregistrer':'Votre recette, à votre façon.'}</span><div style="display:flex;gap:8px"><button type="button" class="button ghost" data-action="cancel-edit">Annuler</button><button type="submit" class="button">${icon('check')}Enregistrer</button></div></div></form></main>`;}
+function filterFridgeInventory(){
+  const query=fridgeKey(fridgeSearch),rows=[...document.querySelectorAll('[data-fridge-filter]')];
+  for(const row of rows)row.hidden=!row.dataset.fridgeFilter.includes(query);
+  for(const heading of document.querySelectorAll('[data-fridge-category]'))heading.hidden=!rows.some(row=>!row.hidden&&row.dataset.fridgeRowCategory===heading.dataset.fridgeCategory);
+  const empty=document.querySelector('#fridge-no-match');if(empty)empty.hidden=rows.some(row=>!row.hidden);
+}
+function refreshFridgeResults(){
+  document.querySelector('#fridge-results').innerHTML=fridgeResults(state.recipes,state.fridge,card);
+  const f=cleanFridge(state.fridge),items=fridgeCatalog(state.recipes).filter(i=>f.includeCondiments||!i.condiment);
+  document.querySelector('#fridge-count').textContent=items.filter(i=>f.checked.includes(i.key)).length+' / '+items.length+' cochés';
+}
 function render(){
   if(route.startsWith('edit/')||route==='new'){
     if(!draft){const original=state.recipes.find(r=>r.id===route.split('/')[1]);draft=original?clone(original):blankRecipe();pendingImages=new Map();dirty=false;}
     app.innerHTML=header()+editor()+nav();
+  } else if(route==='fridge'){
+    app.innerHTML=header()+fridgePage(state.recipes,state.fridge,icon,card,fridgeSearch,fridgePickerOpen)+nav();filterFridgeInventory();
   } else if(route==='shopping'){
     app.innerHTML=header()+shoppingPage(state.recipes,state.shopping,icon,shoppingPickerOpen,shoppingSearch)+nav();
     for(const row of document.querySelectorAll('[data-shop-filter]'))row.hidden=!row.dataset.shopFilter.includes(fold(shoppingSearch));
@@ -643,7 +738,7 @@ async function choosePhoto(index,camera=false){
 }
 function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
 async function exportRecipes(recipes,personal=false){
-  const backup=personal?{favorites:state.favorites,categories:state.categories,progress:Object.entries(state.progress).map(([id,p])=>({id,...p})),shopping:reconcileShopping(state.shopping,state.recipes)}:null;
+  const backup=personal?{favorites:state.favorites,categories:state.categories,progress:Object.entries(state.progress).map(([id,p])=>({id,...p})),shopping:reconcileShopping(state.shopping,state.recipes),fridge:cleanFridge(state.fridge)}:null;
   const blob=await exportArchive(recipes,images,backup),name=`popote-${personal?'sauvegarde':recipes.length===1?fold(recipes[0].title).replace(/[^a-z0-9]+/g,'-').slice(0,55):'recettes'}-${new Date().toISOString().slice(0,10)}.zip`;
   const file=new File([blob],name,{type:'application/zip'}),canShare=Boolean(navigator.canShare?.({files:[file]}));
   const form=dialogForm(personal?'Votre sauvegarde est prête':'La recette se partage',`<p>${recipes.length} recette${recipes.length>1?'s':''}, avec les photos.</p><p class="mini-note">${(blob.size/1024/1024).toLocaleString('fr-FR',{maximumFractionDigits:1})} Mo · ${canShare?'Choisissez WhatsApp dans le menu de partage, ou enregistrez le fichier.':'Téléchargez le ZIP, puis joignez-le dans WhatsApp.'}</p><div class="settings-options">${canShare?`<button type="button" class="button" id="share-ready">${icon('share')}Partager…</button>`:''}<button type="button" class="button secondary" id="download-ready">${icon('download')}Télécharger le ZIP</button></div>`,null,null,{cancel:'Fermer'});
@@ -672,6 +767,7 @@ function showImport(incoming){
       }
       if(restoring&&incoming.personal){
         next.categories=[...new Set([...next.categories,...incoming.personal.categories])];
+        if(incoming.personal.fridge)next.fridge=cleanFridge(incoming.personal.fridge);
         if(incoming.personal.shopping)next.shopping=reconcileShopping({...incoming.personal.shopping,selections:incoming.personal.shopping.selections.map(s=>({...s,id:shoppingIds.get(s.id)??s.id}))},next.recipes);
       }
     },additions);
@@ -701,6 +797,14 @@ function renderTimers(){const dock=document.querySelector('#timer-dock');dock.cl
 async function action(button){
   const a=button.dataset.action;
   switch(a){
+    case'fridge':await navigate('#fridge');break;
+    case'fridge-ready':fridgePickerOpen=false;document.querySelector('#fridge-picker').open=false;document.querySelector('#fridge-results').scrollIntoView({block:'start',behavior:'smooth'});break;
+    case'fridge-missing':{
+      const id=button.dataset.id;fridgePickerOpen=document.querySelector('#fridge-picker')?.open??fridgePickerOpen;
+      await commit(next=>{next.shopping=addFridgeMissing(next.shopping,next.recipes,id,next.fridge,next.progress[id]?.servings);});
+      toast('Ingrédients manquants ajoutés à vos courses. Les quantités sont à vérifier.');break;
+    }
+    case'shopping-full':await commit(next=>{next.shopping=cleanShopping(next.shopping,next.recipes);const selected=next.shopping.selections.find(s=>s.id===button.dataset.id);if(selected)delete selected.excluded;next.shopping=reconcileShopping(next.shopping,next.recipes);});render();break;
     case'shopping':await navigate('#shopping');break;
     case'shopping-add':{
       const id=button.dataset.id;
@@ -749,6 +853,7 @@ document.addEventListener('click',event=>{
 });
 document.addEventListener('input',event=>{
   const el=event.target;
+  if(el.id==='fridge-search'){fridgeSearch=el.value;filterFridgeInventory();return;}
   if(el.id==='shopping-search'){shoppingSearch=el.value;for(const row of document.querySelectorAll('[data-shop-filter]'))row.hidden=!row.dataset.shopFilter.includes(fold(shoppingSearch));return;}
   if(el.id==='search'){search=el.value;document.querySelector('#recipe-results').innerHTML=results();document.querySelector('#recipe-count').textContent=filtered().length+' recette'+(filtered().length>1?'s':'');return;}
   if(draft&&el.dataset.field){const key=el.dataset.field;const value=key==='servings'?(el.value?Number(el.value):null):el.value;if(el.dataset.collection)draft[el.dataset.collection][Number(el.dataset.index)][key]=value;else draft[key]=value;markDirty();}
@@ -756,6 +861,11 @@ document.addEventListener('input',event=>{
 document.addEventListener('change',async event=>{
   const el=event.target;
   try{
+    if(el.hasAttribute('data-fridge-key')||el.id==='fridge-condiments'){
+      const key=el.dataset.fridgeKey,checked=el.checked;fridgePickerOpen=document.querySelector('#fridge-picker')?.open??true;
+      await commit(next=>{const f=cleanFridge(next.fridge);if(key)f.checked=checked?[...new Set([...f.checked,key])]:f.checked.filter(k=>k!==key);else f.includeCondiments=checked;next.fridge=f;});
+      if(key)refreshFridgeResults();else{render();document.querySelector('#fridge-condiments').focus({preventScroll:true});}return;
+    }
     if(el.hasAttribute('data-shop-recipe')||el.hasAttribute('data-shop-servings')||el.hasAttribute('data-shop-check')){
       shoppingPickerOpen=document.querySelector('#shopping-picker')?.open??false;
       const recipeId=el.dataset.shopRecipe??el.dataset.shopServings,selected=el.checked,value=Number(el.value),key=el.dataset.shopCheck;
@@ -812,6 +922,7 @@ async function start(){
       }catch(error){if(!state)throw error;toast('Les nouvelles recettes seront récupérées à la prochaine connexion.');}
     }
     state.shopping=reconcileShopping(state.shopping,state.recipes);
+    state.fridge=cleanFridge(state.fridge);
     const additions=await loadBuiltinImages(state.recipes);await write(state,additions);for(const [id,blob] of additions)images.set(id,blob);
     route=location.hash.slice(1)||'home';render();await tick();setInterval(tick,1000);setupSW();
   }catch(error){console.error(error);app.innerHTML=`<main id="main"><h1>Le carnet n’a pas pu s’ouvrir</h1><p class="prose">${esc(error.message)}</p><p>Vérifiez que le stockage du navigateur est autorisé, puis rechargez la page.</p><button class="button" onclick="location.reload()">Réessayer</button></main>`;}

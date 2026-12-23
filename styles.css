@@ -22,3 +22,32 @@ dialog.photo-viewer{width:min(1100px,calc(100% - 24px));max-height:94dvh;padding
 
 .app-footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.6;padding:8px 18px 24px} @media(max-width:700px){main{padding-bottom:28px}.app-footer{padding-bottom:calc(105px + env(safe-area-inset-bottom))}} @media print{.app-footer{display:none}}
 .shopping-category{font-size:14px;font-weight:700;color:var(--green);background:var(--sage);border-radius:9px;padding:11px 13px;margin:26px 0 7px}.shopping-category:first-child{margin-top:12px}@media print{.shopping-category{break-after:avoid}}
+
+/* Mon frigo */
+.shopping-invite{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px}
+.fridge-page>h1{font:400 42px Georgia,serif;letter-spacing:-1px;margin:12px 0}
+.fridge-condiments{max-width:380px}
+.fridge-layout{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:24px;align-items:start;margin-top:24px}
+#fridge-picker{padding:22px;position:sticky;top:100px;margin:0}
+#fridge-picker>summary{cursor:pointer;font-weight:650;line-height:1.6}
+#fridge-picker .field{margin:18px 0 10px}
+.fridge-inventory{max-height:52dvh;overflow:auto;overscroll-behavior:contain;padding-right:8px;margin-bottom:18px}
+.fridge-inventory .check-row{font-size:13px;padding:10px 0;gap:10px}
+.fridge-inventory [hidden]{display:none}
+.fridge-category{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--orange);margin:22px 0 4px}
+.fridge-results{display:grid;gap:18px}
+.fridge-result{border:1px solid var(--border);border-radius:18px;overflow:hidden;background:white;min-width:0}
+.fridge-result .recipe-card{border:0;border-radius:0;box-shadow:none;background:transparent}
+.fridge-result .recipe-card:hover{transform:none;box-shadow:none}
+.fridge-score{background:#f1eee5;padding:11px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:#58665c}
+.fridge-score strong{font-size:18px;color:var(--green)}
+.fridge-score.complete{background:#dcebd8;color:#284f36}
+.fridge-missing{padding:0 16px 16px;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.fridge-missing p{margin:4px 0 12px;color:var(--muted)}
+.fridge-missing .fridge-ready{color:var(--green);margin-bottom:0}
+#fridge-results{min-width:0;scroll-margin-top:100px}
+#fridge-results .section-heading{margin-top:0}
+#fridge-results .count{display:block;margin:6px 0 0}
+.shopping-recipe>.text-button{grid-column:1/-1;text-align:left;font-size:12px}
+@media(max-width:850px){.fridge-layout{grid-template-columns:1fr}#fridge-picker{position:static}.fridge-inventory{max-height:42dvh}.fridge-page>h1{font-size:34px}.header-actions{gap:6px}}
+@media(max-width:700px){.header-actions>.icon-button[data-action=fridge]{display:none}.shopping-invite .button{flex:1;font-size:12px;padding:10px}.fridge-result .recipe-thumb{width:95px;min-height:110px}.fridge-result .recipe-info h3{font-size:19px}}
