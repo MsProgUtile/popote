@@ -1,0 +1,20 @@
+Add-Type -AssemblyName System.Drawing
+$projectRoot=Split-Path $PSScriptRoot -Parent
+$sheetPath=Join-Path $projectRoot 'private\comfort-grid.png'
+[System.IO.File]::WriteAllBytes($sheetPath,[Convert]::FromBase64String([System.IO.File]::ReadAllText((Join-Path $projectRoot 'private\comfort-grid.b64'))))
+$sheet=[System.Drawing.Bitmap]::new($sheetPath)
+$names=@('tartiflette-traditionnelle','tartiflette-halal','crepes-maison','quiche-lorraine','tomates-farcies-traditionnelles','tomates-farcies-halal','parmentier-canard')
+$encoder=[System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'
+$parameters=[System.Drawing.Imaging.EncoderParameters]::new(1)
+$parameters.Param[0]=[System.Drawing.Imaging.EncoderParameter]::new([System.Drawing.Imaging.Encoder]::Quality,[long]90)
+try {
+  for($cell=0;$cell -lt $names.Count;$cell++){
+    $column=$cell%3;$row=[Math]::Floor($cell/3)
+    $left=[int][Math]::Round($column*$sheet.Width/3.0);$top=[int][Math]::Round($row*$sheet.Height/3.0)
+    $right=[int][Math]::Round(($column+1)*$sheet.Width/3.0);$bottom=[int][Math]::Round(($row+1)*$sheet.Height/3.0)
+    $tile=$sheet.Clone([System.Drawing.Rectangle]::new($left,$top,$right-$left,$bottom-$top),$sheet.PixelFormat)
+    try{$tile.Save((Join-Path $projectRoot ('public\dish-'+$names[$cell]+'.jpg')),$encoder,$parameters)}finally{$tile.Dispose()}
+  }
+}finally{$parameters.Dispose();$sheet.Dispose()}
+Write-Output '7 illustrations extraites sans retouche du contenu.'
+

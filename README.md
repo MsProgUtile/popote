@@ -2,7 +2,11 @@
 
 Les bonnes recettes se partagent.
 
-Application web installable, sans compte, avec 77 recettes familiales et 50 illustrations photographiques générées. Les 27 nouvelles couvertures restent à illustrer. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+Application web installable, sans compte, avec 79 recettes familiales et 79 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+
+## Deux salades et courses harmonisées — version 0.13.0
+
+Salade riz–thon–tomates–œufs aux herbes fraîches et salade tagliatelles–crevettes–pamplemousse, sauce cocktail à la Worcestershire. Les 29 dernières fiches possèdent chacune leur illustration. Les formes usuelles au singulier et au pluriel sont regroupées dans les courses et Mon frigo ; les produits différents restent distincts et les achats cochés sont conservés si le total reste couvert.
 
 ## 27 nouvelles recettes — version 0.12.0
 
@@ -34,7 +38,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.12.0.zip](./Popote-sources-v0.12.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [source/](./source/), avec les images, les tests et les outils de compilation. Depuis ce dossier, exécuter npm test puis npm run build. Remplacer les fichiers du site par le contenu de dist, notamment app.js, sw.js, seeds.json et les nouvelles images. Aucun paquet à télécharger. Une archive complète peut être créée localement avec node scripts/prepare-publication.mjs.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 

@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {readZip} from '../src/zip.js';
+const file=process.argv[2];if(!file)throw new Error('Indiquer un fichier ZIP Popote.');
+const entries=await readZip(new Blob([await fs.readFile(file)]));
+const xml=new TextDecoder().decode(entries.get('recipes.xml'));
+const manifest=JSON.parse(new TextDecoder().decode(entries.get('manifest.json')));
+const images=[...entries.keys()].filter(name=>name.startsWith('images/'));
+assert.ok(images.length>0,'Photo exportée');assert.ok(xml.includes('servings="4"'),'Référence de quatre personnes');assert.ok(xml.includes('Illustration photographique générée'),'Crédit conservé');
+console.log(JSON.stringify({recipes:manifest.count,images:images.length,servings:4,credit:true}));

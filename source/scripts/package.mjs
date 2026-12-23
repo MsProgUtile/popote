@@ -1,0 +1,20 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { makeZip,readZip } from '../src/zip.js';
+import { exportArchive } from '../src/archive.js';
+import { referencedImages } from '../src/images.js';
+const output=path.resolve('..','outputs');await fs.mkdir(output,{recursive:true});
+const seeds=JSON.parse(await fs.readFile('public/seeds.json','utf8'));
+const {version}=JSON.parse(await fs.readFile('package.json','utf8'));
+const assets=new Map();for(const id of referencedImages(seeds))assets.set(id,new Blob([await fs.readFile(path.join('public',id))],{type:'image/jpeg'}));
+const initial=await exportArchive(seeds,assets);
+const files=new Map();
+async function addDirectory(dir,prefix,filter=()=>true){for(const item of await fs.readdir(dir,{withFileTypes:true})){if(!filter(item.name))continue;const full=path.join(dir,item.name),relative=prefix+item.name;if(item.isDirectory())await addDirectory(full,relative+'/',filter);else files.set(relative,new Uint8Array(await fs.readFile(full)));}}
+await addDirectory('dist','site/');
+await addDirectory('.', 'sources/', name=>!['.git','private','dist','node_modules','.npm-cache','test-results','playwright-report'].includes(name)&&!/takeout.*\.zip/i.test(name));
+files.set('recettes-initiales.zip',initial);
+files.set('LIRE-MOI.txt',`POPOTE — VERSION WEB 0.1.0\n\nsite/ : application prête à héberger sur GitHub Pages.\nsources/ : projet complet et workflow GitHub Actions.\nrecettes-initiales.zip : 19 recettes Keep réimportables dans Popote.\n\nMéthode simple : déposer le contenu du dossier site/ à la racine du dépôt GitHub puis activer Pages depuis la branche main.\nMéthode avec mises à jour automatiques : utiliser le contenu de sources/ et la configuration GitHub Actions décrite dans sources/README.md.\n\nNe pas ouvrir index.html par double-clic : utiliser le lien GitHub Pages, ou lancer le serveur local indiqué dans le README.\n\nLes photos et les carnets personnels restent dans le navigateur. Faire des sauvegardes ZIP régulières.\nLes minuteurs ne garantissent pas d’alerte lorsque le navigateur est fermé.\n\nAucun APK nécessaire. Android et iPhone utilisent la même application web.\n`);
+const blob=await makeZip(files);const check=await readZip(blob);
+if(check.size!==files.size||!check.has('site/sw.js')||!check.has('sources/.github/workflows/pages.yml'))throw new Error('Paquet incomplet.');
+const file=path.join(output,`Popote-web-v${version}.zip`);await fs.writeFile(file,new Uint8Array(await blob.arrayBuffer()));
+console.log(JSON.stringify({file,size:blob.size,entries:files.size}));

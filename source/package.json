@@ -1,0 +1,14 @@
+{
+  "name": "popote-cuisine",
+  "version": "0.13.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "keep:convert": "node scripts/convert-keep.mjs"
+  },
+  "dependencies": {}
+}

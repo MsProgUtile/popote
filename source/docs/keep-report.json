@@ -1,0 +1,182 @@
+{
+  "examinedRecipeNotes": 19,
+  "imported": 19,
+  "images": 0,
+  "otherNotesExcluded": 35,
+  "cocotteFound": false,
+  "details": [
+    {
+      "title": "Blanquette de veau",
+      "ingredients": 19,
+      "steps": 6,
+      "images": 0,
+      "warnings": [
+        "La source contient des quantités différentes entre la liste et les étapes (œufs, beurre, farine). À vérifier."
+      ]
+    },
+    {
+      "title": "Filet mignon de porc aux pommes et au cidre",
+      "ingredients": 10,
+      "steps": 7,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+      ]
+    },
+    {
+      "title": "Fraisier",
+      "ingredients": 11,
+      "steps": 3,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "Note partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+      ]
+    },
+    {
+      "title": "Mafé Boeuf à la Sénégalaise",
+      "ingredients": 11,
+      "steps": 6,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "Note partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+      ]
+    },
+    {
+      "title": "Pot aux feux",
+      "ingredients": 8,
+      "steps": 0,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "La note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner."
+      ]
+    },
+    {
+      "title": "Poulet aux pommes et au curry",
+      "ingredients": 9,
+      "steps": 6,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+      ]
+    },
+    {
+      "title": "Rougail saucisse",
+      "ingredients": 9,
+      "steps": 0,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "La note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner."
+      ]
+    },
+    {
+      "title": "Saucisses au chou",
+      "ingredients": 10,
+      "steps": 6,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+      ]
+    },
+    {
+      "title": "Tacos crevettes",
+      "ingredients": 10,
+      "steps": 0,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "La note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner."
+      ]
+    },
+    {
+      "title": "tchoutchouka Version élaborée de la tchakchouka pour 6 personnes avec des merguez.",
+      "ingredients": 13,
+      "steps": 1,
+      "images": 0,
+      "warnings": []
+    },
+    {
+      "title": "Tiramisu",
+      "ingredients": 7,
+      "steps": 0,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "La note ne contient pas d’étapes structurées ; consulter la note d’origine avant de cuisiner.",
+        "Note partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+      ]
+    },
+    {
+      "title": "Tiramisu — autre fiche",
+      "ingredients": 7,
+      "steps": 2,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "Note partielle : vérifier le déroulement et les ingrédients dans la note d’origine."
+      ]
+    },
+    {
+      "title": "Tarte normande aux pommes, crème et amandes",
+      "ingredients": 10,
+      "steps": 7,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification.",
+        "Recette indiquée pour 6 à 8 personnes : choisir une référence avant de recalculer."
+      ]
+    },
+    {
+      "title": "Riz au lait ultra-fondant et crémeux à la vanille",
+      "ingredients": 7,
+      "steps": 6,
+      "images": 0,
+      "warnings": []
+    },
+    {
+      "title": "Wok asiatique aux crevettes et légumes croquants",
+      "ingredients": 19,
+      "steps": 6,
+      "images": 0,
+      "warnings": [
+        "Ordre des éléments cochés et décochés rétabli ; numérotation source incomplète.",
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+      ]
+    },
+    {
+      "title": "Pains au chocolat aux amandes ultra-gourmands",
+      "ingredients": 16,
+      "steps": 7,
+      "images": 0,
+      "warnings": [
+        "Nombre de personnes non précisé ou exprimé sous forme de fourchette : recalcul désactivé jusqu’à vérification."
+      ]
+    },
+    {
+      "title": "Couscous Royal (pour 4 personnes)",
+      "ingredients": 18,
+      "steps": 5,
+      "images": 0,
+      "warnings": []
+    },
+    {
+      "title": "VELOUTÉ DE CHOU-FLEUR À LA NORMANDE ❤️",
+      "ingredients": 10,
+      "steps": 5,
+      "images": 0,
+      "warnings": []
+    },
+    {
+      "title": "Gratin Dauphinois – Version Gastronomique",
+      "ingredients": 9,
+      "steps": 4,
+      "images": 0,
+      "warnings": [
+        "La source comporte une coquille dans l’assaisonnement. Vérifier la note d’origine."
+      ]
+    }
+  ]
+}
