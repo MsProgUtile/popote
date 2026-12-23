@@ -1,5 +1,11 @@
 # Popote
 
+## Version 0.16.1 — 134 recettes illustrées
+
+55 nouvelles couvertures générées par IA et optimisées en JPEG. La révision de catalogue 12 remplit uniquement les couvertures absentes des fiches et variantes de la révision 11 ; elle conserve les photos personnelles, les modifications et les suppressions. Les 134 images sont incluses dans le cache hors connexion.
+
+Validation : `npm test` (67 tests), `npm run build`, puis `node scripts/verify-offline.mjs` pour vérifier l’installation du cache et les réponses hors connexion de l’application, du catalogue et des 134 images. Le contenu culinaire et les 79 couvertures précédentes sont conservés.
+
 ## Version 0.14.1 — salade familiale corrigée
 
 La salade de tagliatelles, crevettes, avocats et pamplemousse est une entrée. Deux avocats bien mûrs remplacent le mesclun et le fromage blanc. La sauce cocktail contient mayonnaise, ketchup, Worcestershire, Tabasco et paprika ; 1 cl de cognac est proposé en option dans les notes, sans achat automatique. Nouvelle illustration avec avocat. La fiche de référence existante est remplacée automatiquement ; les variantes personnelles et les suppressions sont conservées. Les identifiants des ingrédients inchangés restent stables pour les progrès et les courses.
@@ -162,3 +168,4 @@ npm run keep:convert -- "C:\chemin\Takeout\Keep"
 Le script sélectionne les noms de notes culinaires identifiés dans l’export fourni. Il conserve le texte d’origine utile à la recette et produit `public/seeds.json` ainsi qu’un rapport. Vérifier ce rapport avant une nouvelle publication. Ne jamais déposer l’archive Takeout brute sur GitHub.
 
 Le nom et le sous-titre sont centralisés dans `src/core.js`. L’icône et le manifeste figurent dans `public`.
+

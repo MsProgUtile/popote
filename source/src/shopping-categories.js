@@ -23,6 +23,13 @@ export function isCookingWater(name){
 export function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
+  if(has(/\b(?:camembert|gorgonzola|gruyere|maroilles)\b/))return SHOPPING_CATEGORIES[4];
+  if(has(/\b(?:badiane|cannelle|capres?|pignon de pin|rouille)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:estragon|galanga|combava|potimarron|chataigne)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\bcrustaces?\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\b(?:haricot blanc|petite pate)\b/))return SHOPPING_CATEGORIES[5];
+  if(has(/\bcognac\b/))return SHOPPING_CATEGORIES[9];
+  if(has(/\bcroutons?\b/))return SHOPPING_CATEGORIES[8];
   // Prepared products are classified before their meat, vegetable or fruit names.
   if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines? de sesame|sriracha|chapelure|olives?)\b/))return SHOPPING_CATEGORIES[6];
   if(has(/\b(?:burrata|halloumi|feta|ricotta|kiri|comte|chevre|bleu|roquefort|reblochon)\b/))return SHOPPING_CATEGORIES[4];
@@ -48,3 +55,4 @@ export function shoppingCategory(name){
   if(has(/\b(?:sel|poivre|piment|paprika|safran|curry|cumin|curcuma|colombo|massale|muscade|herbes?|girofle|laurier|epice|epices|ras el-hanout)\b/))return SHOPPING_CATEGORIES[6];
   return SHOPPING_CATEGORIES[10];
 }
+

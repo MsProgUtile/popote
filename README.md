@@ -2,7 +2,12 @@
 
 Les bonnes recettes se partagent.
 
-Application web installable, sans compte, avec 79 recettes familiales et 79 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+## Version 0.16.1 — Catalogue entièrement illustré
+
+55 nouvelles couvertures générées par IA, recadrées et compressées en JPEG. Les 134 recettes ont chacune leur illustration, incluse dans le cache hors connexion. La révision 12 complète uniquement les photos absentes des fiches et variantes existantes ; photos personnelles, recettes modifiées, suppressions, favoris, progression, courses, frigo et minuteurs sont conservés. Le contenu culinaire et les 79 couvertures précédentes restent inchangés.
+
+
+Application web installable, sans compte, avec 134 recettes familiales et 134 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
 ## Salade familiale corrigée — version 0.14.1
 
@@ -51,3 +56,4 @@ Le projet complet se trouve dans [source/](./source/), avec les images, les test
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 
 Le premier chargement prépare les prochaines visites hors connexion. Les minuteurs ne garantissent pas de sonnerie lorsque le navigateur est fermé. La note d’origine reste disponible ; les compléments et adaptations sont expliqués dans les recettes. Une mise à jour conserve les variantes personnelles à côté des fiches familiales révisées.
+

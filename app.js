@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.16.0";
+const APP_VERSION="0.16.1";
 
 
 // ----- core.js -----
@@ -118,6 +118,7 @@ function validateRecipe(r) {
 }
 
 
+
 // ----- db.js -----
 let database;
 async function openDB() {
@@ -160,6 +161,7 @@ async function write(state, additions = new Map(), remove = []) {
 }
 
 
+
 // ----- images.js -----
 async function preparePhoto(file) {
   if (!file || !/^image\/(jpeg|png|webp|heic|heif|avif)$/i.test(file.type)) throw new Error('Choisissez une photo JPEG, PNG, WebP, HEIC ou AVIF.');
@@ -181,6 +183,7 @@ async function preparePhoto(file) {
 function referencedImages(recipes) {
   return new Set(recipes.flatMap(r => [r.photo, ...r.steps.flatMap(s => s.photos ?? [])]).filter(Boolean));
 }
+
 
 
 // ----- zip.js -----
@@ -249,6 +252,7 @@ async function readZip(file) {
 }
 
 
+
 // ----- shopping-categories.js -----
 const SHOPPING_CATEGORIES=[
   'Viandes et charcuterie',
@@ -273,6 +277,13 @@ function isCookingWater(name){
 function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
+  if(has(/\b(?:camembert|gorgonzola|gruyere|maroilles)\b/))return SHOPPING_CATEGORIES[4];
+  if(has(/\b(?:badiane|cannelle|capres?|pignon de pin|rouille)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:estragon|galanga|combava|potimarron|chataigne)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\bcrustaces?\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\b(?:haricot blanc|petite pate)\b/))return SHOPPING_CATEGORIES[5];
+  if(has(/\bcognac\b/))return SHOPPING_CATEGORIES[9];
+  if(has(/\bcroutons?\b/))return SHOPPING_CATEGORIES[8];
   // Prepared products are classified before their meat, vegetable or fruit names.
   if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines? de sesame|sriracha|chapelure|olives?)\b/))return SHOPPING_CATEGORIES[6];
   if(has(/\b(?:burrata|halloumi|feta|ricotta|kiri|comte|chevre|bleu|roquefort|reblochon)\b/))return SHOPPING_CATEGORIES[4];
@@ -300,6 +311,7 @@ function shoppingCategory(name){
 }
 
 
+
 // ----- ingredient-names.js -----
 // Explicit French inflections only: never remove a trailing s blindly (riz,
 // maïs, radis, pois, noix, jus, anis and Paris must keep their spelling).
@@ -310,6 +322,7 @@ function ingredientName(value){
  return String(value??'').normalize('NFC').trim().toLocaleLowerCase('fr-FR').replace(/[’‘']/g,'’').replace(/\s+/g,' ').replace(/[\p{L}]+/gu,word=>ingredientInflections.get(fold(word).replace(/œ/g,'oe'))??word);
 }
 function ingredientKey(value){return fold(ingredientName(value)).replace(/œ/g,'oe').replace(/’/g,"'");}
+
 
 
 // ----- shopping.js -----
@@ -432,6 +445,7 @@ function shoppingPage(recipes,value,icon,pickerOpen=false,query=''){
 }
 
 
+
 // ----- fridge.js -----
 function fridgeKey(value){
   let key=fold(ingredientName(value)).replace(/œ/g,'oe').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
@@ -514,6 +528,7 @@ function fridgePage(recipes,value,icon,card,query='',pickerOpen=true){
 }
 
 
+
 // ----- archive.js -----
 const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','photoCredit','originalText','importWarning'];
 const tag=(name,value)=>`<${name}>${esc(value)}</${name}>`;
@@ -574,8 +589,9 @@ async function importArchive(file) {
 }
 
 
+
 // ----- catalog.js -----
-const CATALOG_REVISION=11;
+const CATALOG_REVISION=12;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -606,6 +622,12 @@ function updateCatalog(current,legacy,revised){
         if(!saved.photo){saved.photo=latest.photo;saved.photoCredit=latest.photoCredit;}
       }
     }
+    // Revision 12 fills missing covers, including personal variants, without replacing edits.
+    if(previous<12&&latest.introducedIn===11&&latest.photo){
+      for(const saved of next.recipes.filter(r=>r.id===latest.id||r.catalogOriginalId===latest.id)){
+        if(!saved.photo){saved.photo=latest.photo;saved.photoCredit=latest.photoCredit;}
+      }
+    }
     // Revision 3 adds recipes; revision 2 recipes already migrated stay untouched.
     if(previous>=(latest.catalogRevision??2))continue;
     // A deleted recipe stays deleted. Personal additions are never touched.
@@ -623,6 +645,7 @@ function updateCatalog(current,legacy,revised){
   next.catalogRevision=CATALOG_REVISION;
   return {state:next,replaced,preserved,added};
 }
+
 
 
 // ----- updates.js -----
@@ -652,6 +675,7 @@ function createAutoUpdates({canApply,settle,reload,schedule=callback=>setTimeout
     reconsider(){void run();}
   };
 }
+
 
 
 // ----- app.js -----
@@ -1046,6 +1070,7 @@ async function start(){
   }catch(error){console.error(error);app.innerHTML=`<main id="main"><h1>Le carnet n’a pas pu s’ouvrir</h1><p class="prose">${esc(error.message)}</p><p>Vérifiez que le stockage du navigateur est autorisé, puis rechargez la page.</p><button class="button" onclick="location.reload()">Réessayer</button></main>`;}
 }
 start();
+
 
 
 export { readAll, exportArchive, importArchive, parseXML };

@@ -1,5 +1,5 @@
 import { clone, uid, newProgress } from './core.js';
-export const CATALOG_REVISION=11;
+export const CATALOG_REVISION=12;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -30,6 +30,12 @@ export function updateCatalog(current,legacy,revised){
         if(!saved.photo){saved.photo=latest.photo;saved.photoCredit=latest.photoCredit;}
       }
     }
+    // Revision 12 fills missing covers, including personal variants, without replacing edits.
+    if(previous<12&&latest.introducedIn===11&&latest.photo){
+      for(const saved of next.recipes.filter(r=>r.id===latest.id||r.catalogOriginalId===latest.id)){
+        if(!saved.photo){saved.photo=latest.photo;saved.photoCredit=latest.photoCredit;}
+      }
+    }
     // Revision 3 adds recipes; revision 2 recipes already migrated stay untouched.
     if(previous>=(latest.catalogRevision??2))continue;
     // A deleted recipe stays deleted. Personal additions are never touched.
@@ -47,3 +53,4 @@ export function updateCatalog(current,legacy,revised){
   next.catalogRevision=CATALOG_REVISION;
   return {state:next,replaced,preserved,added};
 }
+
