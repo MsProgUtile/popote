@@ -1,5 +1,9 @@
 # Popote
 
+## Version 0.14.1 — salade familiale corrigée
+
+La salade de tagliatelles, crevettes, avocats et pamplemousse est une entrée. Deux avocats bien mûrs remplacent le mesclun et le fromage blanc. La sauce cocktail contient mayonnaise, ketchup, Worcestershire, Tabasco et paprika ; 1 cl de cognac est proposé en option dans les notes, sans achat automatique. Nouvelle illustration avec avocat. La fiche de référence existante est remplacée automatiquement ; les variantes personnelles et les suppressions sont conservées. Les identifiants des ingrédients inchangés restent stables pour les progrès et les courses.
+
 ## Version 0.14.0 — réinitialiser les courses et le frigo
 
 Un bouton dédié sur chaque page permet de repartir de zéro après confirmation. Les courses perdent leurs sélections de recettes et leurs achats cochés ; le frigo décoche tous les ingrédients, en conservant la préférence sur les condiments. Les deux opérations sont indépendantes. Les filtres de recherche sont effacés et les choix sont à nouveau affichés. Annuler laisse les données inchangées.

@@ -11998,17 +11998,17 @@
   },
   {
     "id": "famille-salade-tagliatelles-crevettes",
-    "title": "Salade de tagliatelles, crevettes et pamplemousse, sauce cocktail",
-    "category": "Plat principal",
+    "title": "Salade de tagliatelles, crevettes, avocats et pamplemousse, sauce cocktail",
+    "category": "Entrée",
     "servings": 4,
     "prep": "25 min",
     "cook": "12 min",
     "rest": "1 h",
     "difficulty": "Facile",
     "equipment": "Casseroles\nPassoire\nGrand saladier\nCouteau\nRéfrigérateur",
-    "notes": "Reconstitution de la salade décrite par la famille : tagliatelles, crevettes, pamplemousse et sauce cocktail relevée de Worcestershire. Le jus de la sauce est prélevé sur les deux fruits déjà comptés. Quatre portions généreuses.",
+    "notes": "Entrée familiale corrigée selon les indications de la famille. Deux avocats bien mûrs pour la référence de 4 personnes. Sauce cocktail : mayonnaise, ketchup, sauce anglaise Worcestershire, Tabasco et paprika. Option : 1 cl de cognac, à ajouter seulement si souhaité ; il n’est pas inclus dans les courses par défaut. Les quantités précédentes de pâtes et de crevettes sont conservées : quatre entrées très généreuses, ou davantage de petites portions.",
     "source": "Popote — salade familiale ; proportions et préparation détaillées",
-    "photo": "dish-salade-tagliatelles-crevettes.jpg",
+    "photo": "dish-salade-tagliatelles-crevettes-avocat.jpg",
     "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
@@ -12036,11 +12036,11 @@
         "group": ""
       },
       {
-        "id": "famille-salade-tagliatelles-crevettes-i3",
-        "quantity": "100",
-        "unit": "g",
-        "name": "mesclun",
-        "detail": "",
+        "id": "famille-salade-tagliatelles-crevettes-i10",
+        "quantity": "2",
+        "unit": "",
+        "name": "avocats",
+        "detail": "bien mûrs",
         "group": ""
       },
       {
@@ -12060,14 +12060,6 @@
         "group": ""
       },
       {
-        "id": "famille-salade-tagliatelles-crevettes-i6",
-        "quantity": "100",
-        "unit": "g",
-        "name": "fromage blanc",
-        "detail": "",
-        "group": ""
-      },
-      {
         "id": "famille-salade-tagliatelles-crevettes-i7",
         "quantity": "60",
         "unit": "g",
@@ -12080,6 +12072,22 @@
         "quantity": "2",
         "unit": "c. à café",
         "name": "sauce Worcestershire",
+        "detail": "sauce anglaise",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i11",
+        "quantity": "4",
+        "unit": "gouttes",
+        "name": "sauce Tabasco",
+        "detail": "à ajuster selon le goût",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i12",
+        "quantity": "0.5",
+        "unit": "c. à café",
+        "name": "paprika",
         "detail": "",
         "group": ""
       },
@@ -12103,8 +12111,8 @@
       },
       {
         "id": "famille-salade-tagliatelles-crevettes-s1",
-        "title": "Préparer le pamplemousse",
-        "text": "Peler les pamplemousses à vif et prélever les quartiers sans les membranes, au-dessus d’un bol pour recueillir le jus. Garder 2 cuillères à soupe de ce jus pour la sauce. Égoutter les quartiers.",
+        "title": "Préparer les fruits",
+        "text": "Peler les pamplemousses à vif et prélever les quartiers sans les membranes. Bien les égoutter. Couper les deux avocats bien mûrs en morceaux au dernier moment, juste avant l’assemblage.",
         "minutes": "",
         "group": "",
         "photos": []
@@ -12112,7 +12120,7 @@
       {
         "id": "famille-salade-tagliatelles-crevettes-s2",
         "title": "Faire la sauce cocktail",
-        "text": "Mélanger mayonnaise, fromage blanc, ketchup, Worcestershire et les 2 cuillères à soupe de jus réservées. Poivrer et goûter avant de saler ; les sauces et les crevettes sont déjà salées.",
+        "text": "Mélanger la mayonnaise, le ketchup et la sauce anglaise Worcestershire. Ajouter le Tabasco et le paprika, puis goûter et ajuster le piquant. Poivrer si souhaité. En option, incorporer 1 cl de cognac.",
         "minutes": "",
         "group": "",
         "photos": []
@@ -12120,7 +12128,7 @@
       {
         "id": "famille-salade-tagliatelles-crevettes-s3",
         "title": "Assembler et réserver",
-        "text": "Mélanger délicatement pâtes froides, crevettes déjà cuites et aneth ciselé avec la sauce. Incorporer les quartiers de pamplemousse en dernier pour ne pas les casser. Réfrigérer une heure et servir sur le mesclun lavé et essoré.",
+        "text": "Mélanger délicatement les tagliatelles froides et les crevettes déjà cuites avec la sauce cocktail et l’aneth ciselé. Ajouter les morceaux des deux avocats et les quartiers de pamplemousse sans les écraser. Couvrir, réfrigérer une heure et servir frais en entrée.",
         "minutes": "60",
         "group": "",
         "photos": []
@@ -12128,8 +12136,8 @@
     ],
     "originalText": "",
     "importWarning": "",
-    "catalogRevision": 9,
+    "catalogRevision": 10,
     "introducedIn": 9,
-    "updatedAt": "2026-12-23T12:00:00.000Z"
+    "updatedAt": "2026-12-23T12:45:00.000Z"
   }
 ]

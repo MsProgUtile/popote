@@ -20,6 +20,8 @@ await fs.writeFile(path.join(destination,'README.md'),[
   '# Popote',
   'Les bonnes recettes se partagent.',
   'Application web installable, sans compte, avec 79 recettes familiales et 79 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.',
+  '## Salade familiale corrigée — version 0.14.1',
+  'Entrée aux tagliatelles, crevettes, deux avocats bien mûrs et pamplemousse. Sauce cocktail mayonnaise, ketchup, sauce anglaise Worcestershire, Tabasco et paprika. Cognac facultatif indiqué dans les notes. Illustration actualisée et correction appliquée aux fiches déjà installées, en préservant les variantes personnelles.',
   '## Réinitialiser les courses et le frigo — version 0.14.0',
   'Chaque page possède son bouton de réinitialisation avec confirmation. La liste de courses efface ses recettes sélectionnées et ses achats cochés. Mon frigo décoche tous ses ingrédients en conservant la préférence sur les condiments. Les deux opérations sont indépendantes, les recherches sont vidées et les choix sont à nouveau affichés.',
   '## Deux salades et courses harmonisées — version 0.13.0',

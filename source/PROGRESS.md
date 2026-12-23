@@ -118,3 +118,7 @@ Deux salades ajoutées, révision 9, 79 recettes. Dictionnaire partagé de flexi
 
 ## 0.14.0 — remise à zéro indépendante
 Bouton de réinitialisation dans les courses et dans Mon frigo, confirmation et annulation. Courses : sélection et coches vidées. Frigo : ingrédients décochés, préférence sur les condiments conservée. Recherches vidées et sélecteurs rouverts après confirmation. Aucun changement de catalogue.
+
+
+## 0.14.1 — correction des tagliatelles aux crevettes
+Révision de catalogue 10 : catégorie Entrée, deux avocats, retrait mesclun/fromage blanc, Tabasco et paprika dans la sauce, cognac facultatif en notes. Baseline de la fiche précédente conservée pour remplacer la recette officielle sur les appareils existants sans perdre les variantes personnelles. Identifiants existants conservés, nouveaux identifiants distincts pour les ajouts. Illustration actualisée.

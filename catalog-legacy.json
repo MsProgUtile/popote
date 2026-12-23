@@ -2713,5 +2713,141 @@
     "updatedAt": "2026-05-02T16:14:10.665Z",
     "originalText": "🧾 Ingrédients pour 4 personnes\n\nPommes de terre (type Agria, Monalisa)\t1 kg \nCrème liquide entière (35% MG)\t500 ml\nLait entier\t250 ml\nAil frais\t2 gousses\nBeurre doux\t30 g (pour le plat)\nSel, poivre noir\tSelon coût des étoiles de vous réveiller \nNoix de muscade fraîche râpée\tUne pincée\nParmesan affiné (facultatif)\t30 g râpé pour le dessus\nThym frais ou feuille de laurier\tFacultatif (infusion)\n\n---\n\n🛠️ Matériel nécessaire\n\nMandoline (ou bon couteau)\n\nPlat à gratin en céramique\n\nCasserole\n\nFour à chaleur tournante\n\n---\n\n🔪 Étapes de la recette\n\n1. Préparation des pommes de terre\n\nÉpluche les pommes de terre.\n\nCoupe-les en tranches très fines (2 mm) à la mandoline.\n👉 Plus elles sont fines, plus le gratin sera fondant.\n\n\n2. Infusion aromatique\n\nDans une casserole, fais chauffer crème + lait à feu doux avec :\n\nles gousses d’ail écrasées,\n\nune pincée de muscade,\n\nun peu de thym ou une feuille de laurier si tu veux.\n\n\nNe fais pas bouillir ! Laisse infuser 10 minutes à feu doux, puis filtre.\n\n\n3. Montage du gratin\n\nFrotte ton plat avec une gousse d’ail crue, puis beurre généreusement.\n\nDispose les tranches de pommes de terre en couches bien régulières.\n\nSale et poivre légèrement chaque couche.\n\nVerse la crème chaude par-dessus, jusqu’à couvrir les pommes de terre.\n\nTu peux râper un peu de parmesan sur le dessus (facultatif mais délicieux).\n\n\n4. Cuisson lente\n\nEnfourne à 180°C pendant 0h30 puis 2h à 120°C, chaleur tournante.\n\nEn fin de cuisson, monte à 180°C pour gratiner 10-15 min.\n\nPique avec un couteau : il doit s’enfoncer sans résistance.",
     "importWarning": "La source comporte une coquille dans l’assaisonnement. Vérifier la note d’origine."
+  },
+  {
+    "id": "famille-salade-tagliatelles-crevettes",
+    "title": "Salade de tagliatelles, crevettes et pamplemousse, sauce cocktail",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "12 min",
+    "rest": "1 h",
+    "difficulty": "Facile",
+    "equipment": "Casseroles\nPassoire\nGrand saladier\nCouteau\nRéfrigérateur",
+    "notes": "Reconstitution de la salade décrite par la famille : tagliatelles, crevettes, pamplemousse et sauce cocktail relevée de Worcestershire. Le jus de la sauce est prélevé sur les deux fruits déjà comptés. Quatre portions généreuses.",
+    "source": "Popote — salade familiale ; proportions et préparation détaillées",
+    "photo": "dish-salade-tagliatelles-crevettes.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i0",
+        "quantity": "350",
+        "unit": "g",
+        "name": "tagliatelles",
+        "detail": "poids sec",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i1",
+        "quantity": "500",
+        "unit": "g",
+        "name": "crevettes cuites décortiquées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "pamplemousses roses",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "mesclun",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i4",
+        "quantity": "10",
+        "unit": "g",
+        "name": "aneth frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i5",
+        "quantity": "150",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i6",
+        "quantity": "100",
+        "unit": "g",
+        "name": "fromage blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i7",
+        "quantity": "60",
+        "unit": "g",
+        "name": "ketchup",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i8",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "sauce Worcestershire",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-salade-tagliatelles-crevettes-s0",
+        "title": "Cuire les tagliatelles",
+        "text": "Cuire les tagliatelles al dente selon le paquet. Les égoutter, les rafraîchir brièvement à l’eau froide pour une salade puis les égoutter très soigneusement. Les étaler pour les refroidir rapidement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-s1",
+        "title": "Préparer le pamplemousse",
+        "text": "Peler les pamplemousses à vif et prélever les quartiers sans les membranes, au-dessus d’un bol pour recueillir le jus. Garder 2 cuillères à soupe de ce jus pour la sauce. Égoutter les quartiers.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-s2",
+        "title": "Faire la sauce cocktail",
+        "text": "Mélanger mayonnaise, fromage blanc, ketchup, Worcestershire et les 2 cuillères à soupe de jus réservées. Poivrer et goûter avant de saler ; les sauces et les crevettes sont déjà salées.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-salade-tagliatelles-crevettes-s3",
+        "title": "Assembler et réserver",
+        "text": "Mélanger délicatement pâtes froides, crevettes déjà cuites et aneth ciselé avec la sauce. Incorporer les quartiers de pamplemousse en dernier pour ne pas les casser. Réfrigérer une heure et servir sur le mesclun lavé et essoré.",
+        "minutes": "60",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 9,
+    "introducedIn": 9,
+    "updatedAt": "2026-12-23T12:00:00.000Z"
   }
 ]
