@@ -4,6 +4,10 @@ Les bonnes recettes se partagent.
 
 Application web installable, sans compte, avec 50 recettes familiales et 50 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
+## Mises à jour automatiques — version 0.11.0
+
+Les nouvelles versions s’appliquent automatiquement, sans clic. Les modifications de recettes, saisies, imports, dialogues, minuteurs et mode cuisine reportent le rechargement. Les écritures locales sont terminées avant de changer de version. Depuis une ancienne version, une dernière validation manuelle peut être nécessaire ; les suivantes seront automatiques.
+
 ## Mon frigo — version 0.10.1
 
 Cochez les ingrédients présents chez vous depuis la liste des recettes, rangée par rayons et sans doublons usuels. Les recettes sont classées par pourcentage d’ingrédients présents puis par nombre de manquants. Condiments courants ignorés par défaut, option pour les inclure. Ajout des seuls ingrédients manquants aux courses, avec conservation des achats existants. Cases enregistrées localement et incluses dans les sauvegardes complètes. Les quantités et précisions restent à vérifier dans la fiche.
@@ -26,7 +30,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.10.1.zip](./Popote-sources-v0.10.1.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.11.0.zip](./Popote-sources-v0.11.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 

@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.10.1";
+const APP_VERSION="0.11.0";
 
 
 // ----- core.js -----
@@ -596,6 +596,35 @@ function updateCatalog(current,legacy,revised){
 }
 
 
+// ----- updates.js -----
+// Activate a downloaded update only when the page can safely pause its work.
+function createAutoUpdates({canApply,settle,reload,schedule=callback=>setTimeout(callback,1000)}){
+  let waiting=null,changed=false,running=false,reloaded=false,retry=null;
+  const requested=new WeakSet();
+  function later(){if(retry===null&&!reloaded)retry=schedule(()=>{retry=null;void run();});}
+  async function run(){
+    if(running||reloaded||(!waiting&&!changed))return;
+    if(!canApply()){later();return;}
+    running=true;
+    try{
+      await settle();
+      // An edit may have started while an IndexedDB write was completing.
+      if(!canApply()){later();return;}
+      if(changed){reloaded=true;reload();return;}
+      if(waiting?.state==='redundant'){waiting=null;return;}
+      if(waiting&&!requested.has(waiting)){
+        waiting.postMessage('SKIP_WAITING');requested.add(waiting);
+      }
+    }catch{later();}finally{running=false;if(changed&&!reloaded)later();}
+  }
+  return {
+    available(worker){if(worker){waiting=worker;void run();}},
+    controllerChanged(){changed=true;void run();},
+    reconsider(){void run();}
+  };
+}
+
+
 // ----- app.js -----
 let fridgeSearch='',fridgePickerOpen=true;
 let shoppingPickerOpen=false,shoppingSearch='';
@@ -632,11 +661,12 @@ const icons={
 };
 const icon=name=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]??icons.pot}</svg>`;
 let state,images=new Map(),urls=new Map(),route='',draft=null,dirty=false,search='',category='',favoritesOnly=false,wake=null,kitchen=false,promptInstall=null,registration=null;
-let pendingImages=new Map(),queue=Promise.resolve(),audio=null;
+let pendingImages=new Map(),queue=Promise.resolve(),audio=null,pendingWrites=0,activeActions=0,lastInteraction=0;
 const app=document.querySelector('#app'),modal=document.querySelector('#modal');
 const urlFor=id=>{if(!id)return '';if(!urls.has(id)){const blob=pendingImages.get(id)??images.get(id);if(blob)urls.set(id,URL.createObjectURL(blob));}return urls.get(id)??'';};
 function toast(message,error=false){const el=document.createElement('div');el.className='toast'+(error?' error':'');el.textContent=message;document.querySelector('#toasts').append(el);setTimeout(()=>el.remove(),error?8000:4500);}
 function commit(mutator,additions=new Map()){
+  pendingWrites++;
   const task=queue.then(async()=>{
     const next=clone(state);mutator(next);
     const referenced=referencedImages(next.recipes),removed=[...images.keys()].filter(id=>!referenced.has(id));
@@ -644,7 +674,7 @@ function commit(mutator,additions=new Map()){
     await write(next,needed,removed);state=next;
     for(const [id,blob] of needed)images.set(id,blob);
     for(const id of removed){images.delete(id);if(urls.has(id))URL.revokeObjectURL(urls.get(id));urls.delete(id);}
-  });queue=task.catch(()=>{});return task;
+  }).finally(()=>{pendingWrites--;});queue=task.catch(()=>{});return task;
 }
 function getRecipe(){return state.recipes.find(r=>r.id===route.split('/')[1]);}
 function progressFor(id){return state.progress[id]??newProgress();}
@@ -678,7 +708,7 @@ photoViewer.addEventListener('close',()=>{
   document.body.classList.remove('photo-viewing');photoViewer.querySelector('img').removeAttribute('src');
   if(photoOpener?.isConnected)photoOpener.focus({preventScroll:true});photoOpener=null;
 });
-function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span>${registration?.waiting?'<button class="update-button" data-action="update">Mise à jour disponible</button>':''}<button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header>`;}
+function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span><button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header>`;}
 function nav(){return `<nav class="bottom-nav" aria-label="Navigation principale"><button data-action="home" class="${!favoritesOnly&&!draft&&route==='home'?'active':''}">${icon('book')}Mon carnet</button><button data-action="favorites" class="${favoritesOnly?'active':''}">${icon('heart')}Favoris</button><button data-action="new" class="add-nav">${icon('plus')}Créer</button><button data-action="fridge" class="${route==='fridge'?'active':''}">${icon('fridge')}Mon frigo</button><button data-action="settings">${icon('more')}Plus</button></nav>`;}
 function card(r){return `<article class="recipe-card"><div class="recipe-link">${photo(r,'recipe-thumb')}<a class="recipe-info" href="#recipe/${esc(r.id)}" data-nav><span class="category-label">${esc(r.category)}</span><h3>${esc(r.title)}</h3><div class="recipe-meta">${r.prep||r.cook?`<span>${icon('clock')}${esc(r.prep||r.cook)}</span>`:''}<span>${icon('people')}${r.servings?`${r.servings} pers.`:'À préciser'}</span></div></a></div><button class="favorite ${state.favorites.includes(r.id)?'selected':''}" data-action="favorite" data-id="${esc(r.id)}" aria-label="${state.favorites.includes(r.id)?'Retirer des favoris':'Ajouter aux favoris'} : ${esc(r.title)}" aria-pressed="${state.favorites.includes(r.id)}">${icon('heart')}</button></article>`;}
 function filtered(){return state.recipes.filter(r=>matches(r,search,category,favoritesOnly,state.favorites)).sort((a,b)=>a.title.localeCompare(b.title,'fr'));}
@@ -843,7 +873,6 @@ async function action(button){
     case'add-photo':case'camera':choosePhoto(button.hasAttribute('data-step-index')?Number(button.dataset.stepIndex):undefined,a==='camera');break;
     case'remove-cover':draft.photo='';markDirty();render();break;
     case'remove-step-photo':draft.steps[Number(button.dataset.stepIndex)].photos=draft.steps[Number(button.dataset.stepIndex)].photos.filter(id=>id!==button.dataset.photo);markDirty();render();break;
-    case'update':if(await confirmDialog('Mettre Popote à jour ?','La page va se recharger. Vos recettes enregistrées sont conservées.','Mettre à jour')){if(draft&&!await discard())return;registration?.waiting?.postMessage('SKIP_WAITING');}break;
     case'recipe-more':{const r=getRecipe();const form=dialogForm('Cette recette',`<div class="settings-options"><button type="button" class="button secondary" id="duplicate-recipe">${icon('copy')}Dupliquer la recette</button><button type="button" class="button ghost" id="reset-progress">${icon('check')}Recommencer les courses et les étapes</button><button type="button" class="button danger" id="delete-recipe">${icon('trash')}Supprimer la recette</button></div>`,null,null,{cancel:'Fermer'});
       form.querySelector('#duplicate-recipe').onclick=async()=>{try{const copy=clone(r);copy.id=uid();copy.title+=' (copie)';copy.updatedAt=new Date().toISOString();await commit(next=>next.recipes.push(copy));modal.close();await navigate('#recipe/'+copy.id);toast('Recette dupliquée.');}catch(error){toast(error.message,true);}};
       form.querySelector('#reset-progress').onclick=async()=>{try{await commit(next=>{next.progress[r.id]=newProgress();});modal.close();render();}catch(error){toast(error.message,true);}};
@@ -854,7 +883,7 @@ document.addEventListener('click',event=>{
   const image=event.target.closest('[data-photo-id]');if(image){event.preventDefault();openPhoto(image);return;}
   const scroll=event.target.closest('[data-scroll]');if(scroll){event.preventDefault();document.getElementById(scroll.dataset.scroll)?.scrollIntoView({behavior:'smooth'});return;}
   const link=event.target.closest('a[data-nav]');if(link){event.preventDefault();navigate(link.hash);return;}
-  const button=event.target.closest('[data-action]');if(button){event.preventDefault();if(button.disabled)return;button.disabled=true;Promise.resolve(action(button)).catch(error=>toast(error.message||'Cette action n’a pas abouti.',true)).finally(()=>{button.disabled=false;});}
+  const button=event.target.closest('[data-action]');if(button){event.preventDefault();if(button.disabled)return;button.disabled=true;activeActions++;Promise.resolve(action(button)).catch(error=>toast(error.message||'Cette action n’a pas abouti.',true)).finally(()=>{activeActions--;button.disabled=false;});}
 });
 document.addEventListener('input',event=>{
   const el=event.target;
@@ -898,14 +927,47 @@ window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();
 window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();promptInstall=event;});
 window.addEventListener('online',()=>render());window.addEventListener('offline',()=>render());
 document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'){await tick();if(kitchen&&navigator.wakeLock){try{wake=await navigator.wakeLock.request('screen');}catch{wake=null;}if(route.startsWith('recipe/'))render();}}});
+function safeForUpdate(){
+  const field=document.activeElement;
+  const typing=field?.matches('textarea,select,input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit])')||field?.isContentEditable;
+  return Boolean(state)&&!draft&&!dirty&&!modal.open&&!photoViewer.open&&!kitchen&&!state.timers.length&&!pendingWrites&&!activeActions&&!typing&&!document.querySelector('#zip-picker,#photo-picker')&&document.visibilityState==='visible'&&Date.now()-lastInteraction>=2000;
+}
+const autoUpdates=createAutoUpdates({canApply:safeForUpdate,settle:()=>queue,reload:()=>location.reload()});
+for(const type of ['pointerdown','keydown','input','change'])document.addEventListener(type,()=>{lastInteraction=Date.now();},{capture:true,passive:true});
+modal.addEventListener('close',()=>autoUpdates.reconsider());
+photoViewer.addEventListener('close',()=>autoUpdates.reconsider());
+let lastUpdateCheck=0;
+async function checkForUpdates(force=false){
+  autoUpdates.reconsider();
+  if(!registration||!navigator.onLine||(!force&&Date.now()-lastUpdateCheck<60000))return;
+  lastUpdateCheck=Date.now();
+  try{await registration.update();}catch{/* An offline visit must keep working. */}
+}
+window.addEventListener('focus',()=>checkForUpdates());
+window.addEventListener('online',()=>checkForUpdates(true));
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkForUpdates();});
 async function setupSW(){
   if(!('serviceWorker'in navigator))return;
   try{
-    registration=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.pathname});
-    let reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(registration.active&&registration.waiting===null&&!reloading&&registration.active.scriptURL){reloading=true;if(!dirty)location.reload();}});
-    registration.addEventListener('updatefound',()=>{const worker=registration.installing;worker?.addEventListener('statechange',()=>{if(worker.state==='installed'){if(navigator.serviceWorker.controller){toast('Une mise à jour est prête. Installez-la depuis le bouton en haut.');render();}else toast('Le carnet est prêt pour les prochaines visites hors connexion.');}});});
-    if(registration.waiting)render();
-  }catch(error){console.warn('Hors connexion non préparé',error);toast('Le mode hors connexion n’a pas pu être préparé. Réessayez avec Internet.',true);}
+    let controllerSeen=Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{
+      if(controllerSeen)autoUpdates.controllerChanged();
+      controllerSeen=true;
+    });
+    registration=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.pathname,updateViaCache:'none'});
+    const observe=worker=>{
+      if(!worker)return;
+      const installed=()=>{
+        if(worker.state==='installed'&&navigator.serviceWorker.controller)autoUpdates.available(registration.waiting??worker);
+      };
+      worker.addEventListener('statechange',installed);installed();
+    };
+    registration.addEventListener('updatefound',()=>observe(registration.installing));
+    observe(registration.installing);
+    if(registration.waiting)autoUpdates.available(registration.waiting);
+    await checkForUpdates(true);
+    setInterval(()=>checkForUpdates(),15*60*1000);
+  }catch(error){console.warn('Hors connexion non préparé',error);}
 }
 async function loadBuiltinImages(recipes){
   const additions=new Map();let missing=0;
