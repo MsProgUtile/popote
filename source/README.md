@@ -1,5 +1,9 @@
 # Popote
 
+## Version 0.14.0 — réinitialiser les courses et le frigo
+
+Un bouton dédié sur chaque page permet de repartir de zéro après confirmation. Les courses perdent leurs sélections de recettes et leurs achats cochés ; le frigo décoche tous les ingrédients, en conservant la préférence sur les condiments. Les deux opérations sont indépendantes. Les filtres de recherche sont effacés et les choix sont à nouveau affichés. Annuler laisse les données inchangées.
+
 Ce dossier contient le projet source complet. Depuis la racine du dépôt GitHub publié, il correspond au dossier `source/`. Exécuter `npm test` puis `npm run build` depuis ce dossier. Le contenu de `dist` constitue le site à publier.
 
 ## Version 0.13.0 — deux salades, visuels et courses harmonisées

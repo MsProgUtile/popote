@@ -215,6 +215,11 @@ async function action(button){
   const a=button.dataset.action;
   switch(a){
     case'fridge':await navigate('#fridge');break;
+    case'fridge-reset':{
+      if(!await confirmDialog('Réinitialiser mon frigo ?','Décocher tous les ingrédients du frigo et des placards ?','Réinitialiser'))break;
+      await commit(next=>{next.fridge=cleanFridge(next.fridge);next.fridge.checked=[];});
+      fridgeSearch='';fridgePickerOpen=true;render();toast('Tous les ingrédients ont été décochés.');break;
+    }
     case'fridge-ready':fridgePickerOpen=false;document.querySelector('#fridge-picker').open=false;document.querySelector('#fridge-results').scrollIntoView({block:'start',behavior:'smooth'});break;
     case'fridge-missing':{
       const id=button.dataset.id;fridgePickerOpen=document.querySelector('#fridge-picker')?.open??fridgePickerOpen;
@@ -223,6 +228,11 @@ async function action(button){
     }
     case'shopping-full':await commit(next=>{next.shopping=cleanShopping(next.shopping,next.recipes);const selected=next.shopping.selections.find(s=>s.id===button.dataset.id);if(selected)delete selected.excluded;next.shopping=reconcileShopping(next.shopping,next.recipes);});render();break;
     case'shopping':await navigate('#shopping');break;
+    case'shopping-reset':{
+      if(!await confirmDialog('Réinitialiser la liste de courses ?','Retirer toutes les recettes sélectionnées et tous les achats cochés de cette liste ?','Réinitialiser'))break;
+      await commit(next=>{next.shopping={selections:[],checked:[]};});
+      shoppingSearch='';shoppingPickerOpen=true;render();toast('Liste de courses réinitialisée.');break;
+    }
     case'shopping-add':{
       const id=button.dataset.id;
       await commit(next=>{const shopping=cleanShopping(next.shopping,next.recipes),r=next.recipes.find(r=>r.id===id);if(!r)return;if(!shopping.selections.some(s=>s.id===id))shopping.selections.push({id,servings:progressFor(id).servings??r.servings??1});next.shopping=reconcileShopping(shopping,next.recipes);});

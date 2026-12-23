@@ -114,3 +114,7 @@ Déploiement 0.10.1 réussi : workflow51297618984, commit9f8aa25e9594195121eae23
 
 ## 0.13.0 — salades, couvertures et noms de produits
 Deux salades ajoutées, révision 9, 79 recettes. Dictionnaire partagé de flexions françaises pour les courses et Mon frigo, noms affichés au singulier, migration des clés de cases cochées. Produits crus/cuits et variétés conservés séparément. 29 couvertures photographiques générées intégrées et vérifiées ; migration remplit les couvertures absentes de la révision 8 sans toucher aux photos personnelles.
+
+
+## 0.14.0 — remise à zéro indépendante
+Bouton de réinitialisation dans les courses et dans Mon frigo, confirmation et annulation. Courses : sélection et coches vidées. Frigo : ingrédients décochés, préférence sur les condiments conservée. Recherches vidées et sélecteurs rouverts après confirmation. Aucun changement de catalogue.
