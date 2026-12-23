@@ -3,7 +3,7 @@ import { esc, validateRecipe } from './core.js';
 import { referencedImages } from './images.js';
 import { cleanShopping } from './shopping.js';
 import { cleanFridge } from './fridge.js';
-const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','photoCredit','originalText','importWarning'];
+const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','photoCredit','originalText','importWarning','caloriesPerPerson'];
 const tag=(name,value)=>`<${name}>${esc(value)}</${name}>`;
 export function recipesXML(recipes) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<popote version="1">${recipes.map(r=>`<recipe id="${esc(r.id)}" servings="${r.servings??''}">${textFields.map(f=>tag(f,r[f]??'')).join('')}<ingredients>${r.ingredients.map(i=>`<ingredient id="${esc(i.id)}">${['group','quantity','unit','name','detail'].map(f=>tag(f,i[f])).join('')}</ingredient>`).join('')}</ingredients><steps>${r.steps.map(s=>`<step id="${esc(s.id)}">${['group','title','text','minutes'].map(f=>tag(f,s[f]??'')).join('')}<photos>${(s.photos??[]).map(p=>tag('photo',p)).join('')}</photos></step>`).join('')}</steps></recipe>`).join('')}</popote>`;
@@ -60,3 +60,4 @@ export async function importArchive(file) {
   }
   return {recipes,images,personal,manifest};
 }
+

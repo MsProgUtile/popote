@@ -1,6 +1,8 @@
 # Popote
 
-## Version 0.16.2 — Filtrer les recettes de Mon frigo
+## Version 0.16.2 — Filtre Mon frigo et calories
+
+Calories estimées par personne dans les fiches et les listes, total adapté au nombre de convives, omissions signalées et valeur facultative à renseigner dans Modifier. Calcul local, disponible hors connexion. Les valeurs sont indicatives ; voir source/docs/NUTRITION.md.
 
 Le filtre « Type de recette » propose toutes les recettes ou une catégorie (entrée, plat principal, dessert, soupe, sauce, etc.), y compris les catégories personnelles. Le classement et le nombre de recettes réalisables portent sur la catégorie choisie. Les ingrédients cochés et les données du carnet sont conservés.
 
