@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.11.0";
+const APP_VERSION="0.12.0";
 
 
 // ----- core.js -----
@@ -274,9 +274,9 @@ function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
   // Prepared products are classified before their meat, vegetable or fruit names.
-  if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines de sesame|sriracha|chapelure)\b/))return SHOPPING_CATEGORIES[6];
-  if(has(/\b(?:burrata|halloumi|feta|comte|chevre|bleu|roquefort|reblochon)\b/))return SHOPPING_CATEGORIES[4];
-  if(has(/\b(?:romaine|roquette|laitue|concombre|menthe|basilic|courge|manioc|radis|aneth|cerfeuil|mesclun|thym)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\b(?:beurre de cacahuete|cacahuetes?|graines de sesame|sriracha|chapelure|olives?)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:burrata|halloumi|feta|ricotta|kiri|comte|chevre|bleu|roquefort|reblochon)\b/))return SHOPPING_CATEGORIES[4];
+  if(has(/\b(?:romaine|roquette|laitue|concombre|menthe|basilic|courge|epinards?|manioc|radis|aneth|cerfeuil|mesclun|thym)\b/))return SHOPPING_CATEGORIES[2];
   if(has(/\bpasteque\b/))return SHOPPING_CATEGORIES[3];
   if(has(/\banchois\b/))return SHOPPING_CATEGORIES[1];
   if(has(/\bedamame\b/))return SHOPPING_CATEGORIES[5];
@@ -291,8 +291,8 @@ function shoppingCategory(name){
   if(has(/\b(?:pomme[s]? de terre|patate douce|carotte|carottes|courgette|courgettes|aubergine|aubergines|navet|navets|poireau|poireaux|oignon|oignons|ail|echalote|champignon|champignons|chou|choux|brocoli|salade|tomate|tomates|poivron|poivrons|celeri|pak-choi|haricot mungo|mini-epis|coriandre|persil|ciboulette|gingembre|citronnelle|bouquet garni|branche[s]? de thym)\b/))return SHOPPING_CATEGORIES[2];
   if(has(/\b(?:pomme|pommes|poire|poires|citron|citrons|orange|oranges|fraise|fraises|framboise|banane|mangue|peche|peches|abricot|kiwi|ananas|avocat|avocats)\b/))return SHOPPING_CATEGORIES[3];
   if(has(/\b(?:lait|creme|beurre|fromage|mascarpone|emmental|parmesan|mozzarella|yaourt|oeuf|oeufs)\b/))return SHOPPING_CATEGORIES[4];
-  if(has(/\b(?:riz|semoule|lentille|lentilles|pois chiches|pates|lasagne|lasagnes|vermicelle|vermicelles|quinoa|boulgour)\b/))return SHOPPING_CATEGORIES[5];
-  if(has(/\b(?:sucre|chocolat|cacao|vanille|farine|fecule|gelatine|levure|miel|edulcorant|amande|amandes|biscuit|biscuits|pate sablee|pate brisee|sirop)\b/))return SHOPPING_CATEGORIES[7];
+  if(has(/\b(?:riz|semoule|lentille|lentilles|pois chiches|pates|lasagne|lasagnes|vermicelle|vermicelles|quinoa|boulgour|haricots? rouges?|mais|ravioles?)\b/))return SHOPPING_CATEGORIES[5];
+  if(has(/\b(?:sucre|cassonade|chocolat|cacao|vanille|farine|fecule|gelatine|levure|miel|edulcorant|amande|amandes|biscuit|biscuits|pate sablee|pate brisee|sirop)\b/))return SHOPPING_CATEGORIES[7];
   if(has(/\b(?:vin|cidre|biere|rhum|calvados|amaretto|marsala|cafe|jus|eau-de-vie)\b/))return SHOPPING_CATEGORIES[9];
   if(has(/\b(?:sel|poivre|piment|paprika|safran|curry|cumin|curcuma|colombo|massale|muscade|herbes|girofle|laurier|epice|epices|ras el-hanout)\b/))return SHOPPING_CATEGORIES[6];
   return SHOPPING_CATEGORIES[10];
@@ -443,7 +443,7 @@ function fridgeMatchesSearch(text,query){
 }
 function isFridgeCondiment(ingredient){
   const key=fridgeKey(typeof ingredient==='string'?ingredient:ingredient.name);
-  return /^(?:(?:gros )?sel(?: et poivre(?: blanc)?)?|poivre(?: et sel)?|muscade|cumin(?: moulu)?|curcuma|curry(?: doux| en poudre)?|paprika(?: doux)?|safran|colombo|massale|ras el-hanout|herbes de provence|clou de girofle|feuille de laurier|huile(?: d'olive| neutre| de noix)?|vinaigre(?: balsamique| de cidre| de vin)?|.+ seche(?:e|es|s)?|piment en poudre)$/.test(key);
+  return /^(?:(?:gros )?sel(?: et poivre(?: blanc)?)?|fleur de sel|poivre(?: et sel)?|muscade|cumin(?: moulu)?|curcuma|curry(?: doux| en poudre)?|paprika(?: doux)?|safran|colombo|massale|ras el-hanout|herbes de provence|clou de girofle|(?:feuille de )?laurier|huile(?: d'olive| neutre| de noix)?|vinaigre(?: balsamique| de cidre| de vin)?|.+ seche(?:e|es|s)?|piment(?: en poudre| d'espelette))$/.test(key);
 }
 function cleanFridge(value){
   return {checked:[...new Set((Array.isArray(value?.checked)?value.checked:[]).filter(v=>typeof v==='string'&&v.trim()&&v.length<=300).slice(0,10000).map(fridgeKey))],includeCondiments:value?.includeCondiments===true};
@@ -552,7 +552,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=7;
+const CATALOG_REVISION=8;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));

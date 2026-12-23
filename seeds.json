@@ -8163,5 +8163,3677 @@
     "catalogRevision": 7,
     "introducedIn": 7,
     "updatedAt": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "id": "famille-quiche-brocolis-saumon",
+    "title": "Quiche brocolis et saumon fumé",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "50 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à tarte de 28 cm\nFour\nCuit-vapeur\nSaladier",
+    "notes": "Quatre parts généreuses. Brocoli pesé après parage ; aneth frais conservé parmi les ingrédients à vérifier dans Mon frigo.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-quiche-brocolis-saumon-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "pâte brisée",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i1",
+        "quantity": "500",
+        "unit": "g",
+        "name": "brocoli",
+        "detail": "fleurettes, poids préparé",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i2",
+        "quantity": "250",
+        "unit": "g",
+        "name": "saumon fumé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i3",
+        "quantity": "4",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i4",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i5",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i6",
+        "quantity": "80",
+        "unit": "g",
+        "name": "emmental râpé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i7",
+        "quantity": "10",
+        "unit": "g",
+        "name": "aneth frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-quiche-brocolis-saumon-s0",
+        "title": "Préparer les brocolis",
+        "text": "Cuire les fleurettes 5 à 7 minutes à la vapeur ou dans l’eau frémissante. Les laisser bien égoutter et refroidir pour ne pas détremper la pâte.",
+        "minutes": "7",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-s1",
+        "title": "Précuire la pâte",
+        "text": "Foncer un moule de 28 cm avec la pâte. Piquer le fond, couvrir de papier et de poids de cuisson. Cuire 10 minutes à 180 °C, puis 5 minutes sans les poids.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-s2",
+        "title": "Préparer l’appareil",
+        "text": "Fouetter les œufs avec la crème, le lait, le poivre et l’aneth ciselé. Ne pas saler d’emblée : le saumon et le fromage en apportent déjà. Couper le saumon en lanières.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quiche-brocolis-saumon-s3",
+        "title": "Garnir et cuire",
+        "text": "Répartir brocoli, saumon et emmental sur la pâte. Verser l’appareil et cuire 35 à 40 minutes à 180 °C, jusqu’à ce que le centre soit pris. Attendre 10 minutes avant de couper.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-chili-con-carne",
+    "title": "Chili con carne familial",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "55 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Variante sans bœuf : remplacer les 600 g de bœuf par 600 g de veau haché. La variante reste dans les notes pour éviter les doubles achats.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-chili-con-carne-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "bœuf haché",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i1",
+        "quantity": "500",
+        "unit": "g",
+        "name": "haricots rouges cuits",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i2",
+        "quantity": "800",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i3",
+        "quantity": "250",
+        "unit": "g",
+        "name": "poivrons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i4",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i6",
+        "quantity": "30",
+        "unit": "g",
+        "name": "concentré de tomates",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i7",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i8",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i9",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "cumin moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i10",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i11",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "piment en poudre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-con-carne-i14",
+        "quantity": "300",
+        "unit": "g",
+        "name": "riz",
+        "detail": "poids cru",
+        "group": "Accompagnement"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-chili-con-carne-s0",
+        "title": "Faire revenir les légumes",
+        "text": "Émincer les oignons et couper les poivrons en dés. Les faire revenir 8 minutes dans l’huile, puis ajouter l’ail haché.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-chili-con-carne-s1",
+        "title": "Dorer la viande",
+        "text": "Ajouter le bœuf et le cuire en l’émiettant jusqu’à disparition de la couleur crue. Incorporer le concentré, le cumin, le paprika et le piment ; remuer une minute.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-chili-con-carne-s2",
+        "title": "Mijoter",
+        "text": "Verser les tomates et l’eau. Saler, poivrer et laisser frémir 30 minutes à couvert entrouvert. Ajouter les haricots rincés et égouttés, puis cuire encore 15 minutes. Ajuster avec un peu d’eau si nécessaire.",
+        "minutes": "45",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-chili-con-carne-s3",
+        "title": "Cuire le riz et servir",
+        "text": "Cuire le riz selon le paquet pendant la fin du mijotage. Égoutter et servir avec le chili bien chaud. Ajuster le piment à table.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-pates-bolognaises",
+    "title": "Pâtes bolognaises familiales",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "90 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Version familiale sans vin. Variante sans bœuf : 600 g de veau haché. Pour un choix végétarien, voir le parmentier de lentilles ou les lasagnes végétariennes.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-pates-bolognaises-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "pâtes",
+        "detail": "poids sec",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i1",
+        "quantity": "600",
+        "unit": "g",
+        "name": "bœuf haché",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i2",
+        "quantity": "800",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i3",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i5",
+        "quantity": "100",
+        "unit": "g",
+        "name": "céleri branche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i6",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i7",
+        "quantity": "30",
+        "unit": "g",
+        "name": "concentré de tomates",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i8",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i9",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i10",
+        "quantity": "80",
+        "unit": "g",
+        "name": "parmesan",
+        "detail": "râpé",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i11",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i12",
+        "quantity": "1",
+        "unit": "feuille",
+        "name": "laurier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-pates-bolognaises-i14",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-pates-bolognaises-s0",
+        "title": "Préparer la base",
+        "text": "Hacher finement l’oignon, les carottes et le céleri. Les faire fondre 10 minutes dans l’huile, sans brûler. Ajouter l’ail.",
+        "minutes": "10",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-bolognaises-s1",
+        "title": "Saisir la viande",
+        "text": "Ajouter le bœuf et le faire dorer en l’émiettant. Incorporer le concentré puis le lait ; laisser réduire doucement 5 minutes.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-bolognaises-s2",
+        "title": "Mijoter la sauce",
+        "text": "Ajouter les tomates, l’eau et le laurier. Saler et poivrer. Laisser frémir à couvert entrouvert 1 heure à 1 h 15 en remuant. Ajouter un peu d’eau si la sauce épaissit trop ; retirer le laurier.",
+        "minutes": "75",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-pates-bolognaises-s3",
+        "title": "Finir les pâtes",
+        "text": "Cuire les pâtes al dente selon le paquet. Garder une louche d’eau de cuisson avant d’égoutter. Mélanger les pâtes et la sauce dans la casserole, détendre si besoin avec cette eau et servir avec le parmesan.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-tian-provencal",
+    "title": "Tian provençal",
+    "category": "Accompagnement",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "65 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Végétalien. Quatre grandes portions en accompagnement ; pour un repas complet, servir avec une légumineuse et un féculent, à ajouter aux courses si souhaité.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-tian-provencal-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "tomates",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i1",
+        "quantity": "500",
+        "unit": "g",
+        "name": "courgettes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "aubergines",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i3",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i4",
+        "quantity": "3",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i5",
+        "quantity": "6",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i6",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "herbes de Provence",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-tian-provencal-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-tian-provencal-s0",
+        "title": "Préparer les légumes",
+        "text": "Laver les légumes. Couper tomates, courgettes et aubergines en rondelles fines régulières de 3 à 4 mm. Émincer les oignons et hacher l’ail.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tian-provencal-s1",
+        "title": "Préparer le plat",
+        "text": "Chauffer 2 cl d’huile dans une poêle et y faire fondre les oignons 8 minutes. Les répartir dans un plat avec l’ail.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tian-provencal-s2",
+        "title": "Monter le tian",
+        "text": "Préchauffer le four à 180 °C. Ranger les rondelles verticalement, en alternant les légumes et sans les écraser. Arroser des 4 cl d’huile restants ; saler, poivrer et ajouter les herbes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tian-provencal-s3",
+        "title": "Confire au four",
+        "text": "Couvrir le plat de papier cuisson ou d’un couvercle adapté et cuire 40 minutes. Découvrir, puis poursuivre 20 à 30 minutes : les aubergines doivent être tendres. Attendre 10 minutes avant de servir.",
+        "minutes": "65",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-cake-jambon-olives-comte",
+    "title": "Cake jambon, olives et comté",
+    "category": "Plat principal",
+    "servings": 6,
+    "prep": "20 min",
+    "cook": "45 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nPoêle",
+    "notes": "Un grand cake de 6 parts, ou 10 à 12 tranches pour un buffet. Variante sans porc : remplacer le jambon blanc par 200 g de jambon de poulet certifié halal si nécessaire.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cake-jambon-olives-comte-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i2",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i3",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i4",
+        "quantity": "11",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i6",
+        "quantity": "200",
+        "unit": "g",
+        "name": "jambon blanc",
+        "detail": "en dés",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i7",
+        "quantity": "120",
+        "unit": "g",
+        "name": "olives vertes dénoyautées",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-i8",
+        "quantity": "150",
+        "unit": "g",
+        "name": "comté",
+        "detail": "râpé",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cake-jambon-olives-comte-s0",
+        "title": "Préparer la garniture",
+        "text": "Égoutter et sécher les olives puis les couper. Couper le jambon en dés et râper le comté.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-s1",
+        "title": "Faire la pâte",
+        "text": "Préchauffer le four à 180 °C, chaleur statique. Fouetter les œufs avec le lait et l’huile restante si une partie a servi à la garniture. Incorporer la farine et la levure tamisées ensemble, puis poivrer. Saler seulement après avoir tenu compte des fromages et de la garniture.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-s2",
+        "title": "Garnir le moule",
+        "text": "Ajouter la garniture refroidie et les fromages à la pâte. Mélanger sans insister. Verser dans un moule à cake de 25 à 26 cm chemisé de papier cuisson, sans dépasser les trois quarts de sa hauteur.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-jambon-olives-comte-s3",
+        "title": "Cuire",
+        "text": "Cuire 45 à 55 minutes à 180 °C. Vérifier le centre avec une lame : elle doit ressortir sans pâte crue. Protéger le dessus si nécessaire. Laisser reposer 10 minutes avant de démouler sur une grille.",
+        "minutes": "45",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-cake-courgette-feta",
+    "title": "Cake courgette, feta et tomates séchées",
+    "category": "Plat principal",
+    "servings": 6,
+    "prep": "20 min",
+    "cook": "45 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nPoêle",
+    "notes": "Un grand cake de 6 parts, ou 10 à 12 tranches pour un buffet. Végétarien : choisir une feta à présure microbienne ou végétale.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cake-courgette-feta-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i2",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i3",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i4",
+        "quantity": "11",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i6",
+        "quantity": "300",
+        "unit": "g",
+        "name": "courgettes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i7",
+        "quantity": "180",
+        "unit": "g",
+        "name": "feta",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i8",
+        "quantity": "80",
+        "unit": "g",
+        "name": "tomates séchées à l’huile",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-courgette-feta-i9",
+        "quantity": "10",
+        "unit": "g",
+        "name": "basilic frais",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cake-courgette-feta-s0",
+        "title": "Préparer la garniture",
+        "text": "Râper les courgettes, les faire revenir 8 minutes dans une poêle antiadhésive avec une cuillère de l’huile prévue dans la pâte. Laisser refroidir puis presser pour retirer l’excès d’eau. Égoutter et couper les tomates ; émietter la feta et ciseler le basilic.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-courgette-feta-s1",
+        "title": "Faire la pâte",
+        "text": "Préchauffer le four à 180 °C, chaleur statique. Fouetter les œufs avec le lait et l’huile restante si une partie a servi à la garniture. Incorporer la farine et la levure tamisées ensemble, puis poivrer. Saler seulement après avoir tenu compte des fromages et de la garniture.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-courgette-feta-s2",
+        "title": "Garnir le moule",
+        "text": "Ajouter la garniture refroidie et les fromages à la pâte. Mélanger sans insister. Verser dans un moule à cake de 25 à 26 cm chemisé de papier cuisson, sans dépasser les trois quarts de sa hauteur.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-courgette-feta-s3",
+        "title": "Cuire",
+        "text": "Cuire 45 à 55 minutes à 180 °C. Vérifier le centre avec une lame : elle doit ressortir sans pâte crue. Protéger le dessus si nécessaire. Laisser reposer 10 minutes avant de démouler sur une grille.",
+        "minutes": "45",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-cake-poulet-chevre",
+    "title": "Cake poulet et chèvre",
+    "category": "Plat principal",
+    "servings": 6,
+    "prep": "20 min",
+    "cook": "45 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nPoêle",
+    "notes": "Un grand cake de 6 parts, ou 10 à 12 tranches pour un buffet. ",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cake-poulet-chevre-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i2",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i3",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i4",
+        "quantity": "11",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i6",
+        "quantity": "250",
+        "unit": "g",
+        "name": "filets de poulet",
+        "detail": "poids cru",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i7",
+        "quantity": "150",
+        "unit": "g",
+        "name": "fromage de chèvre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-poulet-chevre-i8",
+        "quantity": "10",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cake-poulet-chevre-s0",
+        "title": "Préparer la garniture",
+        "text": "Couper le poulet en petits dés. Le faire cuire complètement dans une poêle antiadhésive avec une cuillère de l’huile prévue dans la pâte. Laisser refroidir. Couper le chèvre en morceaux et ciseler la ciboulette.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-poulet-chevre-s1",
+        "title": "Faire la pâte",
+        "text": "Préchauffer le four à 180 °C, chaleur statique. Fouetter les œufs avec le lait et l’huile restante si une partie a servi à la garniture. Incorporer la farine et la levure tamisées ensemble, puis poivrer. Saler seulement après avoir tenu compte des fromages et de la garniture.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-poulet-chevre-s2",
+        "title": "Garnir le moule",
+        "text": "Ajouter la garniture refroidie et les fromages à la pâte. Mélanger sans insister. Verser dans un moule à cake de 25 à 26 cm chemisé de papier cuisson, sans dépasser les trois quarts de sa hauteur.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-poulet-chevre-s3",
+        "title": "Cuire",
+        "text": "Cuire 45 à 55 minutes à 180 °C. Vérifier le centre avec une lame : elle doit ressortir sans pâte crue. Protéger le dessus si nécessaire. Laisser reposer 10 minutes avant de démouler sur une grille.",
+        "minutes": "45",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-cake-citron",
+    "title": "Cake moelleux au citron",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "20 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nFouet\nGrille",
+    "notes": "Un cake de 8 parts. Ne pas verser tout le jus si les citrons sont gros : mesurer 6 cl.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cake-citron-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i3",
+        "quantity": "120",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i4",
+        "quantity": "80",
+        "unit": "g",
+        "name": "yaourt nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "citrons",
+        "detail": "zeste des deux et 6 cl de jus",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i6",
+        "quantity": "8",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-citron-i7",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cake-citron-s0",
+        "title": "Préparer le moule",
+        "text": "Préchauffer le four à 170 °C, chaleur statique. Chemiser un moule à cake de 25 à 26 cm de papier cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-citron-s1",
+        "title": "Préparer la pâte",
+        "text": "Faire fondre le beurre et le laisser tiédir. Fouetter les œufs et le sucre. Incorporer le yaourt, les zestes finement râpés et 6 cl de jus de citron. Ajouter farine, levure et sel, puis terminer par le beurre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-citron-s2",
+        "title": "Cuire à cœur",
+        "text": "Verser dans le moule sans dépasser les trois quarts de sa hauteur. Cuire 45 à 55 minutes à 170 °C ; la lame plantée au centre doit ressortir sans pâte crue. Protéger le dessus avec du papier cuisson si nécessaire.",
+        "minutes": "50",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-citron-s3",
+        "title": "Laisser refroidir",
+        "text": "Attendre 15 à 20 minutes, puis démouler et laisser refroidir sur une grille avant de couper.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-cake-marbre",
+    "title": "Cake marbré vanille et chocolat",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "20 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nFouet\nGrille",
+    "notes": "Un cake de 8 parts. ",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cake-marbre-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i3",
+        "quantity": "120",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i4",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i5",
+        "quantity": "100",
+        "unit": "g",
+        "name": "chocolat noir pâtissier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i6",
+        "quantity": "8",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i7",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "extrait de vanille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-marbre-i8",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cake-marbre-s0",
+        "title": "Préparer le moule",
+        "text": "Préchauffer le four à 170 °C, chaleur statique. Chemiser un moule à cake de 25 à 26 cm de papier cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-marbre-s1",
+        "title": "Préparer la pâte",
+        "text": "Faire fondre séparément le beurre et le chocolat. Fouetter les œufs et le sucre. Ajouter le beurre tiède, puis la farine, la levure, le sel et le lait. Partager en deux parts égales : vanille dans l’une, chocolat fondu dans l’autre. Alterner les pâtes dans le moule et passer une lame une seule fois pour marbrer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-marbre-s2",
+        "title": "Cuire à cœur",
+        "text": "Verser dans le moule sans dépasser les trois quarts de sa hauteur. Cuire 45 à 55 minutes à 170 °C ; la lame plantée au centre doit ressortir sans pâte crue. Protéger le dessus avec du papier cuisson si nécessaire.",
+        "minutes": "50",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-marbre-s3",
+        "title": "Laisser refroidir",
+        "text": "Attendre 15 à 20 minutes, puis démouler et laisser refroidir sur une grille avant de couper.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-cake-pommes-amandes",
+    "title": "Cake pommes et amandes",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "20 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nFouet\nGrille",
+    "notes": "Un cake de 8 parts. ",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-cake-pommes-amandes-i0",
+        "quantity": "150",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i1",
+        "quantity": "80",
+        "unit": "g",
+        "name": "poudre d’amandes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i2",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i3",
+        "quantity": "130",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i4",
+        "quantity": "120",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i5",
+        "quantity": "5",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i6",
+        "quantity": "350",
+        "unit": "g",
+        "name": "pommes",
+        "detail": "poids épluché et épépiné",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i7",
+        "quantity": "30",
+        "unit": "g",
+        "name": "amandes effilées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i8",
+        "quantity": "8",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-cake-pommes-amandes-i9",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "extrait de vanille",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-cake-pommes-amandes-s0",
+        "title": "Préparer le moule",
+        "text": "Préchauffer le four à 170 °C, chaleur statique. Chemiser un moule à cake de 25 à 26 cm de papier cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-pommes-amandes-s1",
+        "title": "Préparer la pâte",
+        "text": "Couper les pommes en petits dés. Fouetter les œufs avec le sucre ; ajouter le beurre fondu tiédi et le lait. Incorporer la farine, la poudre d’amandes, la levure et la vanille. Ajouter les pommes. Verser dans le moule et parsemer d’amandes effilées.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-pommes-amandes-s2",
+        "title": "Cuire à cœur",
+        "text": "Verser dans le moule sans dépasser les trois quarts de sa hauteur. Cuire 45 à 55 minutes à 170 °C ; la lame plantée au centre doit ressortir sans pâte crue. Protéger le dessus avec du papier cuisson si nécessaire.",
+        "minutes": "50",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-cake-pommes-amandes-s3",
+        "title": "Laisser refroidir",
+        "text": "Attendre 15 à 20 minutes, puis démouler et laisser refroidir sur une grille avant de couper.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-poireaux-vinaigrette",
+    "title": "Poireaux vinaigrette à la moutarde",
+    "category": "Entrée",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "25 min",
+    "rest": "20 min",
+    "difficulty": "Facile",
+    "equipment": "Cuit-vapeur\nPassoire\nBol",
+    "notes": "Entrée végétalienne. Le poids correspond aux poireaux nettoyés ; prévoir davantage à l’achat selon la part de vert retirée.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-poireaux-vinaigrette-i0",
+        "quantity": "1000",
+        "unit": "g",
+        "name": "poireaux",
+        "detail": "poids préparé",
+        "group": ""
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-i1",
+        "quantity": "4",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-i2",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "vinaigre de vin",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "moutarde de Dijon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-i4",
+        "quantity": "15",
+        "unit": "g",
+        "name": "persil frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-poireaux-vinaigrette-s0",
+        "title": "Nettoyer",
+        "text": "Retirer racines et parties dures. Fendre les poireaux sur la longueur et bien rincer entre les feuilles pour enlever toute la terre. Couper en tronçons.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-s1",
+        "title": "Cuire",
+        "text": "Cuire à la vapeur 20 à 25 minutes, jusqu’à ce qu’une lame traverse facilement les poireaux.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-s2",
+        "title": "Égoutter et tiédir",
+        "text": "Laisser égoutter dans une passoire au moins 20 minutes, puis éponger doucement pour éviter une vinaigrette diluée.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-poireaux-vinaigrette-s3",
+        "title": "Assaisonner",
+        "text": "Émulsionner moutarde, vinaigre et huile. Saler et poivrer. Napper les poireaux tièdes ou froids et parsemer de persil ciselé.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-avocat-crevettes",
+    "title": "Avocats aux crevettes, citron et ciboulette",
+    "category": "Entrée",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "",
+    "rest": "30 min",
+    "difficulty": "Facile",
+    "equipment": "Saladier\nCouteau\nRéfrigérateur",
+    "notes": "Une moitié d’avocat et 75 g de crevettes par personne. Les crevettes sont achetées cuites : aucune cuisson n’est prévue dans cette recette.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-avocat-crevettes-i0",
+        "quantity": "2",
+        "unit": "",
+        "name": "avocats",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i1",
+        "quantity": "300",
+        "unit": "g",
+        "name": "crevettes cuites décortiquées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "yaourt grec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i4",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "moutarde douce",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i5",
+        "quantity": "10",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i6",
+        "quantity": "100",
+        "unit": "g",
+        "name": "mesclun",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-avocat-crevettes-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-avocat-crevettes-s0",
+        "title": "Préparer les crevettes",
+        "text": "Vérifier que les crevettes sont déjà cuites et décortiquées. Les égoutter et les sécher. En réserver quelques-unes entières pour la finition.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-avocat-crevettes-s1",
+        "title": "Faire la sauce",
+        "text": "Mélanger le yaourt, la moutarde, la ciboulette ciselée, une cuillère à soupe de jus de citron, sel et poivre. Ajuster le citron selon le goût.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-avocat-crevettes-s2",
+        "title": "Garnir les avocats",
+        "text": "Couper les avocats en deux, retirer les noyaux et citronner légèrement la chair. Mélanger les crevettes avec la sauce et garnir les demi-avocats.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-avocat-crevettes-s3",
+        "title": "Réserver et servir",
+        "text": "Garder au réfrigérateur 30 minutes maximum avant de servir sur le mesclun lavé et bien essoré. Ajouter les crevettes réservées.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-champignons-farcis",
+    "title": "Champignons farcis à l’ail et au persil",
+    "category": "Entrée",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Four\nPoêle\nPlat à gratin",
+    "notes": "Entrée végétarienne ; choisir un fromage sans présure animale si nécessaire.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-champignons-farcis-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "gros champignons de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i1",
+        "quantity": "120",
+        "unit": "g",
+        "name": "fromage frais nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i2",
+        "quantity": "50",
+        "unit": "g",
+        "name": "chapelure",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i3",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i4",
+        "quantity": "20",
+        "unit": "g",
+        "name": "persil frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i5",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-champignons-farcis-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-champignons-farcis-s0",
+        "title": "Préparer les champignons",
+        "text": "Nettoyer rapidement les champignons et les sécher. Retirer les pieds et les hacher. Disposer les chapeaux dans un plat.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-champignons-farcis-s1",
+        "title": "Cuire la farce",
+        "text": "Faire revenir les pieds hachés dans une cuillère d’huile pendant 5 à 8 minutes, pour évaporer l’eau. Ajouter ail et persil hachés en fin de cuisson. Laisser tiédir.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-champignons-farcis-s2",
+        "title": "Garnir",
+        "text": "Mélanger cette préparation avec le fromage frais et 30 g de chapelure. Saler et poivrer. Garnir les chapeaux ; répartir les 20 g de chapelure et la cuillère d’huile restantes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-champignons-farcis-s3",
+        "title": "Cuire",
+        "text": "Enfourner 20 à 25 minutes à 190 °C jusqu’à ce que les champignons soient tendres et la surface dorée.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-poulet-basquaise",
+    "title": "Poulet basquaise et riz",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "60 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Version familiale sans jambon ni vin.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-poulet-basquaise-i0",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "cuisses de poulet",
+        "detail": "avec os",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i1",
+        "quantity": "600",
+        "unit": "g",
+        "name": "poivrons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i2",
+        "quantity": "800",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i3",
+        "quantity": "250",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i4",
+        "quantity": "3",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i5",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i6",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i7",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i8",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "piment d’Espelette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i9",
+        "quantity": "1",
+        "unit": "feuille",
+        "name": "laurier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i10",
+        "quantity": "2",
+        "unit": "branches",
+        "name": "thym",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-poulet-basquaise-i13",
+        "quantity": "300",
+        "unit": "g",
+        "name": "riz",
+        "detail": "poids cru",
+        "group": "Accompagnement"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-poulet-basquaise-s0",
+        "title": "Dorer le poulet",
+        "text": "Saler et poivrer le poulet. Le dorer de tous côtés dans une cocotte avec deux cuillères d’huile. Réserver sur une assiette.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-poulet-basquaise-s1",
+        "title": "Préparer la piperade",
+        "text": "Ajouter la cuillère d’huile restante, les oignons émincés et les poivrons en lanières. Faire revenir 10 minutes ; ajouter ail, paprika, tomates, eau, thym et laurier.",
+        "minutes": "10",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-poulet-basquaise-s2",
+        "title": "Mijoter",
+        "text": "Remettre le poulet avec son jus. Couvrir et cuire doucement 40 à 50 minutes en remuant de temps en temps. Le poulet doit être entièrement cuit à cœur. Découvrir en fin de cuisson pour réduire la sauce.",
+        "minutes": "45",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-poulet-basquaise-s3",
+        "title": "Servir",
+        "text": "Cuire le riz selon le paquet. Retirer thym et laurier de la sauce, ajouter le piment d’Espelette à son goût et servir avec le riz.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-gratin-ravioles-courgettes",
+    "title": "Gratin de ravioles aux courgettes",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "30 min",
+    "rest": "5 min",
+    "difficulty": "Facile",
+    "equipment": "Four\nPoêle\nPlat à gratin",
+    "notes": "Pour une version végétarienne stricte, vérifier que les ravioles et le fromage ne contiennent pas de présure animale.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-gratin-ravioles-courgettes-i0",
+        "quantity": "600",
+        "unit": "g",
+        "name": "ravioles du Dauphiné",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i1",
+        "quantity": "800",
+        "unit": "g",
+        "name": "courgettes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i2",
+        "quantity": "35",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i3",
+        "quantity": "120",
+        "unit": "g",
+        "name": "emmental râpé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i5",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-gratin-ravioles-courgettes-s0",
+        "title": "Faire revenir les courgettes",
+        "text": "Râper ou couper finement les courgettes. Les faire revenir 10 minutes dans l’huile avec l’ail haché. Leur eau doit s’évaporer. Saler légèrement et poivrer.",
+        "minutes": "10",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-s1",
+        "title": "Préparer le plat",
+        "text": "Préchauffer le four à 180 °C. Mélanger la crème avec la muscade et du poivre. Verser un peu de crème au fond du plat.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-s2",
+        "title": "Monter le gratin",
+        "text": "Alterner courgettes, plaques de ravioles crues et crème, en retirant tous les papiers séparateurs. Terminer par la crème et l’emmental. Les ravioles doivent être bien enrobées pour cuire sans sécher.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-gratin-ravioles-courgettes-s3",
+        "title": "Cuire",
+        "text": "Cuire 25 à 30 minutes à 180 °C jusqu’à ce que les ravioles soient tendres et le dessus doré. Laisser reposer 5 minutes avant de servir.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-quatre-quarts",
+    "title": "Quatre-quarts au beurre",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "20 min",
+    "difficulty": "Facile",
+    "equipment": "Moule à cake de 25 à 26 cm\nFour\nSaladier\nFouet\nGrille",
+    "notes": "Un cake de 8 parts. Le nom correspond à quatre poids identiques : œufs sans coquille, farine, sucre et beurre. Peser les œufs évite les fractions d’œuf lors des changements de portions.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-quatre-quarts-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "œufs",
+        "detail": "poids sans coquille, environ 4 œufs moyens",
+        "group": ""
+      },
+      {
+        "id": "famille-quatre-quarts-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quatre-quarts-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quatre-quarts-i3",
+        "quantity": "200",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quatre-quarts-i4",
+        "quantity": "6",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quatre-quarts-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "extrait de vanille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-quatre-quarts-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-quatre-quarts-s0",
+        "title": "Préparer le moule",
+        "text": "Préchauffer le four à 170 °C, chaleur statique. Chemiser un moule à cake de 25 à 26 cm de papier cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quatre-quarts-s1",
+        "title": "Préparer la pâte",
+        "text": "Peser 200 g d’œufs sans coquille en les battant légèrement. Fouetter œufs et sucre jusqu’à ce que le mélange mousse. Ajouter la farine, la levure et le sel, puis incorporer le beurre fondu tiédi et la vanille.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quatre-quarts-s2",
+        "title": "Cuire à cœur",
+        "text": "Verser dans le moule sans dépasser les trois quarts de sa hauteur. Cuire 45 à 55 minutes à 170 °C ; la lame plantée au centre doit ressortir sans pâte crue. Protéger le dessus avec du papier cuisson si nécessaire.",
+        "minutes": "50",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-quatre-quarts-s3",
+        "title": "Laisser refroidir",
+        "text": "Attendre 15 à 20 minutes, puis démouler et laisser refroidir sur une grille avant de couper.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-gateau-yaourt",
+    "title": "Gâteau au yaourt maison",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "15 min",
+    "cook": "35 min",
+    "rest": "30 min",
+    "difficulty": "Facile",
+    "equipment": "Moule rond de 22 cm\nFour\nSaladier",
+    "notes": "Mesures exprimées en grammes et centilitres plutôt qu’en pots pour faciliter les courses et le changement de portions.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-gateau-yaourt-i0",
+        "quantity": "125",
+        "unit": "g",
+        "name": "yaourt nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i1",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i3",
+        "quantity": "150",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i4",
+        "quantity": "8",
+        "unit": "cl",
+        "name": "huile neutre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i5",
+        "quantity": "11",
+        "unit": "g",
+        "name": "levure chimique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i6",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "extrait de vanille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-gateau-yaourt-i7",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-gateau-yaourt-s0",
+        "title": "Préparer",
+        "text": "Préchauffer le four à 180 °C. Chemiser un moule rond de 22 cm de papier cuisson.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-gateau-yaourt-s1",
+        "title": "Mélanger",
+        "text": "Fouetter le yaourt avec les œufs, le sucre, l’huile et la vanille.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-gateau-yaourt-s2",
+        "title": "Ajouter les poudres",
+        "text": "Incorporer la farine, la levure et le sel sans trop travailler la pâte. Verser dans le moule.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-gateau-yaourt-s3",
+        "title": "Cuire et refroidir",
+        "text": "Cuire 30 à 40 minutes à 180 °C. Une lame plantée au centre doit ressortir sans pâte crue. Attendre 15 minutes avant de démouler puis laisser refroidir.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-tarte-chocolat-conticini",
+    "title": "Tarte au chocolat de Philippe Conticini",
+    "category": "Dessert",
+    "servings": 8,
+    "prep": "40 min",
+    "cook": "40 min",
+    "rest": "4 h pour la pâte ; 30 min après cuisson",
+    "difficulty": "Facile",
+    "equipment": "Cercle ou moule à tarte de 22 à 24 cm\nFour\nRouleau\nPapier cuisson et poids\nSaladiers\nCasserole\nBalance",
+    "notes": "Source : fiche officielle Maison Philippe Conticini transmise par le lien partagé ; ce PDF n’est pas signé Cyril Lignac. Quantités d’origine conservées. Le document ne précise ni convives ni diamètre : référence pratique Popote de 8 parts, cercle de 22 à 24 cm proposé. Un peu de pâte peut rester selon le moule : la cuire en sablés. Chemiser le moule pour éviter d’ajouter du beurre hors liste. Œufs pesés pour conserver les 50 g de chaque préparation.",
+    "source": "Maison Philippe Conticini — Tarte chocolat ; préparation reformulée pour Popote. https://cdn.shopify.com/s/files/1/0089/4160/0873/files/Tarte_chocolat_81c86836-d2f3-4df4-86c3-703c190e547c.pdf?v=1670430368",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-tarte-chocolat-conticini-i0",
+        "quantity": "120",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "mou",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i1",
+        "quantity": "90",
+        "unit": "g",
+        "name": "sucre glace",
+        "detail": "",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i2",
+        "quantity": "30",
+        "unit": "g",
+        "name": "poudre d’amandes",
+        "detail": "",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i3",
+        "quantity": "210",
+        "unit": "g",
+        "name": "farine T55",
+        "detail": "",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i4",
+        "quantity": "25",
+        "unit": "g",
+        "name": "cacao en poudre non sucré",
+        "detail": "",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i5",
+        "quantity": "2",
+        "unit": "g",
+        "name": "fleur de sel",
+        "detail": "",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i6",
+        "quantity": "50",
+        "unit": "g",
+        "name": "œufs",
+        "detail": "poids sans coquille, environ 1 œuf moyen",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i7",
+        "quantity": "20",
+        "unit": "g",
+        "name": "grué de cacao",
+        "detail": "",
+        "group": "Pâte sucrée cacao"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i8",
+        "quantity": "170",
+        "unit": "g",
+        "name": "chocolat noir",
+        "detail": "",
+        "group": "Ganache"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i9",
+        "quantity": "30",
+        "unit": "g",
+        "name": "chocolat au lait",
+        "detail": "",
+        "group": "Ganache"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i10",
+        "quantity": "150",
+        "unit": "g",
+        "name": "lait demi-écrémé",
+        "detail": "",
+        "group": "Ganache"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i11",
+        "quantity": "150",
+        "unit": "g",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": "Ganache"
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-i12",
+        "quantity": "50",
+        "unit": "g",
+        "name": "œufs",
+        "detail": "poids sans coquille, environ 1 œuf moyen",
+        "group": "Ganache"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-tarte-chocolat-conticini-s0",
+        "title": "Faire la pâte cacao",
+        "text": "Travailler le beurre mou avec le sucre glace, puis incorporer la poudre d’amandes. Ajouter les 50 g d’œuf prévus pour la pâte. Incorporer rapidement la farine, le cacao, la fleur de sel et le grué. Rassembler sans pétrir longuement. Filmer et réfrigérer au moins 4 heures, ou une nuit.",
+        "minutes": "240",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-s1",
+        "title": "Foncer et précuire",
+        "text": "Étaler la pâte sur environ 5 mm. Foncer un cercle ou un moule ; réserver les chutes pour des sablés. Garnir de papier cuisson et de poids. Précuire 15 à 20 minutes à 180 °C ; retirer papier et poids. Le fond doit être suffisamment cuit avant de recevoir la ganache.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-s2",
+        "title": "Préparer la ganache",
+        "text": "Hacher finement les deux chocolats. Porter ensemble lait et crème à ébullition. Verser en deux fois sur les chocolats en mélangeant du centre vers les bords. Quand le chocolat est fondu et la préparation homogène, incorporer les 50 g d’œuf restants sans faire mousser.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-tarte-chocolat-conticini-s3",
+        "title": "Garnir et cuire doucement",
+        "text": "Verser la ganache sur le fond précuit en gardant une marge de 5 mm sous le bord. Cuire 15 à 20 minutes à 150 °C. Le centre doit trembler doucement sans rester liquide. Laisser tiédir avant de démouler et de déguster.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-lasagnes-vegetariennes",
+    "title": "Lasagnes végétariennes aux légumes et à la ricotta",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "35 min",
+    "cook": "60 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Sans viande ni bouillon animal. Pour un régime végétarien strict, choisir ricotta et emmental à présure microbienne ou végétale.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-lasagnes-vegetariennes-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "feuilles de lasagnes",
+        "detail": "sans précuisson",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i1",
+        "quantity": "500",
+        "unit": "g",
+        "name": "courgettes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "aubergines",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i3",
+        "quantity": "250",
+        "unit": "g",
+        "name": "champignons de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i6",
+        "quantity": "800",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i7",
+        "quantity": "250",
+        "unit": "g",
+        "name": "ricotta",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i8",
+        "quantity": "120",
+        "unit": "g",
+        "name": "emmental râpé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i9",
+        "quantity": "60",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i10",
+        "quantity": "50",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i11",
+        "quantity": "50",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i12",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i13",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "herbes de Provence",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i14",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i15",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-i16",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-lasagnes-vegetariennes-s0",
+        "title": "Cuire les légumes",
+        "text": "Couper les légumes en petits dés. Faire fondre l’oignon 5 minutes dans l’huile, puis ajouter aubergines, courgettes, champignons et ail. Cuire 15 minutes en remuant pour évaporer l’eau.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-s1",
+        "title": "Faire la sauce tomate",
+        "text": "Ajouter tomates et herbes. Saler et poivrer. Laisser mijoter 15 minutes ; la sauce doit rester souple pour hydrater les feuilles de lasagnes.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-s2",
+        "title": "Faire la béchamel",
+        "text": "Fondre le beurre, ajouter la farine et mélanger une minute. Verser progressivement le lait en fouettant. Cuire à frémissement jusqu’à épaississement léger. Ajouter muscade, sel et poivre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-lasagnes-vegetariennes-s3",
+        "title": "Monter et cuire",
+        "text": "Préchauffer le four à 180 °C. Alterner dans un grand plat sauce tomate, lasagnes, ricotta émiettée et béchamel. Finir avec béchamel et emmental. Cuire 35 à 45 minutes selon le paquet ; vérifier que les pâtes sont tendres. Laisser reposer 10 minutes.",
+        "minutes": "40",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-curry-pois-chiches",
+    "title": "Curry végétarien de pois chiches, épinards et coco",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Végétalien. Pois chiches pesés cuits et égouttés ; ne pas utiliser ce poids en pois chiches secs.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-curry-pois-chiches-i0",
+        "quantity": "700",
+        "unit": "g",
+        "name": "pois chiches cuits",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i1",
+        "quantity": "400",
+        "unit": "g",
+        "name": "épinards",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i2",
+        "quantity": "400",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i3",
+        "quantity": "40",
+        "unit": "cl",
+        "name": "lait de coco",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i4",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i6",
+        "quantity": "20",
+        "unit": "g",
+        "name": "gingembre frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i7",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "curry en poudre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i8",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "cumin moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i9",
+        "quantity": "1",
+        "unit": "",
+        "name": "citron vert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i10",
+        "quantity": "15",
+        "unit": "g",
+        "name": "coriandre fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i11",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-curry-pois-chiches-i14",
+        "quantity": "300",
+        "unit": "g",
+        "name": "riz basmati",
+        "detail": "poids cru",
+        "group": "Accompagnement"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-curry-pois-chiches-s0",
+        "title": "Faire la base",
+        "text": "Faire revenir les oignons émincés dans l’huile 5 minutes. Ajouter ail et gingembre hachés, curry et cumin ; remuer une minute.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-curry-pois-chiches-s1",
+        "title": "Mijoter",
+        "text": "Ajouter tomates, lait de coco et pois chiches rincés et égouttés. Saler et laisser frémir 15 minutes en remuant.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-curry-pois-chiches-s2",
+        "title": "Ajouter les épinards",
+        "text": "Laver les épinards frais, puis les ajouter et cuire 5 minutes, jusqu’à ce qu’ils soient tombés et bien chauds. Avec des épinards surgelés, prolonger selon le paquet.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-curry-pois-chiches-s3",
+        "title": "Servir avec le riz",
+        "text": "Cuire le riz selon le paquet. Terminer le curry avec un peu de jus de citron vert et la coriandre ciselée ; ajuster l’assaisonnement et servir avec le riz.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-chili-sin-carne",
+    "title": "Chili sin carne aux haricots rouges et au maïs",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "35 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Végétalien. Haricots et maïs pesés égouttés.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-chili-sin-carne-i0",
+        "quantity": "700",
+        "unit": "g",
+        "name": "haricots rouges cuits",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i1",
+        "quantity": "250",
+        "unit": "g",
+        "name": "maïs",
+        "detail": "poids égoutté",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i2",
+        "quantity": "800",
+        "unit": "g",
+        "name": "tomates concassées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i3",
+        "quantity": "400",
+        "unit": "g",
+        "name": "poivrons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i4",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i5",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i6",
+        "quantity": "30",
+        "unit": "g",
+        "name": "concentré de tomates",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i7",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i8",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "cumin moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i9",
+        "quantity": "2",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i10",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "piment en poudre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i11",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i12",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-chili-sin-carne-i14",
+        "quantity": "300",
+        "unit": "g",
+        "name": "riz",
+        "detail": "poids cru",
+        "group": "Accompagnement"
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-chili-sin-carne-s0",
+        "title": "Faire revenir",
+        "text": "Émincer les oignons et couper les poivrons. Cuire dans l’huile 8 minutes. Ajouter l’ail haché.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-chili-sin-carne-s1",
+        "title": "Ajouter les épices",
+        "text": "Incorporer concentré de tomates, cumin, paprika et piment. Remuer une minute sans brûler.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-chili-sin-carne-s2",
+        "title": "Mijoter",
+        "text": "Ajouter tomates, eau, haricots et maïs rincés et égouttés. Saler, poivrer et laisser frémir 25 minutes, à couvert entrouvert. Ajouter un peu d’eau si nécessaire.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-chili-sin-carne-s3",
+        "title": "Servir",
+        "text": "Cuire le riz selon le paquet, égoutter et servir avec le chili. Ajuster le piment selon les convives.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-parmentier-lentilles",
+    "title": "Parmentier végétarien aux lentilles et champignons",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "30 min",
+    "cook": "55 min",
+    "rest": "10 min",
+    "difficulty": "Facile",
+    "equipment": "Four\nSaladier\nCasserole\nPlat de cuisson",
+    "notes": "Végétarien, sans bouillon de viande. Lentilles pesées sèches.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-parmentier-lentilles-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "lentilles vertes",
+        "detail": "poids sec",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i1",
+        "quantity": "400",
+        "unit": "g",
+        "name": "champignons de Paris",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i3",
+        "quantity": "200",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i4",
+        "quantity": "2",
+        "unit": "",
+        "name": "gousses d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i5",
+        "quantity": "30",
+        "unit": "g",
+        "name": "concentré de tomates",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i6",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "pommes de terre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i7",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i8",
+        "quantity": "60",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i9",
+        "quantity": "50",
+        "unit": "g",
+        "name": "chapelure",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i10",
+        "quantity": "2",
+        "unit": "branches",
+        "name": "thym",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i11",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i12",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i13",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-parmentier-lentilles-i14",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-parmentier-lentilles-s0",
+        "title": "Cuire les lentilles",
+        "text": "Rincer les lentilles. Les couvrir largement d’eau froide et cuire à petit frémissement environ 25 minutes, selon le paquet, jusqu’à tendreté. Égoutter en gardant un peu de liquide.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-lentilles-s1",
+        "title": "Faire la purée",
+        "text": "En parallèle, cuire les pommes de terre épluchées et coupées à l’eau pendant 20 à 25 minutes. Égoutter, écraser avec le lait chaud, 50 g de beurre, muscade, sel et poivre.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-lentilles-s2",
+        "title": "Préparer la garniture",
+        "text": "Faire revenir oignons et carottes en petits dés dans l’huile 10 minutes. Ajouter champignons émincés, ail et thym ; poursuivre 10 minutes. Incorporer concentré et lentilles ; détendre avec un peu du liquide réservé. Saler, poivrer et retirer les tiges de thym.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-parmentier-lentilles-s3",
+        "title": "Gratiner",
+        "text": "Répartir la garniture dans un plat et couvrir de purée. Ajouter chapelure et 10 g de beurre restants. Cuire 20 à 25 minutes à 200 °C, puis attendre 10 minutes avant de servir.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-soupe-courgettes-kiri",
+    "title": "Soupe de courgettes au Kiri",
+    "category": "Soupe",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole\nMixeur plongeant",
+    "notes": "Végétarien avec un bouillon exclusivement végétal. L’eau reste dans la préparation mais sera exclue automatiquement des courses.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-soupe-courgettes-kiri-i0",
+        "quantity": "1000",
+        "unit": "g",
+        "name": "courgettes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pommes de terre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "oignons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i3",
+        "quantity": "120",
+        "unit": "g",
+        "name": "fromage Kiri",
+        "detail": "environ 6 portions de 20 g ; vérifier le format",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i4",
+        "quantity": "70",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i5",
+        "quantity": "1",
+        "unit": "",
+        "name": "cube de bouillon de légumes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i6",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-soupe-courgettes-kiri-s0",
+        "title": "Préparer",
+        "text": "Laver les courgettes et les couper en morceaux. Éplucher pommes de terre et oignon, puis les couper.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-s1",
+        "title": "Démarrer la cuisson",
+        "text": "Faire fondre l’oignon dans l’huile 5 minutes. Ajouter courgettes et pommes de terre et remuer 2 minutes.",
+        "minutes": "7",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-s2",
+        "title": "Cuire",
+        "text": "Ajouter 70 cl d’eau et le cube de légumes. Couvrir et cuire 20 à 25 minutes, jusqu’à ce que les pommes de terre soient tendres.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-soupe-courgettes-kiri-s3",
+        "title": "Mixer",
+        "text": "Hors du feu, ajouter le Kiri et mixer soigneusement. Détendre avec un peu d’eau chaude si souhaité. Poivrer et goûter avant de saler, le bouillon et le fromage étant déjà salés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-iles-flottantes",
+    "title": "Îles flottantes à la vanille et au caramel",
+    "category": "Dessert",
+    "servings": 6,
+    "prep": "30 min",
+    "cook": "20 min",
+    "rest": "3 h",
+    "difficulty": "Facile",
+    "equipment": "Casserole\nThermomètre\nFouet électrique\nFour\nPlaque",
+    "notes": "Les mêmes 6 œufs fournissent les blancs et les jaunes : aucun œuf supplémentaire à acheter. Les îles sont cuites au four pour éviter le lait de pochage supplémentaire.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-iles-flottantes-i0",
+        "quantity": "6",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-iles-flottantes-i1",
+        "quantity": "75",
+        "unit": "cl",
+        "name": "lait entier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-iles-flottantes-i2",
+        "quantity": "220",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "100 g crème anglaise, 60 g blancs, 60 g caramel",
+        "group": ""
+      },
+      {
+        "id": "famille-iles-flottantes-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse de vanille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-iles-flottantes-i4",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "eau",
+        "detail": "pour le caramel",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-iles-flottantes-s0",
+        "title": "Faire la crème anglaise",
+        "text": "Séparer les œufs. Chauffer le lait avec la gousse fendue et grattée, puis laisser infuser 10 minutes. Fouetter les 6 jaunes avec 100 g de sucre. Verser le lait chaud progressivement en fouettant. Reverser dans la casserole et cuire à feu doux en remuant jusqu’à 82 à 84 °C, sans bouillir. Retirer la gousse.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-iles-flottantes-s1",
+        "title": "Refroidir",
+        "text": "Verser aussitôt la crème anglaise dans un récipient propre placé dans un bain d’eau froide. Remuer, couvrir et réfrigérer au moins 3 heures.",
+        "minutes": "180",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-iles-flottantes-s2",
+        "title": "Cuire les blancs",
+        "text": "Préchauffer le four à 140 °C. Monter les 6 blancs en neige ; incorporer 60 g de sucre progressivement. Former 6 gros nuages sur une plaque couverte de papier cuisson et cuire 10 à 15 minutes. Ils doivent être pris et souples. Laisser refroidir sur la plaque.",
+        "minutes": "12",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-iles-flottantes-s3",
+        "title": "Faire le caramel et dresser",
+        "text": "Chauffer les 60 g de sucre restants avec les 2 cuillères d’eau jusqu’à couleur ambrée, sans toucher le caramel. Répartir la crème anglaise froide, ajouter les blancs puis décorer d’un filet de caramel. Servir.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-creme-brulee",
+    "title": "Crèmes brûlées à la vanille",
+    "category": "Dessert",
+    "servings": 6,
+    "prep": "20 min",
+    "cook": "50 min",
+    "rest": "4 h",
+    "difficulty": "Facile",
+    "equipment": "Four\n6 ramequins\nPlat pour bain-marie\nChalumeau\nPassoire fine",
+    "notes": "Six ramequins larges. Les jaunes sont pesés pour éviter les quantités décimales en unités ; garder les blancs pour une autre préparation. Le bain-marie n’entre pas dans les achats.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-creme-brulee-i0",
+        "quantity": "50",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-brulee-i1",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "lait entier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-brulee-i2",
+        "quantity": "100",
+        "unit": "g",
+        "name": "jaunes d’œufs",
+        "detail": "environ 6 jaunes, poids sans coquille",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-brulee-i3",
+        "quantity": "80",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-brulee-i4",
+        "quantity": "50",
+        "unit": "g",
+        "name": "cassonade",
+        "detail": "pour caraméliser",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-brulee-i5",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse de vanille",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-creme-brulee-s0",
+        "title": "Infuser la vanille",
+        "text": "Chauffer crème et lait avec la gousse fendue et grattée. Couper le feu et laisser infuser 10 minutes. Préchauffer le four à 110 °C.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-brulee-s1",
+        "title": "Préparer l’appareil",
+        "text": "Mélanger doucement les jaunes et le sucre sans faire mousser. Verser le mélange lait-crème chaud progressivement en remuant. Retirer la gousse, filtrer et écumer si nécessaire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-brulee-s2",
+        "title": "Cuire doucement",
+        "text": "Répartir dans 6 ramequins peu profonds. Poser dans un plat et verser de l’eau chaude à mi-hauteur des ramequins pour un bain-marie. Cuire 45 à 60 minutes à 110 °C : les bords doivent être pris et le centre encore légèrement tremblotant.",
+        "minutes": "50",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-brulee-s3",
+        "title": "Refroidir et brûler",
+        "text": "Sortir du bain-marie, laisser tiédir puis réfrigérer au moins 4 heures. Au service, sécher la surface si nécessaire, répartir la cassonade et caraméliser au chalumeau. Attendre une minute pour obtenir la croûte cassante.",
+        "minutes": "240",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-creme-vanille",
+    "title": "Crèmes dessert à la vanille",
+    "category": "Dessert",
+    "servings": 6,
+    "prep": "10 min",
+    "cook": "10 min",
+    "rest": "3 h",
+    "difficulty": "Facile",
+    "equipment": "Casserole\nFouet\n6 pots\nRéfrigérateur",
+    "notes": "Crème dessert sans œufs. Six pots d’environ 150 g.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-creme-vanille-i0",
+        "quantity": "75",
+        "unit": "cl",
+        "name": "lait entier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-vanille-i1",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-vanille-i2",
+        "quantity": "70",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-vanille-i3",
+        "quantity": "45",
+        "unit": "g",
+        "name": "fécule de maïs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-vanille-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse de vanille",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-creme-vanille-s0",
+        "title": "Préparer les ingrédients",
+        "text": "Mélanger sucre et fécule avec environ 15 cl du lait froid prévu. Fendre et gratter la vanille. Chauffer le reste du lait avec la gousse et les graines ; laisser infuser 10 minutes puis retirer la gousse.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-vanille-s1",
+        "title": "Épaissir",
+        "text": "Verser le mélange à la fécule dans le lait vanillé chaud, en fouettant. Porter à petit frémissement et cuire 1 à 2 minutes en remuant, jusqu’à épaississement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-vanille-s2",
+        "title": "Finir la crème",
+        "text": "Hors du feu, incorporer la crème liquide. Mélanger et répartir dans 6 pots propres.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-vanille-s3",
+        "title": "Réfrigérer",
+        "text": "Laisser tiédir, couvrir puis placer au réfrigérateur au moins 3 heures. La texture se raffermit au froid.",
+        "minutes": "180",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
+  },
+  {
+    "id": "famille-creme-chocolat",
+    "title": "Crèmes dessert au chocolat",
+    "category": "Dessert",
+    "servings": 6,
+    "prep": "10 min",
+    "cook": "10 min",
+    "rest": "3 h",
+    "difficulty": "Facile",
+    "equipment": "Casserole\nFouet\n6 pots\nRéfrigérateur",
+    "notes": "Crème dessert sans œufs. Six pots d’environ 150 g.",
+    "source": "Popote — proposition familiale, proportions et préparation détaillées",
+    "photo": "",
+    "photoCredit": "",
+    "ingredients": [
+      {
+        "id": "famille-creme-chocolat-i0",
+        "quantity": "75",
+        "unit": "cl",
+        "name": "lait entier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-chocolat-i1",
+        "quantity": "100",
+        "unit": "g",
+        "name": "chocolat noir pâtissier",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-chocolat-i2",
+        "quantity": "20",
+        "unit": "g",
+        "name": "cacao en poudre non sucré",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-chocolat-i3",
+        "quantity": "60",
+        "unit": "g",
+        "name": "sucre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-chocolat-i4",
+        "quantity": "35",
+        "unit": "g",
+        "name": "fécule de maïs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-creme-chocolat-i5",
+        "quantity": "10",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-creme-chocolat-s0",
+        "title": "Préparer les ingrédients",
+        "text": "Hacher le chocolat. Mélanger sucre, cacao et fécule. Délayer avec environ 15 cl du lait froid prévu, jusqu’à disparition des grumeaux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-chocolat-s1",
+        "title": "Épaissir",
+        "text": "Chauffer les 60 cl de lait restants. Ajouter le mélange cacao-fécule en fouettant. Porter à petit frémissement et cuire 1 à 2 minutes sans cesser de remuer, jusqu’à épaississement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-chocolat-s2",
+        "title": "Finir la crème",
+        "text": "Hors du feu, incorporer le chocolat haché, puis la crème liquide. Mélanger jusqu’à une texture lisse et répartir dans 6 pots propres.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-creme-chocolat-s3",
+        "title": "Réfrigérer",
+        "text": "Laisser tiédir, couvrir puis placer au réfrigérateur au moins 3 heures. La texture se raffermit au froid.",
+        "minutes": "180",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 8,
+    "introducedIn": 8,
+    "updatedAt": "2026-12-23T09:30:00.000Z"
   }
 ]

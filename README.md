@@ -2,7 +2,11 @@
 
 Les bonnes recettes se partagent.
 
-Application web installable, sans compte, avec 50 recettes familiales et 50 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+Application web installable, sans compte, avec 77 recettes familiales et 50 illustrations photographiques générées. Les 27 nouvelles couvertures restent à illustrer. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+
+## 27 nouvelles recettes — version 0.12.0
+
+Plats familiaux, cakes salés et sucrés, entrées, plats végétariens et desserts. Quantités et étapes détaillées dans les fiches ; la tarte au chocolat du PDF est attribuée à Philippe Conticini. Les anciennes fiches, variantes et courses sont conservées. Les nouveaux ingrédients sont rangés par rayon et intégrés à Mon frigo.
 
 ## Mises à jour automatiques — version 0.11.0
 
@@ -30,7 +34,7 @@ Utiliser l’adresse affichée dans Settings → Pages, puis Ajouter à l’écr
 
 ## Mettre à jour
 
-Le projet complet se trouve dans [Popote-sources-v0.11.0.zip](./Popote-sources-v0.11.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
+Le projet complet se trouve dans [Popote-sources-v0.12.0.zip](./Popote-sources-v0.12.0.zip). Décompresser ce fichier, modifier les sources, puis exécuter npm test et npm run build. Remplacer les fichiers du site par le contenu du dossier dist, notamment app.js et sw.js. Aucun paquet à télécharger.
 
 Le site est publié depuis main, dossier racine. Il ne nécessite ni serveur applicatif ni inscription des utilisateurs. Les données personnelles restent dans leur navigateur. Faire des sauvegardes ZIP régulières.
 
