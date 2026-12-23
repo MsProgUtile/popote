@@ -1,5 +1,11 @@
 # Popote
 
+## Version 0.16.3 - Partage natif des recettes
+
+Le bouton « Partager la recette » ouvre directement le menu de partage du système avec le texte complet et les quantités affichées. L’appel reste dans le geste utilisateur, sans préparation asynchrone d’archive. Les ZIP ne sont plus envoyés à Web Share, qui peut refuser ce format. Les annulations restent silencieuses ; une solution de copie et de téléchargement du texte est proposée si le partage natif est indisponible.
+
+L’export ZIP avec photos reste disponible dans « Autres actions de la recette », ainsi que dans les exports groupés et les sauvegardes. Aucun changement de catalogue ni de stockage personnel. Validation : 86 tests, compilation et vérification du cache hors connexion avec les 134 photos.
+
 ## Version 0.16.2 — Filtre Mon frigo et calories
 
 Mises à jour mobiles accélérées : recherche à l’ouverture et au retour dans l’application, contrôle toutes les minutes au premier plan, réutilisation des images inchangées, progression visible et bouton de vérification manuelle. Les minuteurs terminés ne bloquent plus l’actualisation.
