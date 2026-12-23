@@ -1,5 +1,11 @@
 # Popote
 
+## Version 0.16.4 - Fichiers complets et ZIP accessible
+
+Le téléchargement du ZIP avec photos est de nouveau visible directement sur la fiche. Les téléchargements utilisent des liens natifs avec nom de fichier, conservés tant que la fenêtre reste ouverte. Le partage transmet désormais un vrai fichier texte complet (.txt), sans placer la longue recette dans le corps du message susceptible d’être tronqué. Le texte inclut la note d’origine intégrale et les quantités affichées ; le ZIP conserve les données de référence pour l’import.
+
+Le ZIP peut être partagé directement lorsque le navigateur l’autorise. En cas de refus, le lien pour l’enregistrer reste disponible et explique comment le partager depuis les téléchargements du téléphone. Validation : 88 tests, dont un document de plus de 80 000 caractères vérifié intégralement, compilation et cache hors connexion des 134 photos. Catalogue et données personnelles conservés.
+
 ## Version 0.16.3 - Partage natif des recettes
 
 Le bouton « Partager la recette » ouvre directement le menu de partage du système avec le texte complet et les quantités affichées. L’appel reste dans le geste utilisateur, sans préparation asynchrone d’archive. Les ZIP ne sont plus envoyés à Web Share, qui peut refuser ce format. Les annulations restent silencieuses ; une solution de copie et de téléchargement du texte est proposée si le partage natif est indisponible.

@@ -36,3 +36,20 @@ export function invokeRecipeShare(payload, platform = globalThis.navigator) {
     return Promise.resolve(error?.name === 'AbortError' ? 'cancelled' : 'unavailable');
   }
 }
+
+export function recipeTextFile(recipe, people = recipe.servings) {
+  const payload = recipeSharePayload(recipe, people);
+  return new File([payload.text], 'popote-recette.txt', { type: 'text/plain' });
+}
+
+export function supportsFileShare(file, platform = globalThis.navigator) {
+  try { return typeof platform?.share === 'function' && platform.canShare?.({files:[file]}) === true; }
+  catch { return false; }
+}
+
+export function invokeFileShare(file, platform = globalThis.navigator) {
+  // Pass the complete document as an attachment, never as a long message that
+  // Android or the receiving app might truncate. No archive generation here.
+  if (!supportsFileShare(file, platform)) return Promise.resolve('unavailable');
+  return invokeRecipeShare({files:[file]}, platform);
+}
