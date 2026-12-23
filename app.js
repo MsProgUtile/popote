@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.16.1";
+const APP_VERSION="0.16.2";
 
 
 // ----- core.js -----
@@ -508,8 +508,8 @@ function matchFridgeRecipe(recipe,value){
   const items=[...groups.values()],present=items.filter(i=>checked.has(i.key)),missing=items.filter(i=>!checked.has(i.key));
   return {recipe,total:items.length,present,missing,ratio:items.length?present.length/items.length:0};
 }
-function rankFridgeRecipes(recipes,value){
-  return recipes.map(r=>matchFridgeRecipe(r,value)).sort((a,b)=>b.ratio-a.ratio||Number(b.total>0)-Number(a.total>0)||a.missing.length-b.missing.length||a.recipe.title.localeCompare(b.recipe.title,'fr'));
+function rankFridgeRecipes(recipes,value,category=''){
+  return recipes.filter(r=>!category||r.category===category).map(r=>matchFridgeRecipe(r,value)).sort((a,b)=>b.ratio-a.ratio||Number(b.total>0)-Number(a.total>0)||a.missing.length-b.missing.length||a.recipe.title.localeCompare(b.recipe.title,'fr'));
 }
 function addFridgeMissing(shopping,recipes,recipeId,value,servings){
   const recipe=recipes.find(r=>r.id===recipeId);if(!recipe)return reconcileShopping(shopping,recipes);
@@ -520,14 +520,15 @@ function addFridgeMissing(shopping,recipes,recipeId,value,servings){
   else next.selections.push({id:recipeId,servings:Number.isInteger(servings)&&servings>0&&servings<=1000?servings:recipe.servings??1,...(excluded.length?{excluded}: {})});
   return reconcileShopping(next,recipes);
 }
-function fridgeResults(recipes,value,card){
-  const rows=rankFridgeRecipes(recipes,value),available=rows.filter(r=>r.total>0&&!r.missing.length).length;
-  return `<div class="section-heading"><h2>Les recettes de mon frigo <span class="count" role="status">${available} avec tous les ingrédients</span></h2></div><p class="mini-note">Tri par pourcentage d’ingrédients présents, puis par nombre d’ingrédients manquants. Vérifiez les quantités et les précisions des ingrédients dans chaque recette (variété, halal, cuisson…).</p><div class="fridge-results">${rows.map(m=>`<div class="fridge-result"><div class="fridge-score ${m.total&&!m.missing.length?'complete':''}"><strong>${m.total?(m.missing.length?Math.min(99,Math.round(m.ratio*100)):100)+' %':'À compléter'}</strong><span>${m.present.length} / ${m.total} ingrédient${m.total>1?'s':''} présent${m.present.length>1?'s':''}</span></div>${card(m.recipe)}<div class="fridge-missing">${m.total?(m.missing.length?`<p><strong>Il manque :</strong> ${m.missing.map(i=>esc(i.name)).join(', ')}.</p><button class="button secondary small" data-action="fridge-missing" data-id="${esc(m.recipe.id)}">Ajouter les manquants aux courses</button>`:'<p class="fridge-ready">Tous les ingrédients sont présents. Vérifiez les quantités avant de cuisiner.</p>'):'<p>Cette recette ne contient pas d’ingrédient à comparer.</p>'}</div></div>`).join('')||'<p class="prose">Ajoutez une recette pour retrouver ses ingrédients ici.</p>'}</div>`;
+function fridgeResults(recipes,value,card,recipeCategory=''){
+  const rows=rankFridgeRecipes(recipes,value,recipeCategory),available=rows.filter(r=>r.total>0&&!r.missing.length).length;
+  return `<div class="section-heading"><h2>Les recettes de mon frigo <span class="count" role="status">${available} avec tous les ingrédients</span></h2></div><p class="mini-note">Tri par pourcentage d’ingrédients présents, puis par nombre d’ingrédients manquants. Vérifiez les quantités et les précisions des ingrédients dans chaque recette (variété, halal, cuisson…).</p><div class="fridge-results">${rows.map(m=>`<div class="fridge-result"><div class="fridge-score ${m.total&&!m.missing.length?'complete':''}"><strong>${m.total?(m.missing.length?Math.min(99,Math.round(m.ratio*100)):100)+' %':'À compléter'}</strong><span>${m.present.length} / ${m.total} ingrédient${m.total>1?'s':''} présent${m.present.length>1?'s':''}</span></div>${card(m.recipe)}<div class="fridge-missing">${m.total?(m.missing.length?`<p><strong>Il manque :</strong> ${m.missing.map(i=>esc(i.name)).join(', ')}.</p><button class="button secondary small" data-action="fridge-missing" data-id="${esc(m.recipe.id)}">Ajouter les manquants aux courses</button>`:'<p class="fridge-ready">Tous les ingrédients sont présents. Vérifiez les quantités avant de cuisiner.</p>'):'<p>Cette recette ne contient pas d’ingrédient à comparer.</p>'}</div></div>`).join('')||(recipeCategory?'<p class="prose">Aucune recette dans cette catégorie.</p>':'<p class="prose">Ajoutez une recette pour retrouver ses ingrédients ici.</p>')}</div>`;
 }
-function fridgePage(recipes,value,icon,card,query='',pickerOpen=true){
+function fridgePage(recipes,value,icon,card,query='',pickerOpen=true,recipeCategory=''){
   const fridge=cleanFridge(value),checked=new Set(fridge.checked),items=fridgeCatalog(recipes).filter(i=>fridge.includeCondiments||!i.condiment);
+  const categories=[...new Set([...CATEGORIES,...recipes.map(r=>r.category).filter(Boolean)])];
   let category=null;
-  return `<main id="main" class="fridge-page"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><span class="eyebrow">Cuisiner avec ce que j’ai</span><h1>Mon frigo</h1><p class="prose">Cochez les ingrédients que vous avez au frigo ou dans les placards. Retrouvez les recettes les plus proches, sans saisir de quantités.</p><button type="button" class="button ghost small" data-action="fridge-reset">Réinitialiser mon frigo</button><label class="check-row fridge-condiments"><input type="checkbox" id="fridge-condiments" ${fridge.includeCondiments?'checked':''}><span>Vérifier aussi les condiments</span></label><p class="mini-note">Par défaut : sel, poivre, épices sèches, huiles et vinaigres courants ignorés. La crème, le beurre, le bouillon, l’ail, les sauces et les herbes fraîches restent à vérifier.</p><div class="fridge-layout"><details id="fridge-picker" class="recipe-section" ${pickerOpen?'open':''}><summary>Ce que j’ai chez moi <span id="fridge-count" class="count">${items.filter(i=>checked.has(i.key)).length} / ${items.length} cochés</span></summary><label class="field">Rechercher un ingrédient<input type="search" id="fridge-search" value="${esc(query)}" placeholder="Ex. œufs, lait, oignons" autocomplete="off"></label><div class="fridge-inventory">${items.map(item=>{const heading=item.category!==category?`<h3 class="fridge-category" data-fridge-category="${esc(item.category)}">${esc(item.category)}</h3>`:'';category=item.category;return heading+`<label class="check-row" data-fridge-filter="${esc(fold(item.name+' '+item.key))}" data-fridge-row-category="${esc(item.category)}"><input type="checkbox" data-fridge-key="${esc(item.key)}" ${checked.has(item.key)?'checked':''}><span>${esc(item.name)}</span></label>`;}).join('')}</div><p id="fridge-no-match" class="mini-note" hidden>Aucun ingrédient ne correspond.</p><button class="button secondary small" data-action="fridge-ready">Voir les recettes</button><p class="mini-note">Vos cases sont mémorisées sur cet appareil et incluses dans les sauvegardes complètes. Aucune quantité n’est déduite automatiquement.</p></details><section id="fridge-results" aria-label="Recettes classées par ingrédients présents">${fridgeResults(recipes,fridge,card)}</section></div></main>`;
+  return `<main id="main" class="fridge-page"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><span class="eyebrow">Cuisiner avec ce que j’ai</span><h1>Mon frigo</h1><p class="prose">Cochez les ingrédients que vous avez au frigo ou dans les placards. Retrouvez les recettes les plus proches, sans saisir de quantités.</p><button type="button" class="button ghost small" data-action="fridge-reset">Réinitialiser mon frigo</button><label class="check-row fridge-condiments"><input type="checkbox" id="fridge-condiments" ${fridge.includeCondiments?'checked':''}><span>Vérifier aussi les condiments</span></label><p class="mini-note">Par défaut : sel, poivre, épices sèches, huiles et vinaigres courants ignorés. La crème, le beurre, le bouillon, l’ail, les sauces et les herbes fraîches restent à vérifier.</p><label class="field fridge-recipe-filter">Type de recette<select id="fridge-recipe-category"><option value="">Toutes les recettes</option>${categories.map(c=>`<option value="${esc(c)}" ${c===recipeCategory?'selected':''}>${esc(c)}</option>`).join('')}</select></label><div class="fridge-layout"><details id="fridge-picker" class="recipe-section" ${pickerOpen?'open':''}><summary>Ce que j’ai chez moi <span id="fridge-count" class="count">${items.filter(i=>checked.has(i.key)).length} / ${items.length} cochés</span></summary><label class="field">Rechercher un ingrédient<input type="search" id="fridge-search" value="${esc(query)}" placeholder="Ex. œufs, lait, oignons" autocomplete="off"></label><div class="fridge-inventory">${items.map(item=>{const heading=item.category!==category?`<h3 class="fridge-category" data-fridge-category="${esc(item.category)}">${esc(item.category)}</h3>`:'';category=item.category;return heading+`<label class="check-row" data-fridge-filter="${esc(fold(item.name+' '+item.key))}" data-fridge-row-category="${esc(item.category)}"><input type="checkbox" data-fridge-key="${esc(item.key)}" ${checked.has(item.key)?'checked':''}><span>${esc(item.name)}</span></label>`;}).join('')}</div><p id="fridge-no-match" class="mini-note" hidden>Aucun ingrédient ne correspond.</p><button class="button secondary small" data-action="fridge-ready">Voir les recettes</button><p class="mini-note">Vos cases sont mémorisées sur cet appareil et incluses dans les sauvegardes complètes. Aucune quantité n’est déduite automatiquement.</p></details><section id="fridge-results" aria-label="Recettes classées par ingrédients présents">${fridgeResults(recipes,fridge,card,recipeCategory)}</section></div></main>`;
 }
 
 
@@ -682,7 +683,7 @@ function createAutoUpdates({canApply,settle,reload,schedule=callback=>setTimeout
 
 
 // ----- app.js -----
-let fridgeSearch='',fridgePickerOpen=true;
+let fridgeSearch='',fridgePickerOpen=true,fridgeRecipeCategory='';
 let shoppingPickerOpen=false,shoppingSearch='';
 const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./styles.css',import.meta.url).href;document.head.append(style);
 const base=new URL('./',import.meta.url);
@@ -786,7 +787,7 @@ function filterFridgeInventory(){
   const empty=document.querySelector('#fridge-no-match');if(empty)empty.hidden=rows.some(row=>!row.hidden);
 }
 function refreshFridgeResults(){
-  document.querySelector('#fridge-results').innerHTML=fridgeResults(state.recipes,state.fridge,card);
+  document.querySelector('#fridge-results').innerHTML=fridgeResults(state.recipes,state.fridge,card,fridgeRecipeCategory);
   const f=cleanFridge(state.fridge),items=fridgeCatalog(state.recipes).filter(i=>f.includeCondiments||!i.condiment);
   document.querySelector('#fridge-count').textContent=items.filter(i=>f.checked.includes(i.key)).length+' / '+items.length+' cochés';
 }
@@ -795,7 +796,7 @@ function render(){
     if(!draft){const original=state.recipes.find(r=>r.id===route.split('/')[1]);draft=original?clone(original):blankRecipe();pendingImages=new Map();dirty=false;}
     app.innerHTML=header()+editor()+nav();
   } else if(route==='fridge'){
-    app.innerHTML=header()+fridgePage(state.recipes,state.fridge,icon,card,fridgeSearch,fridgePickerOpen)+nav();filterFridgeInventory();
+    app.innerHTML=header()+fridgePage(state.recipes,state.fridge,icon,card,fridgeSearch,fridgePickerOpen,fridgeRecipeCategory)+nav();filterFridgeInventory();
   } else if(route==='shopping'){
     app.innerHTML=header()+shoppingPage(state.recipes,state.shopping,icon,shoppingPickerOpen,shoppingSearch)+nav();
     for(const row of document.querySelectorAll('[data-shop-filter]'))row.hidden=!row.dataset.shopFilter.includes(fold(shoppingSearch));
@@ -973,6 +974,7 @@ document.addEventListener('input',event=>{
 document.addEventListener('change',async event=>{
   const el=event.target;
   try{
+    if(el.id==='fridge-recipe-category'){fridgeRecipeCategory=el.value;refreshFridgeResults();return;}
     if(el.hasAttribute('data-fridge-key')||el.id==='fridge-condiments'){
       const key=el.dataset.fridgeKey,checked=el.checked;fridgePickerOpen=document.querySelector('#fridge-picker')?.open??true;
       await commit(next=>{const f=cleanFridge(next.fridge);if(key)f.checked=checked?[...new Set([...f.checked,key])]:f.checked.filter(k=>k!==key);else f.includeCondiments=checked;next.fridge=f;});

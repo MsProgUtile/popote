@@ -81,3 +81,6 @@ dialog.photo-viewer{width:min(1100px,calc(100% - 24px));max-height:94dvh;padding
 :root[data-display-size=xlarge] .form-grid{grid-template-columns:1fr}
 }
 @media print{:root[data-display-size]{font-size:100%}}
+
+
+.fridge-recipe-filter{max-width:24rem;margin:20px 0 0}

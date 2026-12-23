@@ -8,7 +8,7 @@ import { exportArchive, importArchive } from './archive.js';
 import { CATALOG_REVISION, updateCatalog } from './catalog.js';
 import { cleanShopping, reconcileShopping, buildShoppingList, shoppingPage, shoppingText } from './shopping.js';
 import { cleanFridge, fridgePage, fridgeResults, fridgeCatalog, fridgeMatchesSearch, addFridgeMissing } from './fridge.js';
-let fridgeSearch='',fridgePickerOpen=true;
+let fridgeSearch='',fridgePickerOpen=true,fridgeRecipeCategory='';
 let shoppingPickerOpen=false,shoppingSearch='';
 const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./styles.css',import.meta.url).href;document.head.append(style);
 const base=new URL('../',import.meta.url);
@@ -112,7 +112,7 @@ function filterFridgeInventory(){
   const empty=document.querySelector('#fridge-no-match');if(empty)empty.hidden=rows.some(row=>!row.hidden);
 }
 function refreshFridgeResults(){
-  document.querySelector('#fridge-results').innerHTML=fridgeResults(state.recipes,state.fridge,card);
+  document.querySelector('#fridge-results').innerHTML=fridgeResults(state.recipes,state.fridge,card,fridgeRecipeCategory);
   const f=cleanFridge(state.fridge),items=fridgeCatalog(state.recipes).filter(i=>f.includeCondiments||!i.condiment);
   document.querySelector('#fridge-count').textContent=items.filter(i=>f.checked.includes(i.key)).length+' / '+items.length+' cochés';
 }
@@ -121,7 +121,7 @@ function render(){
     if(!draft){const original=state.recipes.find(r=>r.id===route.split('/')[1]);draft=original?clone(original):blankRecipe();pendingImages=new Map();dirty=false;}
     app.innerHTML=header()+editor()+nav();
   } else if(route==='fridge'){
-    app.innerHTML=header()+fridgePage(state.recipes,state.fridge,icon,card,fridgeSearch,fridgePickerOpen)+nav();filterFridgeInventory();
+    app.innerHTML=header()+fridgePage(state.recipes,state.fridge,icon,card,fridgeSearch,fridgePickerOpen,fridgeRecipeCategory)+nav();filterFridgeInventory();
   } else if(route==='shopping'){
     app.innerHTML=header()+shoppingPage(state.recipes,state.shopping,icon,shoppingPickerOpen,shoppingSearch)+nav();
     for(const row of document.querySelectorAll('[data-shop-filter]'))row.hidden=!row.dataset.shopFilter.includes(fold(shoppingSearch));
@@ -299,6 +299,7 @@ document.addEventListener('input',event=>{
 document.addEventListener('change',async event=>{
   const el=event.target;
   try{
+    if(el.id==='fridge-recipe-category'){fridgeRecipeCategory=el.value;refreshFridgeResults();return;}
     if(el.hasAttribute('data-fridge-key')||el.id==='fridge-condiments'){
       const key=el.dataset.fridgeKey,checked=el.checked;fridgePickerOpen=document.querySelector('#fridge-picker')?.open??true;
       await commit(next=>{const f=cleanFridge(next.fridge);if(key)f.checked=checked?[...new Set([...f.checked,key])]:f.checked.filter(k=>k!==key);else f.includeCondiments=checked;next.fridge=f;});

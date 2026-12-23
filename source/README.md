@@ -1,5 +1,10 @@
 # Popote
 
+## Version 0.16.2 — Filtrer les recettes de Mon frigo
+
+Le filtre « Type de recette » propose toutes les recettes ou une catégorie (entrée, plat principal, dessert, soupe, sauce, etc.), y compris les catégories personnelles. Le classement et le nombre de recettes réalisables portent sur la catégorie choisie. Les ingrédients cochés et les données du carnet sont conservés.
+
+
 ## Version 0.16.1 — 134 recettes illustrées
 
 55 nouvelles couvertures générées par IA et optimisées en JPEG. La révision de catalogue 12 remplit uniquement les couvertures absentes des fiches et variantes de la révision 11 ; elle conserve les photos personnelles, les modifications et les suppressions. Les 134 images sont incluses dans le cache hors connexion.

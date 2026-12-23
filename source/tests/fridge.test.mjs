@@ -1,13 +1,33 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { fridgeKey, fridgeMatchesSearch, isFridgeCondiment, cleanFridge, fridgeCatalog, matchFridgeRecipe, rankFridgeRecipes, addFridgeMissing, fridgePage } from '../src/fridge.js';
+import { fridgeKey, fridgeMatchesSearch, isFridgeCondiment, cleanFridge, fridgeCatalog, matchFridgeRecipe, rankFridgeRecipes, addFridgeMissing, fridgePage, fridgeResults } from '../src/fridge.js';
 import { buildShoppingList, cleanShopping, shoppingText, reconcileShopping } from '../src/shopping.js';
 import { exportArchive } from '../src/archive.js';
 import { readZip } from '../src/zip.js';
 const ing=(name,id=name,quantity='1',unit='')=>({id,name,quantity,unit,detail:'',group:''});
 const recipe=(id,ingredients)=>({id,title:id,servings:4,ingredients,steps:[]});
 const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
+
+test('le filtre du frigo limite le classement et le compteur à la catégorie choisie sans modifier les cases',()=>{
+  const pantry={checked:['lait'],includeCondiments:false},snapshot=structuredClone(pantry);
+  const rows=[{...recipe('entree',[ing('lait')]),category:'Entrée'},{...recipe('dessert-incomplet',[ing('lait'),ing('farine')]),category:'Dessert'},{...recipe('dessert-pret',[ing('lait')]),category:'Dessert'}];
+  assert.deepEqual(rankFridgeRecipes(rows,pantry,'Dessert').map(m=>m.recipe.id),['dessert-pret','dessert-incomplet']);
+  const html=fridgeResults(rows,pantry,r=>`<article>${r.id}</article>`,'Dessert');
+  assert.ok(html.includes('1 avec tous les ingrédients'));assert.ok(!html.includes('<article>entree</article>'));
+  assert.equal(rankFridgeRecipes(recipes,pantry).length,134);
+  assert.deepEqual(pantry,snapshot);assert.ok(fridgeResults(rows,pantry,()=>'', 'Soupe').includes('Aucune recette dans cette catégorie.'));
+});
+
+test('le filtre propose toutes les catégories et les catégories personnelles en conservant tout l’inventaire',()=>{
+  const own={...recipe('perso',[ing('ingrédient personnel')]),category:'Brunch <maison>'},all=[...recipes,own];
+  const page=fridgePage(all,{checked:['lait']},()=>'',r=>`<article>${r.id}</article>`,'',true,own.category);
+  assert.ok(page.includes('Type de recette'));assert.ok(page.includes('<option value="">Toutes les recettes</option>'));
+  for(const category of ['Entrée','Plat principal','Dessert','Soupe','Sauce'])assert.ok(page.includes(`value="${category}"`));
+  assert.ok(page.includes('value="Brunch &lt;maison&gt;" selected'));assert.ok(page.includes('ingrédient personnel'));
+  assert.ok(page.includes('<article>perso</article>'));assert.ok(!page.includes('<article>popote-016-0</article>'));
+  assert.deepEqual(rankFridgeRecipes(all,{},own.category).map(m=>m.recipe.id),['perso']);
+});
 
 test('regroupe les pluriels et formes équivalentes sans confondre les aliments distincts',()=>{
   for(const [a,b] of [['œufs','oeuf'],['Gousses d’ail','ail'],['Petite carotte','carottes'],['gros oignon rouge','petit oignon rouge'],['filets de poulet','blancs de poulet'],['beurre doux mou','beurre'],['pommes de terre à chair ferme','pommes de terre à purée'],['bouquet de coriandre','coriandre'],['très grosses tomates à farcir','tomates']])assert.equal(fridgeKey(a),fridgeKey(b));
@@ -90,3 +110,4 @@ test('la recherche distingue œufs et bœuf, accepte accents, préfixes et noms 
   assert.ok(fridgeMatchesSearch('豆腐','豆'));
   assert.ok(fridgeMatchesSearch('Beurre beurre',''));
 });
+
