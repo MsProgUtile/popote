@@ -39,3 +39,25 @@ jobs:
           }
           console.log('Verified '+await verify('source/dist')+' published files against the build.');
           JS
+      - name: Verify live GitHub Pages assets
+        if: github.ref == 'refs/heads/main'
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          const names=['index.html','app.js','styles.css','sw.js','seeds.json','catalog-legacy.json'];
+          const expected=new Map(await Promise.all(names.map(async name=>[name,await fs.readFile(name)])));
+          let last;
+          for(let attempt=0;attempt<12;attempt++){
+            try{
+              for(const name of names){
+                const response=await fetch('https://msprogutile.github.io/popote/'+name+'?verify='+process.env.GITHUB_SHA,{signal:AbortSignal.timeout(20000),headers:{'Cache-Control':'no-cache'}});
+                if(!response.ok)throw Error(name+': HTTP '+response.status);
+                const bytes=Buffer.from(await response.arrayBuffer());
+                if(!bytes.equals(expected.get(name)))throw Error(name+' is not the expected published build yet');
+              }
+              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.6 build.');
+              process.exit(0);
+            }catch(error){last=error;console.log('Waiting for Pages: '+error.message);if(attempt<11)await new Promise(resolve=>setTimeout(resolve,10000));}
+          }
+          throw last;
+          JS
