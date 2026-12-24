@@ -41,6 +41,9 @@ function repairMousseDuplicate(next,legacy,revised){
   for(const variant of [...next.recipes]){
     if(variant.id===id||variant.catalogOriginalId!==id||variant.catalogRevision!==13||!sameRecipeContent(variant,latest))continue;
     if(variant.photo&&variant.photo!==latest.photo)continue;
+    if(variant.photoCredit&&variant.photoCredit!==latest.photoCredit&&variant.photoCredit!==original.photoCredit)continue;
+    const originalPeople=next.progress?.[id]?.servings,variantPeople=next.progress?.[variant.id]?.servings;
+    if(originalPeople!=null&&variantPeople!=null&&originalPeople!==variantPeople)continue;
     const selections=next.shopping?.selections??[];
     // Keep an ambiguous plan intact instead of guessing how two selections combine.
     if(selections.some(s=>s.id===id)&&selections.some(s=>s.id===variant.id))continue;
