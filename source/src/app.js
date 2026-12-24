@@ -1,4 +1,5 @@
 import './core.js';
+import { createLayoutPreference } from './layout.js';
 import { createAutoUpdates, createUpdateChecks, hasUnfinishedTimers } from './updates.js';
 import { APP_VERSION } from './version.js';
 import { BRAND, CATEGORIES, uid, fold, esc, clone, blankRecipe, newProgress, ingredientLine, matches, move, clock, validateRecipe } from './core.js';
@@ -60,7 +61,8 @@ function commit(mutator,additions=new Map()){
     for(const id of removed){images.delete(id);if(urls.has(id))URL.revokeObjectURL(urls.get(id));urls.delete(id);}
   }).finally(()=>{pendingWrites--;});queue=task.catch(()=>{});return task;
 }
-function getRecipe(){return state.recipes.find(r=>r.id===route.split('/')[1]);}
+function resolveRecipeId(id){const seen=new Set();while(state.recipeAliases?.[id]&&!seen.has(id)){seen.add(id);id=state.recipeAliases[id];}return id;}
+function getRecipe(){return state.recipes.find(r=>r.id===resolveRecipeId(route.split('/')[1]));}
 function progressFor(id){return state.progress[id]??newProgress();}
 function allCategories(){return [...new Set([...CATEGORIES,...state.categories,...state.recipes.map(r=>r.category)])].filter(Boolean);}
 function placeholder(recipe){return `<div class="placeholder ${recipe.category==='Dessert'?'dessert':recipe.category==='Soupe'?'soup':''}">${icon(recipe.category==='Dessert'?'cake':'pot')}</div>`;}
@@ -92,7 +94,7 @@ photoViewer.addEventListener('close',()=>{
   document.body.classList.remove('photo-viewing');photoViewer.querySelector('img').removeAttribute('src');
   if(photoOpener?.isConnected)photoOpener.focus({preventScroll:true});photoOpener=null;
 });
-function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span><button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header><div id="app-update-status" class="update-notice" role="status" aria-live="polite" ${updateMessage?'':'hidden'}>${esc(updateMessage)}</div>`;}
+function header(){return `<header class="app-header"><div class="header-inner"><button class="brand" data-action="home" aria-label="Popote, accueil"><img src="${base}icon.svg" alt=""><span class="brand-name">${BRAND.name}</span></button><span class="brand-sub">Le carnet à partager</span><div class="header-actions"><button class="icon-button wide-favorites" data-action="favorites" aria-label="Mes favoris">${icon('heart')}</button><button class="icon-button" data-action="fridge" aria-label="Mon frigo">${icon('fridge')}</button><button class="icon-button" data-action="shopping" aria-label="Ma liste de courses">${icon('cart')}</button><span class="pill ${navigator.onLine?'online':'offline'}" id="network"><span class="dot"></span>${navigator.onLine?'Votre carnet, toujours avec vous':'Hors connexion'}</span><button class="icon-button" data-action="settings" aria-label="Sauvegarde et réglages">${icon('settings')}</button><button class="button" data-action="new">${icon('plus')} Une recette</button></div></div></header><div id="app-update-status" class="update-notice" role="status" aria-live="polite" ${updateMessage?'':'hidden'}>${esc(updateMessage)}</div>`;}
 function nav(){return `<nav class="bottom-nav" aria-label="Navigation principale"><button data-action="home" class="${!favoritesOnly&&!draft&&route==='home'?'active':''}">${icon('book')}Mon carnet</button><button data-action="favorites" class="${favoritesOnly?'active':''}">${icon('heart')}Favoris</button><button data-action="new" class="add-nav">${icon('plus')}Créer</button><button data-action="fridge" class="${route==='fridge'?'active':''}">${icon('fridge')}Mon frigo</button><button data-action="settings">${icon('more')}Plus</button></nav>`;}
 function card(r){return `<article class="recipe-card"><div class="recipe-link">${photo(r,'recipe-thumb')}<a class="recipe-info" href="#recipe/${esc(r.id)}" data-nav><span class="category-label">${esc(r.category)}</span><h3>${esc(r.title)}</h3><div class="recipe-meta">${r.prep||r.cook?`<span>${icon('clock')}${esc(r.prep||r.cook)}</span>`:''}<span>${icon('people')}${r.servings?`${r.servings} pers.`:'À préciser'}</span>${energyBadge(r)}</div></a></div><button class="favorite ${state.favorites.includes(r.id)?'selected':''}" data-action="favorite" data-id="${esc(r.id)}" aria-label="${state.favorites.includes(r.id)?'Retirer des favoris':'Ajouter aux favoris'} : ${esc(r.title)}" aria-pressed="${state.favorites.includes(r.id)}">${icon('heart')}</button></article>`;}
 function filtered(){return state.recipes.filter(r=>matches(r,search,category,favoritesOnly,state.favorites)).sort((a,b)=>a.title.localeCompare(b.title,'fr'));}
@@ -120,7 +122,7 @@ function refreshFridgeResults(){
 }
 function render(){
   if(route.startsWith('edit/')||route==='new'){
-    if(!draft){const original=state.recipes.find(r=>r.id===route.split('/')[1]);draft=original?clone(original):blankRecipe();pendingImages=new Map();dirty=false;}
+    if(!draft){const original=state.recipes.find(r=>r.id===resolveRecipeId(route.split('/')[1]));draft=original?clone(original):blankRecipe();pendingImages=new Map();dirty=false;}
     app.innerHTML=header()+editor()+nav();
   } else if(route==='fridge'){
     app.innerHTML=header()+fridgePage(state.recipes,state.fridge,icon,card,fridgeSearch,fridgePickerOpen,fridgeRecipeCategory)+nav();filterFridgeInventory();
@@ -216,6 +218,7 @@ function showImport(incoming){
   });
 }
 function exportSelection(){dialogForm('Quelles recettes partager ?',`<p>Les photos voyagent avec les recettes dans un seul ZIP.</p><div class="dialog-list">${state.recipes.map(r=>`<label class="check-row"><input type="checkbox" name="recipe" value="${esc(r.id)}"><span>${esc(r.title)}</span></label>`).join('')}</div>`,'Préparer le ZIP',async data=>{const ids=data.getAll('recipe'),recipes=state.recipes.filter(r=>ids.includes(r.id));if(!recipes.length)throw new Error('Choisissez au moins une recette.');await exportRecipes(recipes);return false;});}
+const layoutPreference=createLayoutPreference(document.documentElement);
 const displaySizes=['normal','large','xlarge'];
 function applyDisplaySize(value){
  const size=displaySizes.includes(value)?value:'large';
@@ -226,7 +229,10 @@ let savedDisplaySize='large';
 try{savedDisplaySize=localStorage.getItem('popote-display-size')||'large';}catch{}
 applyDisplaySize(savedDisplaySize);
 function settings(){
-  const form=dialogForm('Votre carnet, à votre façon',`<label class="field">Taille de l’affichage<select id="display-size"><option value="normal">Normal</option><option value="large">Grand (recommandé)</option><option value="xlarge">Très grand</option></select></label><p class="mini-note">Votre choix est appliqué immédiatement et mémorisé sur cet appareil.</p><div class="settings-options"><button type="button" class="button secondary" data-setting="update">Vérifier les mises à jour</button><button type="button" class="button secondary" data-setting="backup">${icon('download')}Sauvegarder tout mon carnet</button><button type="button" class="button ghost" data-setting="import">${icon('upload')}Importer ou restaurer un ZIP</button><button type="button" class="button ghost" data-setting="categories">${icon('book')}Gérer mes catégories</button><button type="button" class="button ghost" data-setting="install">${icon('phone')}Installer sur mon téléphone</button><button type="button" class="button ghost" data-setting="help">${icon('leaf')}Comment ça marche ?</button></div><p class="mini-note" style="margin-top:20px">Sans compte. Vos recettes et vos photos restent dans ce navigateur. Une sauvegarde ZIP permet de changer de téléphone ou de récupérer le carnet si les données du site sont effacées.</p><p class="version">Popote · version ${esc(APP_VERSION)} · Application web</p>`,null,null,{cancel:'Fermer'});
+  const form=dialogForm('Votre carnet, à votre façon',`<label class="field">Présentation<select id="layout-mode"><option value="auto">Automatique</option><option value="mobile">Mobile — barre du bas</option><option value="wide">Large — commandes en haut</option></select></label><p class="mini-note">Automatique suit la largeur de la fenêtre. Mobile garde la barre du bas et une seule colonne. Large utilise les commandes du haut et une grille quand la place le permet.</p><label class="field">Taille de l’affichage<select id="display-size"><option value="normal">Normal</option><option value="large">Grand (recommandé)</option><option value="xlarge">Très grand</option></select></label><p class="mini-note">Votre choix est appliqué immédiatement et mémorisé sur cet appareil.</p><div class="settings-options"><button type="button" class="button secondary" data-setting="update">Vérifier les mises à jour</button><button type="button" class="button secondary" data-setting="backup">${icon('download')}Sauvegarder tout mon carnet</button><button type="button" class="button ghost" data-setting="import">${icon('upload')}Importer ou restaurer un ZIP</button><button type="button" class="button ghost" data-setting="categories">${icon('book')}Gérer mes catégories</button><button type="button" class="button ghost" data-setting="install">${icon('phone')}Installer sur mon téléphone</button><button type="button" class="button ghost" data-setting="help">${icon('leaf')}Comment ça marche ?</button></div><p class="mini-note" style="margin-top:20px">Sans compte. Vos recettes et vos photos restent dans ce navigateur. Une sauvegarde ZIP permet de changer de téléphone ou de récupérer le carnet si les données du site sont effacées.</p><p class="version">Popote · version ${esc(APP_VERSION)} · Application web</p>`,null,null,{cancel:'Fermer'});
+  const layoutSelect=form.querySelector('#layout-mode');
+  layoutSelect.value=layoutPreference.get();
+  layoutSelect.onchange=()=>layoutPreference.set(layoutSelect.value);
   const displaySelect=form.querySelector('#display-size');
   displaySelect.value=document.documentElement.dataset.displaySize;
   displaySelect.onchange=()=>applyDisplaySize(displaySelect.value);

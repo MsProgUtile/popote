@@ -1,0 +1,41 @@
+name: Validate Popote
+on:
+  push:
+    branches: [main, fix/layout-and-mousse-0166]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Tests
+        working-directory: source
+        run: npm test
+      - name: Build and verify offline
+        working-directory: source
+        run: |
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Verify published files match the build
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import assert from 'node:assert/strict';
+          async function verify(dir,prefix=''){
+            let count=0;
+            for(const item of await fs.readdir(dir,{withFileTypes:true})){
+              const rel=prefix+item.name,path=dir+'/'+item.name;
+              if(item.isDirectory())count+=await verify(path,rel+'/');
+              else{assert.deepEqual(await fs.readFile(path),await fs.readFile(rel),rel+' differs from the build');count++;}
+            }
+            return count;
+          }
+          console.log('Verified '+await verify('source/dist')+' published files against the build.');
+          JS

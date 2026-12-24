@@ -1,5 +1,12 @@
 # Popote
 
+## Version 0.16.6 - Présentation au choix et doublon de mousse
+
+Les réglages proposent Automatique, Mobile (barre du bas, une colonne) et Large (commandes en haut, grille selon la place). Ce choix est indépendant de la taille des caractères, mémorisé sur cet appareil et disponible hors connexion.
+
+Les mises à jour comparent le contenu culinaire en ignorant les identifiants et dates techniques. Une couverture personnelle est conservée. La révision 14 réunit uniquement le doublon de mousse créé par la correction précédente lorsque les deux contenus sont reconnus : les favoris, cases cochées, portions et liens vers la fiche sont transférés. Les vraies variantes, créations manuelles, couvertures différentes et sélections doubles ambiguës restent intactes.
+
+
 ## Version 0.16.5 - Affichage mobile et mousse familiale
 
 Les catégories gardent la largeur de leur texte dans la barre défilante, y compris avec de grandes polices. Le redimensionnement automatique du texte mobile est stabilisé sans désactiver le zoom ou les tailles d’affichage de Popote. Les raccourcis frigo et courses passent à la ligne quand la largeur manque.

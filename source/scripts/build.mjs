@@ -10,7 +10,7 @@ await fs.cp('public', root, { recursive:true });
 // Source modules stay separate in the development project.
 const {version}=JSON.parse(await fs.readFile('package.json','utf8'));
 await fs.writeFile('src/version.js',`export const APP_VERSION=${JSON.stringify(version)};\n`);
-const moduleOrder=['version','core','nutrition','db','images','zip','shopping-categories','ingredient-names','shopping','fridge','archive','catalog','updates','sharing','app'];
+const moduleOrder=['version','core','nutrition','db','images','zip','shopping-categories','ingredient-names','shopping','fridge','archive','catalog','updates','sharing','layout','app'];
 let bundle='// Popote — bundle généré depuis les modules sources.\n';
 for(const name of moduleOrder){
   let code=await fs.readFile(`src/${name}.js`,'utf8');
