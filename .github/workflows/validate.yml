@@ -1,0 +1,36 @@
+name: Validate Popote
+on:
+  push:
+    branches: [main, fix/layout-and-mousse-0166]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Tests
+        working-directory: source
+        run: npm test
+      - name: Build and verify offline
+        working-directory: source
+        run: |
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Report built public assets
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          for(const name of ['app.js','styles.css','sw.js']){
+            const path='source/dist/'+name,bytes=fs.readFileSync(path);
+            console.log('POPOTE_GIT '+name+' '+execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim());
+            for(const chunk of bytes.toString('base64').match(/.{1,4096}/g)||[])console.log('POPOTE_B64 '+name+' '+chunk);
+          }
+          JS
