@@ -56,7 +56,7 @@ dialog.photo-viewer{width:min(1100px,calc(100% - 24px));max-height:94dvh;padding
 :root[data-display-size=large]{font-size:118.75%;--touch:52px;--check:28px}
 :root[data-display-size=xlarge]{font-size:137.5%;--touch:60px;--check:34px}
 .button,.button.small,.icon-button,.round,.chip,.text-button,.favorite,.row-actions button,.serving-control button,.timer-buttons button,.update-button{min-height:var(--touch);min-width:var(--touch)}
-.button,.button.small,.detail-actions .button,.photo-actions .button,.shopping-invite .button,.kitchen-bar button{font-size:1rem;white-space:normal;overflow-wrap:anywhere}
+.button,.button.small,.detail-actions .button,.photo-actions .button,.shopping-invite .button,.kitchen-bar button{font-size:1rem;white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none}
 .check-row,.shopping-recipe .check-row,.fridge-inventory .check-row,.step-actions .check-row,.dialog-list .check-row,.prose,.field input,.field select,.field textarea{font-size:1rem}
 .check-row{min-height:var(--touch);align-items:center;gap:.7rem;padding:.7rem 0}
 .check-row input,.step-actions .check-row input{width:var(--check);height:var(--check);border:2px solid #718477;flex-shrink:0}
@@ -113,3 +113,18 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 :root[data-layout=wide] .save-bar{bottom:16px}
 :root[data-layout=wide] .timer-dock{bottom:20px}
 @media print{.wide-favorites{display:none!important}}
+
+/* Keep whole button words readable, and move actions to another row when needed. */
+.button{flex-shrink:0;max-width:100%;overflow-wrap:normal;word-break:normal;hyphens:none}
+.save-bar{flex-wrap:wrap}
+.save-bar .save-actions{display:flex;flex:1 1 21rem;min-width:0;justify-content:flex-end;flex-wrap:wrap;gap:8px}
+.save-bar .save-actions>.button{flex:1 0 auto;white-space:nowrap;max-width:100%}
+.save-bar #draft-status{flex:1 1 100%;max-width:none;padding:0}
+.settings-options>.button{width:100%}
+.shop-group{border-bottom:1px solid var(--border);padding:10px 0}
+.shop-group>summary{cursor:pointer;color:var(--green);font-weight:600;line-height:1.6;padding:6px 0}
+.shop-group>summary .count{display:block;font-size:.8rem;font-weight:400;color:var(--muted)}
+.shop-group[hidden],.shopping-recipe[hidden],#assistant-share[hidden]{display:none}
+.shopping-recipes{max-height:none;overflow:visible;padding-right:0}
+#assistant-prompt{width:100%;min-height:12rem}
+@media(max-width:420px){.save-bar .save-actions>.button{flex-basis:100%}.shopping-recipe{grid-template-columns:minmax(0,1fr)}.shop-portions{margin:0 0 12px 32px}.shopping-tools>.button{width:100%}}

@@ -1,7 +1,7 @@
 name: Validate Popote
 on:
   push:
-    branches: [main, fix/layout-and-mousse-0166]
+    branches: [main, fix/shopping-and-mobile-0167]
   pull_request:
 permissions:
   contents: read
@@ -33,7 +33,7 @@ jobs:
             for(const item of await fs.readdir(dir,{withFileTypes:true})){
               const rel=prefix+item.name,path=dir+'/'+item.name;
               if(item.isDirectory())count+=await verify(path,rel+'/');
-              else{assert.deepEqual(await fs.readFile(path),await fs.readFile(rel),rel+' differs from the build');count++;}
+              else{assert.ok((await fs.readFile(path)).equals(await fs.readFile(rel)),rel+' differs from the build');count++;}
             }
             return count;
           }
@@ -55,7 +55,7 @@ jobs:
                 const bytes=Buffer.from(await response.arrayBuffer());
                 if(!bytes.equals(expected.get(name)))throw Error(name+' is not the expected published build yet');
               }
-              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.6 build.');
+              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.7 build.');
               process.exit(0);
             }catch(error){last=error;console.log('Waiting for Pages: '+error.message);if(attempt<11)await new Promise(resolve=>setTimeout(resolve,10000));}
           }

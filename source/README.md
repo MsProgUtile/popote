@@ -203,3 +203,8 @@ Le script sélectionne les noms de notes culinaires identifiés dans l’export 
 
 Le nom et le sous-titre sont centralisés dans `src/core.js`. L’icône et le manifeste figurent dans `public`.
 
+
+
+### Version 0.16.7
+
+Le choix des recettes dans Mes courses est regroupé en catégories repliables avec compteurs et recherche. Les mots des boutons ne sont plus coupés et la barre d’enregistrement adapte ses rangées à la place disponible. « Préparer avec une IA » génère localement un prompt et une liste complète des achats non cochés, à copier, télécharger ou partager en pièce jointe texte si le téléphone le permet. Aucune détection des applications tierces installées ni connexion marchande automatique ; l’utilisateur choisit sa destination et valide sa commande.
