@@ -23,19 +23,6 @@ jobs:
           node --check dist/app.js
           node --check dist/sw.js
           node scripts/verify-offline.mjs
-      - name: Report built assets for publication
-        run: |
-          node --input-type=module <<'JS'
-          import fs from 'node:fs/promises';
-          import {createHash} from 'node:crypto';
-          for(const name of ['app.js','styles.css','sw.js']){
-            const bytes=await fs.readFile('source/dist/'+name);
-            const sha=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
-            console.log('POPOTE_GIT '+name+' '+sha);
-            const b64=bytes.toString('base64');
-            for(let i=0;i<b64.length;i+=4096)console.log('POPOTE_B64 '+name+' '+b64.slice(i,i+4096));
-          }
-          JS
       - name: Verify published files match the build
         run: |
           node --input-type=module <<'JS'
@@ -46,7 +33,7 @@ jobs:
             for(const item of await fs.readdir(dir,{withFileTypes:true})){
               const rel=prefix+item.name,path=dir+'/'+item.name;
               if(item.isDirectory())count+=await verify(path,rel+'/');
-              else{assert.deepEqual(await fs.readFile(path),await fs.readFile(rel),rel+' differs from the build');count++;}
+              else{assert.ok((await fs.readFile(path)).equals(await fs.readFile(rel)),rel+' differs from the build');count++;}
             }
             return count;
           }
