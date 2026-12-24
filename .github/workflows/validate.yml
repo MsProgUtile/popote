@@ -23,17 +23,6 @@ jobs:
           node --check dist/app.js
           node --check dist/sw.js
           node scripts/verify-offline.mjs
-      - name: Report built public assets
-        run: |
-          node --input-type=module <<'JS'
-          import fs from 'node:fs';
-          import {execFileSync} from 'node:child_process';
-          for(const name of ['app.js','styles.css','sw.js']){
-            const path='source/dist/'+name,bytes=fs.readFileSync(path);
-            console.log('POPOTE_GIT '+name+' '+execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim());
-            for(const chunk of bytes.toString('base64').match(/.{1,4096}/g)||[])console.log('POPOTE_B64 '+name+' '+chunk);
-          }
-          JS
       - name: Verify published files match the build
         run: |
           node --input-type=module <<'JS'
