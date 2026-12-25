@@ -1,7 +1,7 @@
 name: Validate Popote
 on:
   push:
-    branches: [main, fix/direct-share-0169]
+    branches: [main, feat/apero-0170]
   pull_request:
 permissions:
   contents: read
@@ -44,7 +44,8 @@ jobs:
         run: |
           node --input-type=module <<'JS'
           import fs from 'node:fs/promises';
-          const names=['index.html','app.js','styles.css','sw.js','seeds.json','catalog-legacy.json'];
+          const recipes=JSON.parse(await fs.readFile('seeds.json','utf8'));
+          const names=['index.html','app.js','styles.css','sw.js','seeds.json','catalog-legacy.json',...recipes.filter(r=>r.introducedIn===15).map(r=>r.photo)];
           const expected=new Map(await Promise.all(names.map(async name=>[name,await fs.readFile(name)])));
           let last;
           for(let attempt=0;attempt<12;attempt++){
@@ -55,7 +56,7 @@ jobs:
                 const bytes=Buffer.from(await response.arrayBuffer());
                 if(!bytes.equals(expected.get(name)))throw Error(name+' is not the expected published build yet');
               }
-              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.9 build.');
+              console.log('Live Pages verified: all '+names.length+' app/catalog/aperitif assets match the tested 0.17.0 build.');
               process.exit(0);
             }catch(error){last=error;console.log('Waiting for Pages: '+error.message);if(attempt<11)await new Promise(resolve=>setTimeout(resolve,10000));}
           }

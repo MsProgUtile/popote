@@ -35,7 +35,7 @@ test('retire l’eau, y compris chaude ou tiède, sans retirer le bouillon et le
 });
 
 test('reconnaît les rayons en conservant les produits préparés dans leur rayon',()=>{
-  const cases=[['bœuf à mijoter',0],['lardons',0],['saumon',1],['crevettes',1],['pommes de terre',2],['carottes',2],['persil',2],['pommes',3],['citron vert',3],['œufs',4],['crème fraîche',4],['lentilles corail',5],['riz basmati',5],['bouillon de volaille',6],['lait de coco',6],['sauce soja',6],['sucre',7],['chocolat au lait',7],['chocolat noir ou au lait',7],['sirop de fraise',7],['pâte sablée pur beurre',7],['pains au chocolat',8],['vin rouge',9],['mon ingrédient inconnu',10]];
+  const cases=[['cheddar',4],['tahini',6],['Tabasco',6],['noix de cajou grillées',6],['cerneaux de noix',6],['romarin frais',2],['petits pois',2],['feuilles de brick',7],['bœuf à mijoter',0],['lardons',0],['saumon',1],['crevettes',1],['pommes de terre',2],['carottes',2],['persil',2],['pommes',3],['citron vert',3],['œufs',4],['crème fraîche',4],['lentilles corail',5],['riz basmati',5],['bouillon de volaille',6],['lait de coco',6],['sauce soja',6],['sucre',7],['chocolat au lait',7],['chocolat noir ou au lait',7],['sirop de fraise',7],['pâte sablée pur beurre',7],['pains au chocolat',8],['vin rouge',9],['mon ingrédient inconnu',10]];
   for(const [name,index] of cases)assert.equal(shoppingCategory(name),SHOPPING_CATEGORIES[index],name);
 });
 
@@ -55,3 +55,4 @@ test('tous les ingrédients actuels trouvent un rayon et l’eau ne figure pas a
   const items=buildShoppingList(recipes,selection(...recipes.map(r=>r.id)));
   assert.ok(items.every(i=>!isCookingWater(i.name)));assert.deepEqual(items.filter(i=>i.category==='Autres').map(i=>i.name),[]);
 });
+

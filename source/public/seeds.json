@@ -16891,5 +16891,3197 @@
     "introducedIn": 11,
     "updatedAt": "2026-12-23T12:00:00Z",
     "photoCredit": "Illustration photographique générée par IA — Popote"
+  },
+  {
+    "id": "apero-houmous",
+    "title": "Houmous maison au citron",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · un bol d’environ 500 g avec ses accompagnements pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPeut se préparer la veille, dans une boîte fermée au réfrigérateur. Garder les crudités et le pain séparés. Remuer avant le service ; ajouter un peu d’eau si la texture a épaissi.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-houmous.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-houmous-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "pois chiches",
+        "detail": "cuits et égouttés",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "tahini",
+        "detail": "purée de sésame",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i2",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i3",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "petite",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i5",
+        "quantity": "4",
+        "unit": "c. à soupe",
+        "name": "eau",
+        "detail": "froide, à ajouter progressivement",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "cumin moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i7",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i8",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pain pita",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i9",
+        "quantity": "300",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "pour les bâtonnets",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-houmous-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-houmous-s0",
+        "title": "Préparer",
+        "text": "Rincer les pois chiches égouttés. Éplucher et couper les carottes en bâtonnets. Éplucher l’ail.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-houmous-s1",
+        "title": "Mixer",
+        "text": "Mixer pois chiches, tahini, citron, ail, cumin et huile. Ajouter l’eau froide progressivement jusqu’à obtenir une crème souple. Saler et poivrer selon le goût.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-houmous-s2",
+        "title": "Présenter",
+        "text": "Verser dans un bol et saupoudrer de paprika. Couper les pains pita en triangles et servir avec les carottes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-guacamole",
+    "title": "Guacamole maison et tortillas",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · un bol et environ 150 g de tortillas pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nÀ préparer le jour même. Si nécessaire, filmer au contact et garder au réfrigérateur jusqu’au service. Le citron ralentit le brunissement sans empêcher toute oxydation. Ne pas congeler cette préparation pour l’apéritif.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-guacamole.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-guacamole-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "avocats",
+        "detail": "mûrs",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "tomate",
+        "detail": "moyenne",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i2",
+        "quantity": "40",
+        "unit": "g",
+        "name": "oignon rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i3",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "jus de citron vert",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i4",
+        "quantity": "5",
+        "unit": "g",
+        "name": "coriandre fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i5",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "piment moulu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i6",
+        "quantity": "150",
+        "unit": "g",
+        "name": "chips de maïs",
+        "detail": "nature",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-guacamole-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-guacamole-s0",
+        "title": "Préparer les légumes",
+        "text": "Épépiner la tomate et la couper en tout petits dés. Hacher très finement l’oignon et la coriandre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-guacamole-s1",
+        "title": "Écraser les avocats",
+        "text": "Écraser la chair des avocats à la fourchette avec le jus de citron vert. Garder une texture avec quelques morceaux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-guacamole-s2",
+        "title": "Assaisonner",
+        "text": "Ajouter tomate, oignon, coriandre et piment. Saler et poivrer. Servir avec les chips de maïs.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-tzatziki",
+    "title": "Tzatziki au concombre et à l’aneth",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "45 min",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · un bol d’environ 500 g pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPeut se préparer la veille si le concombre est bien pressé. Conserver au réfrigérateur dans une boîte fermée. Éviter la congélation, qui rendrait le mélange aqueux.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-tzatziki.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-tzatziki-i0",
+        "quantity": "1",
+        "unit": "",
+        "name": "concombre",
+        "detail": "environ 350 g",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i1",
+        "quantity": "300",
+        "unit": "g",
+        "name": "yaourt grec",
+        "detail": "épais",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "petite",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i5",
+        "quantity": "8",
+        "unit": "g",
+        "name": "aneth frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i6",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pain pita",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-tzatziki-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-tzatziki-s0",
+        "title": "Égoutter le concombre",
+        "text": "Râper le concombre, le saler légèrement et le laisser dégorger 15 minutes. Le presser soigneusement dans un linge propre pour retirer l’eau.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-tzatziki-s1",
+        "title": "Mélanger",
+        "text": "Mélanger le yaourt avec le concombre, l’ail finement râpé, l’aneth ciselé, l’huile et le citron. Goûter avant de rajouter du sel. Poivrer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-tzatziki-s2",
+        "title": "Laisser reposer",
+        "text": "Réfrigérer 30 minutes. Mélanger puis servir avec le pain pita en morceaux.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-tapenade",
+    "title": "Tapenade noire et croûtons",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · un bol d’environ 220 g et 16 petits croûtons pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nLa tapenade se prépare la veille et se conserve au réfrigérateur. Les croûtons doivent rester au sec, séparément. Version sans poisson : remplacer les anchois par 15 g d’olives supplémentaires ; ne pas ajouter les deux aux courses.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-tapenade.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-tapenade-i0",
+        "quantity": "180",
+        "unit": "g",
+        "name": "olives noires",
+        "detail": "dénoyautées et égouttées",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i1",
+        "quantity": "20",
+        "unit": "g",
+        "name": "câpres",
+        "detail": "égouttées",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i2",
+        "quantity": "15",
+        "unit": "g",
+        "name": "filets d’anchois",
+        "detail": "égouttés",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "petite",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i4",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i6",
+        "quantity": "200",
+        "unit": "g",
+        "name": "baguette",
+        "detail": "16 petites tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-tapenade-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-tapenade-s0",
+        "title": "Mixer par impulsions",
+        "text": "Mixer olives, câpres, anchois et ail par petites impulsions. Ajouter huile et citron pour obtenir une texture tartinable encore légèrement granuleuse. Poivrer ; les ingrédients sont déjà salés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-tapenade-s1",
+        "title": "Griller le pain",
+        "text": "Faire griller les tranches de baguette 5 minutes à 180 °C ou au grille-pain, en surveillant.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-tapenade-s2",
+        "title": "Servir",
+        "text": "Présenter la tapenade à part des croûtons pour qu’ils restent croustillants.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-feta-poivrons",
+    "title": "Crème de feta aux poivrons grillés",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · un bol d’environ 450 g pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPeut se préparer la veille et se garder au réfrigérateur. Préparer le concombre à part et ne l’ajouter au plateau qu’au service. Ne pas congeler.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-feta-poivrons.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-feta-poivrons-i0",
+        "quantity": "200",
+        "unit": "g",
+        "name": "feta",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i1",
+        "quantity": "120",
+        "unit": "g",
+        "name": "yaourt grec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "poivrons rouges grillés",
+        "detail": "égouttés, en bocal",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i5",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i6",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pain pita",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i7",
+        "quantity": "300",
+        "unit": "g",
+        "name": "concombre",
+        "detail": "en bâtonnets",
+        "group": ""
+      },
+      {
+        "id": "apero-feta-poivrons-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-feta-poivrons-s0",
+        "title": "Égoutter",
+        "text": "Égoutter puis éponger les poivrons. En réserver quelques lanières pour le dessus.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-feta-poivrons-s1",
+        "title": "Fouetter la crème",
+        "text": "Mixer feta, yaourt, poivrons restants, huile, citron et paprika jusqu’à obtenir une crème. Poivrer et goûter avant toute addition de sel.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-feta-poivrons-s2",
+        "title": "Présenter",
+        "text": "Répartir les lanières réservées sur le dessus. Servir frais avec le pain pita et les bâtonnets de concombre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-wraps-poulet",
+    "title": "Roulés de wraps au poulet et aux crudités",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "",
+    "rest": "30 min",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 24 bouchées pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nÀ préparer quelques heures avant le service ; garder les rouleaux entiers au frais et couper au dernier moment. Utiliser du poulet certifié halal si souhaité. Ne pas congeler les rouleaux garnis de crudités.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-wraps-poulet.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-wraps-poulet-i0",
+        "quantity": "4",
+        "unit": "",
+        "name": "tortillas de blé",
+        "detail": "grandes, environ 60 g chacune",
+        "group": ""
+      },
+      {
+        "id": "apero-wraps-poulet-i1",
+        "quantity": "240",
+        "unit": "g",
+        "name": "poulet rôti",
+        "detail": "cuit, désossé et refroidi",
+        "group": ""
+      },
+      {
+        "id": "apero-wraps-poulet-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "fromage frais nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-wraps-poulet-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-wraps-poulet-i4",
+        "quantity": "60",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-wraps-poulet-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-wraps-poulet-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-wraps-poulet-s0",
+        "title": "Préparer la garniture",
+        "text": "Effilocher finement le poulet déjà cuit. Râper les carottes. Laver et bien sécher la salade. Mélanger fromage frais, moutarde et poivre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-wraps-poulet-s1",
+        "title": "Rouler",
+        "text": "Tartiner les quatre tortillas. Répartir poulet, carottes et salade sans surcharger les bords. Rouler fermement chaque galette et l’emballer dans du film alimentaire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-wraps-poulet-s2",
+        "title": "Raffermir et couper",
+        "text": "Réfrigérer 30 minutes. Retirer tout le film puis couper chaque rouleau en 6 tronçons avec un couteau bien aiguisé.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-concombre-fromage",
+    "title": "Bouchées de concombre au fromage frais",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 24 bouchées pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPréparer le fromage et les rondelles séparément quelques heures à l’avance. Garnir près du service pour éviter que le concombre rende de l’eau. Ne pas congeler.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-concombre-fromage.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-concombre-fromage-i0",
+        "quantity": "1",
+        "unit": "",
+        "name": "concombre",
+        "detail": "grand, environ 500 g",
+        "group": ""
+      },
+      {
+        "id": "apero-concombre-fromage-i1",
+        "quantity": "240",
+        "unit": "g",
+        "name": "fromage frais ail et fines herbes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-concombre-fromage-i2",
+        "quantity": "5",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-concombre-fromage-i3",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-concombre-fromage-s0",
+        "title": "Couper",
+        "text": "Laver le concombre et le couper en 24 rondelles épaisses, d’environ 1 cm. Éponger leur surface.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-concombre-fromage-s1",
+        "title": "Garnir",
+        "text": "Détendre le fromage à la fourchette et en déposer une petite cuillerée sur chaque rondelle. Ajouter ciboulette ciselée et un peu de poivre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-concombre-fromage-s2",
+        "title": "Servir frais",
+        "text": "Disposer sur un plat et garder au réfrigérateur jusqu’au service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-brochettes-tomate",
+    "title": "Mini-brochettes tomate, mozzarella et basilic",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 16 brochettes pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nLes brochettes peuvent attendre quelques heures au frais, couvertes. Ajouter huile et vinaigre au dernier moment. Prévoir 16 petites piques ; ne pas congeler.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-brochettes-tomate.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-brochettes-tomate-i0",
+        "quantity": "16",
+        "unit": "",
+        "name": "tomates cerises",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-brochettes-tomate-i1",
+        "quantity": "240",
+        "unit": "g",
+        "name": "billes de mozzarella",
+        "detail": "égouttées, environ 16 billes",
+        "group": ""
+      },
+      {
+        "id": "apero-brochettes-tomate-i2",
+        "quantity": "10",
+        "unit": "g",
+        "name": "basilic frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-brochettes-tomate-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-brochettes-tomate-i4",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "vinaigre balsamique",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-brochettes-tomate-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-brochettes-tomate-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-brochettes-tomate-s0",
+        "title": "Préparer",
+        "text": "Laver et sécher les tomates et le basilic. Égoutter puis éponger les billes de mozzarella.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-brochettes-tomate-s1",
+        "title": "Monter",
+        "text": "Enfiler sur chaque petite pique une tomate, une feuille de basilic et une bille de mozzarella.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-brochettes-tomate-s2",
+        "title": "Assaisonner",
+        "text": "Émulsionner huile et balsamique avec un peu de poivre et de sel. En arroser légèrement les brochettes juste avant le service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-roules-saumon",
+    "title": "Roulés de saumon fumé au fromage frais",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "",
+    "rest": "30 min",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 24 bouchées pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nGarder au réfrigérateur jusqu’au service et sortir de petites quantités à la fois. Préparer de préférence le jour même. Monter les rouleaux quelques heures avant le service et couper au dernier moment. Ne pas recongeler un saumon déjà décongelé.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-roules-saumon.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-roules-saumon-i0",
+        "quantity": "240",
+        "unit": "g",
+        "name": "saumon fumé",
+        "detail": "4 grandes tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-roules-saumon-i1",
+        "quantity": "160",
+        "unit": "g",
+        "name": "fromage frais nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-roules-saumon-i2",
+        "quantity": "5",
+        "unit": "g",
+        "name": "aneth frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-roules-saumon-i3",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-roules-saumon-i4",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-roules-saumon-s0",
+        "title": "Préparer le fromage",
+        "text": "Mélanger le fromage avec l’aneth ciselé, le jus de citron et le poivre. Ne pas saler d’emblée, le saumon l’est déjà.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-roules-saumon-s1",
+        "title": "Former les rouleaux",
+        "text": "Poser les tranches de saumon séparément sur du film. Tartiner chacune d’un quart du fromage puis rouler assez serré. Emballer et réfrigérer 30 minutes.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-roules-saumon-s2",
+        "title": "Découper",
+        "text": "Retirer entièrement le film. Couper chaque rouleau en 6 petites bouchées et présenter sur un plat frais.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-oeufs-caille",
+    "title": "Œufs de caille et sauce cocktail",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "4 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 24 demi-œufs pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPréférer une mayonnaise du commerce pour une préparation à l’avance. Garder œufs et sauce au réfrigérateur jusqu’au service. Préparer le jour même ; ne pas congeler.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-oeufs-caille.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-oeufs-caille-i0",
+        "quantity": "12",
+        "unit": "",
+        "name": "œufs de caille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-oeufs-caille-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-oeufs-caille-i2",
+        "quantity": "20",
+        "unit": "g",
+        "name": "ketchup",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-oeufs-caille-i3",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "sauce Worcestershire",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-oeufs-caille-i4",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-oeufs-caille-i5",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-oeufs-caille-i6",
+        "quantity": "1",
+        "unit": "goutte",
+        "name": "Tabasco",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-oeufs-caille-s0",
+        "title": "Cuire les œufs",
+        "text": "Déposer les œufs dans de l’eau frémissante. Cuire environ 4 minutes, puis les refroidir dans de l’eau froide.",
+        "minutes": "4",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-oeufs-caille-s1",
+        "title": "Préparer la sauce",
+        "text": "Mélanger mayonnaise, ketchup, Worcestershire, citron, paprika et Tabasco. Conserver au frais.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-oeufs-caille-s2",
+        "title": "Écaler et présenter",
+        "text": "Écaler délicatement les œufs refroidis. Les couper en deux et disposer les 24 moitiés sur un plat. Servir la sauce à part.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-gougeres",
+    "title": "Gougères au comté",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "25 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Casserole\nSpatule\nPlaque et papier cuisson\nFour",
+    "notes": "Apéritif · 20 petites gougères pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPeuvent être cuites la veille, refroidies puis gardées au frais, ou congelées après refroidissement. Réchauffer à 160 °C pendant 8 à 10 minutes ; prolonger pour des gougères encore congelées. Éviter le micro-ondes, qui ramollit.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-gougeres.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-gougeres-i0",
+        "quantity": "12.5",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i2",
+        "quantity": "75",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i3",
+        "quantity": "2",
+        "unit": "",
+        "name": "œufs",
+        "detail": "moyens",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i4",
+        "quantity": "75",
+        "unit": "g",
+        "name": "comté",
+        "detail": "râpé",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i5",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-gougeres-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-gougeres-s0",
+        "title": "Dessécher la pâte",
+        "text": "Préchauffer le four à 180 °C chaleur tournante. Porter eau, beurre et sel à ébullition. Hors du feu, ajouter la farine en une fois. Mélanger puis remettre sur feu doux 1 à 2 minutes, jusqu’à ce que la pâte se détache des parois.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-gougeres-s1",
+        "title": "Incorporer les œufs",
+        "text": "Laisser tiédir 2 minutes. Incorporer les œufs battus progressivement ; arrêter si la pâte forme déjà un ruban épais. Ajouter comté, muscade et poivre. Le petit reste éventuel d’œuf peut servir à dorer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-gougeres-s2",
+        "title": "Dresser",
+        "text": "Former 20 petits tas espacés sur une plaque couverte de papier cuisson, avec deux cuillères ou une poche.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-gougeres-s3",
+        "title": "Cuire",
+        "text": "Cuire environ 25 minutes sans ouvrir le four pendant les 20 premières minutes. Les gougères doivent être gonflées et bien dorées.",
+        "minutes": "25",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-feuilletes-volaille",
+    "title": "Mini-feuilletés aux saucisses de volaille",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 24 mini-feuilletés pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nChoisir des saucisses certifiées halal si souhaité et vérifier la composition de la pâte. Préparer quelques heures avant, garder au frais et cuire près du service. Congélation possible des feuilletés crus bien séparés ; cuire sans décongélation en prolongeant et en vérifiant la cuisson.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-feuilletes-volaille.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-feuilletes-volaille-i0",
+        "quantity": "230",
+        "unit": "g",
+        "name": "pâte feuilletée",
+        "detail": "un rouleau",
+        "group": ""
+      },
+      {
+        "id": "apero-feuilletes-volaille-i1",
+        "quantity": "12",
+        "unit": "",
+        "name": "saucisses cocktail de volaille",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feuilletes-volaille-i2",
+        "quantity": "20",
+        "unit": "g",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-feuilletes-volaille-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "œuf",
+        "detail": "pour dorer",
+        "group": ""
+      },
+      {
+        "id": "apero-feuilletes-volaille-i4",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "graines de sésame",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-feuilletes-volaille-s0",
+        "title": "Préparer",
+        "text": "Préchauffer le four à 190 °C chaleur tournante. Couper chaque petite saucisse en deux pour obtenir 24 morceaux. Dérouler la pâte.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-feuilletes-volaille-s1",
+        "title": "Enrouler",
+        "text": "Tartiner très finement la pâte de moutarde. La découper en bandes adaptées aux morceaux de saucisse. Enrouler chaque morceau et placer la soudure dessous.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-feuilletes-volaille-s2",
+        "title": "Dorer et cuire",
+        "text": "Badigeonner d’œuf battu et parsemer de sésame. Cuire 18 à 22 minutes, jusqu’à ce que la pâte soit bien dorée et les saucisses chaudes à cœur.",
+        "minutes": "20",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-mini-lorraine",
+    "title": "Mini-quiches lorraines sans pâte",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "22 min",
+    "rest": "5 min",
+    "difficulty": "Facile",
+    "equipment": "24 empreintes à mini-muffins\nSaladier et fouet\nPoêle\nFour",
+    "notes": "Apéro dînatoire · 24 mini-quiches pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nSans pâte et sans fromage dans cette version façon lorraine. Variante halal : remplacer les 150 g de lardons par 150 g d’allumettes de poulet fumé certifiées halal, sans cumuler les deux. Les mini-quiches cuites se préparent la veille et se réchauffent à 160 °C environ 10 minutes. Congeler après refroidissement si besoin.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-mini-lorraine.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-mini-lorraine-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i1",
+        "quantity": "50",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i2",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i3",
+        "quantity": "15",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "lardons fumés",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i5",
+        "quantity": "10",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "pour les empreintes",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-lorraine-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-mini-lorraine-s0",
+        "title": "Préparer les lardons",
+        "text": "Préchauffer le four à 180 °C chaleur tournante. Faire revenir les lardons 5 minutes puis les égoutter. Beurrer 24 empreintes à mini-muffins.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-lorraine-s1",
+        "title": "Faire l’appareil",
+        "text": "Fouetter les œufs avec la farine. Incorporer progressivement lait et crème pour éviter les grumeaux. Ajouter muscade et poivre. Saler seulement après avoir goûté les lardons.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-lorraine-s2",
+        "title": "Répartir",
+        "text": "Répartir les lardons dans les 24 empreintes puis verser l’appareil, sans dépasser les trois quarts.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-lorraine-s3",
+        "title": "Cuire et démouler",
+        "text": "Enfourner environ 22 minutes. Le centre doit être pris et le dessus doré. Laisser reposer 5 minutes avant de démouler.",
+        "minutes": "22",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-mini-fromage",
+    "title": "Mini-quiches aux trois fromages sans pâte",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "23 min",
+    "rest": "5 min",
+    "difficulty": "Facile",
+    "equipment": "24 empreintes à mini-muffins\nSaladier et fouet\nFour",
+    "notes": "Apéro dînatoire · 24 mini-quiches pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nAdaptation apéritive de notre tarte aux fromages sans pâte ; la grande fiche reste inchangée. À préparer la veille puis réchauffer à 160 °C environ 10 minutes. Congélation possible après refroidissement. Pour une version plus douce, remplacer les 60 g de bleu par 60 g de comté supplémentaires.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-mini-fromage.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-mini-fromage-i0",
+        "quantity": "3",
+        "unit": "",
+        "name": "œufs",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i1",
+        "quantity": "55",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i2",
+        "quantity": "25",
+        "unit": "cl",
+        "name": "lait",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i3",
+        "quantity": "12.5",
+        "unit": "cl",
+        "name": "crème liquide entière",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i4",
+        "quantity": "75",
+        "unit": "g",
+        "name": "comté",
+        "detail": "râpé",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i5",
+        "quantity": "60",
+        "unit": "g",
+        "name": "fromage de chèvre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i6",
+        "quantity": "60",
+        "unit": "g",
+        "name": "bleu",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i7",
+        "quantity": "10",
+        "unit": "g",
+        "name": "beurre",
+        "detail": "pour les empreintes",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i8",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "muscade",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-fromage-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-mini-fromage-s0",
+        "title": "Préparer",
+        "text": "Préchauffer le four à 180 °C chaleur tournante. Beurrer 24 empreintes à mini-muffins. Émietter finement le chèvre et le bleu.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-fromage-s1",
+        "title": "Mélanger",
+        "text": "Battre les œufs avec la farine. Ajouter progressivement lait et crème, puis les trois fromages, muscade et poivre. Ne pas saler d’emblée.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-fromage-s2",
+        "title": "Cuire",
+        "text": "Remplir les empreintes aux trois quarts. Cuire 20 à 25 minutes, jusqu’à ce que les centres soient pris et le dessus doré.",
+        "minutes": "23",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-fromage-s3",
+        "title": "Démouler",
+        "text": "Attendre 5 minutes avant de démouler délicatement. Servir tiède ou chaud.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-champignons-farcis",
+    "title": "Champignons farcis au fromage ail et persil",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "23 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 16 champignons pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nLa farce peut se préparer la veille et se garder au réfrigérateur. Garnir les champignons le jour même et cuire près du service. La congélation est possible après cuisson, mais les champignons peuvent rendre davantage d’eau.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-champignons-farcis.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-champignons-farcis-i0",
+        "quantity": "16",
+        "unit": "",
+        "name": "champignons de Paris",
+        "detail": "moyens, environ 500 g",
+        "group": ""
+      },
+      {
+        "id": "apero-champignons-farcis-i1",
+        "quantity": "150",
+        "unit": "g",
+        "name": "fromage frais ail et fines herbes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-champignons-farcis-i2",
+        "quantity": "30",
+        "unit": "g",
+        "name": "comté",
+        "detail": "râpé",
+        "group": ""
+      },
+      {
+        "id": "apero-champignons-farcis-i3",
+        "quantity": "20",
+        "unit": "g",
+        "name": "chapelure",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-champignons-farcis-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-champignons-farcis-i5",
+        "quantity": "5",
+        "unit": "g",
+        "name": "persil frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-champignons-farcis-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-champignons-farcis-s0",
+        "title": "Préparer les champignons",
+        "text": "Préchauffer le four à 190 °C. Nettoyer les champignons et détacher les pieds. Hacher les pieds puis les faire revenir 5 minutes dans l’huile, jusqu’à évaporation de l’eau.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-champignons-farcis-s1",
+        "title": "Farcir",
+        "text": "Mélanger les pieds tiédis avec le fromage frais, le persil ciselé et du poivre. Garnir les têtes. Mélanger comté et chapelure, puis répartir sur le dessus.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-champignons-farcis-s2",
+        "title": "Gratiner",
+        "text": "Cuire 15 à 20 minutes, jusqu’à ce que les champignons soient tendres et la garniture dorée. Laisser tiédir quelques minutes avant de servir.",
+        "minutes": "18",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-crevettes-croustillantes",
+    "title": "Crevettes croustillantes au four et sauce citron",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "12 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 grosses crevettes pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPréparer la sauce quelques heures avant. Paner et cuire les crevettes près du service. Pour réchauffer des crevettes déjà cuites, préférer quelques minutes de four plutôt que le micro-ondes ; la panure sera néanmoins moins croustillante. Ne pas recongeler un produit déjà décongelé.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-crevettes-croustillantes.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-crevettes-croustillantes-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "crevettes",
+        "detail": "crues décortiquées, environ 16 grosses",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i3",
+        "quantity": "80",
+        "unit": "g",
+        "name": "chapelure panko",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i4",
+        "quantity": "2",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i5",
+        "quantity": "125",
+        "unit": "g",
+        "name": "yaourt grec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i6",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i7",
+        "quantity": "5",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-crevettes-croustillantes-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-crevettes-croustillantes-s0",
+        "title": "Préparer",
+        "text": "Préchauffer le four à 210 °C chaleur tournante. Sécher les crevettes. Préparer trois assiettes : farine, œuf battu, panko mélangé avec l’huile.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-crevettes-croustillantes-s1",
+        "title": "Paner",
+        "text": "Passer chaque crevette dans la farine, puis l’œuf, puis la chapelure. Poser sur une plaque avec papier cuisson sans les superposer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-crevettes-croustillantes-s2",
+        "title": "Cuire et faire la sauce",
+        "text": "Cuire 10 à 12 minutes en retournant à mi-cuisson, jusqu’à une chair opaque et une panure dorée. Mélanger yaourt, citron, ciboulette, sel et poivre ; garder la sauce au frais.",
+        "minutes": "12",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-crevettes-croustillantes-s3",
+        "title": "Servir",
+        "text": "Servir les crevettes dès la sortie du four, avec la sauce à part.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-mini-burgers",
+    "title": "Mini-burgers au poulet et au cheddar",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "25 min",
+    "cook": "10 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 8 mini-burgers pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPréparer les légumes et la sauce séparément quelques heures avant et garder au frais. Cuire le poulet et monter près du service. Les pains se congèlent séparément ; éviter la congélation des burgers montés avec crudités. Poulet certifié halal possible.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-mini-burgers.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-mini-burgers-i0",
+        "quantity": "8",
+        "unit": "",
+        "name": "mini-pains à burger",
+        "detail": "environ 30 g chacun",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i1",
+        "quantity": "400",
+        "unit": "g",
+        "name": "filet de poulet",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i2",
+        "quantity": "80",
+        "unit": "g",
+        "name": "cheddar",
+        "detail": "8 petits morceaux",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "tomate",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i4",
+        "quantity": "40",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i5",
+        "quantity": "50",
+        "unit": "g",
+        "name": "oignon rouge",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i6",
+        "quantity": "60",
+        "unit": "g",
+        "name": "mayonnaise",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i7",
+        "quantity": "10",
+        "unit": "g",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i8",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i9",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-mini-burgers-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-mini-burgers-s0",
+        "title": "Préparer",
+        "text": "Couper le poulet en 8 morceaux réguliers et les aplatir légèrement. Couper tomate et oignon en fines rondelles. Laver et sécher la salade. Mélanger mayonnaise et moutarde.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-burgers-s1",
+        "title": "Cuire le poulet",
+        "text": "Chauffer l’huile dans une poêle et cuire les morceaux 8 à 10 minutes selon leur épaisseur, en les retournant, jusqu’à cuisson complète à cœur. Saler et poivrer. En fin de cuisson, poser le cheddar sur le poulet et couvrir brièvement pour le fondre.",
+        "minutes": "10",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-burgers-s2",
+        "title": "Toaster et monter",
+        "text": "Ouvrir et toaster légèrement les petits pains. Répartir sauce, salade, tomate, poulet au cheddar et oignon. Fermer et maintenir avec une pique.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-mini-burgers-s3",
+        "title": "Servir",
+        "text": "Servir immédiatement, en signalant les piques. Compter 2 mini-burgers par personne dans un assortiment dînatoire.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-quesadillas",
+    "title": "Quesadillas au fromage et aux poivrons",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "20 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 triangles pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nLes légumes se préparent la veille et se gardent au frais. Garnir et poêler au dernier moment. Réchauffer les restes au four à 170 °C pour retrouver un peu de croustillant. Congélation possible après refroidissement, sans crudités ajoutées.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-quesadillas.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-quesadillas-i0",
+        "quantity": "4",
+        "unit": "",
+        "name": "tortillas de blé",
+        "detail": "grandes",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "cheddar",
+        "detail": "râpé",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "poivrons",
+        "detail": "rouge et jaune",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i3",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-quesadillas-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-quesadillas-s0",
+        "title": "Cuire les légumes",
+        "text": "Émincer finement oignon et poivrons. Les faire revenir dans l’huile 10 à 12 minutes jusqu’à ce qu’ils soient tendres et que l’eau soit évaporée. Ajouter paprika, sel et poivre.",
+        "minutes": "12",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-quesadillas-s1",
+        "title": "Garnir",
+        "text": "Répartir les légumes et le cheddar sur la moitié de chaque tortilla. Replier l’autre moitié pour former 4 demi-lunes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-quesadillas-s2",
+        "title": "Dorer",
+        "text": "Chauffer une poêle antiadhésive. Dorer les tortillas environ 2 minutes par face à feu moyen, jusqu’à ce que le fromage fonde. Faire plusieurs fournées.",
+        "minutes": "4",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-quesadillas-s3",
+        "title": "Découper",
+        "text": "Couper chaque demi-lune en 4 triangles et servir chaud.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-focaccia",
+    "title": "Focaccia apéritive aux tomates et au romarin",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "22 min",
+    "rest": "2 h de levée environ",
+    "difficulty": "Facile",
+    "equipment": "Saladier\nPetit moule de 20 × 25 cm\nFour",
+    "notes": "Apéro dînatoire · 16 carrés pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPeut se préparer la veille et se réchauffer 8 minutes à 170 °C. Congeler les carrés refroidis en les séparant. La durée de levée varie avec la température ambiante : se fier au gonflement de la pâte.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-focaccia.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-focaccia-i0",
+        "quantity": "250",
+        "unit": "g",
+        "name": "farine",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-focaccia-i1",
+        "quantity": "17",
+        "unit": "cl",
+        "name": "eau",
+        "detail": "tiède, pas chaude",
+        "group": ""
+      },
+      {
+        "id": "apero-focaccia-i2",
+        "quantity": "4",
+        "unit": "g",
+        "name": "levure boulangère sèche",
+        "detail": "vérifier le dosage indiqué sur le sachet",
+        "group": ""
+      },
+      {
+        "id": "apero-focaccia-i3",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-focaccia-i4",
+        "quantity": "4",
+        "unit": "g",
+        "name": "sel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-focaccia-i5",
+        "quantity": "150",
+        "unit": "g",
+        "name": "tomates cerises",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-focaccia-i6",
+        "quantity": "2",
+        "unit": "g",
+        "name": "romarin frais",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-focaccia-s0",
+        "title": "Pétrir",
+        "text": "Mélanger farine, levure et eau tiède selon les indications du fabricant. Ajouter le sel et 1 cuillère à soupe d’huile. Pétrir environ 8 minutes ; la pâte reste souple et un peu collante.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-focaccia-s1",
+        "title": "Faire lever",
+        "text": "Couvrir et laisser lever environ 1 h 30 dans un endroit tempéré, jusqu’à ce que la pâte gonfle nettement.",
+        "minutes": "90",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-focaccia-s2",
+        "title": "Étaler et garnir",
+        "text": "Huiler un petit moule d’environ 20 × 25 cm avec 1 cuillère à soupe d’huile. Étaler la pâte doucement et laisser lever encore 30 minutes. Préchauffer à 210 °C. Faire des creux avec les doigts huilés, ajouter tomates coupées en deux, romarin et la dernière cuillère à soupe d’huile.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-focaccia-s3",
+        "title": "Cuire et couper",
+        "text": "Cuire environ 22 minutes, jusqu’à ce que la focaccia soit dorée. Laisser tiédir et couper en 16 carrés.",
+        "minutes": "22",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-samoussas",
+    "title": "Samoussas de légumes et sauce yaourt",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "30 min",
+    "cook": "40 min au total",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 samoussas pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nLa farce peut se préparer la veille et se garder au réfrigérateur. Plier les samoussas le jour même. Congélation possible crus, à plat, puis cuisson sans décongélation en prolongeant jusqu’à un centre bien chaud.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-samoussas.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-samoussas-i0",
+        "quantity": "8",
+        "unit": "",
+        "name": "feuilles de brick",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i1",
+        "quantity": "250",
+        "unit": "g",
+        "name": "pommes de terre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i2",
+        "quantity": "150",
+        "unit": "g",
+        "name": "carottes",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "petits pois",
+        "detail": "surgelés",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "curry",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i6",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i7",
+        "quantity": "125",
+        "unit": "g",
+        "name": "yaourt nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i8",
+        "quantity": "5",
+        "unit": "g",
+        "name": "menthe fraîche",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i9",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-samoussas-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-samoussas-s0",
+        "title": "Cuire les légumes",
+        "text": "Cuire les pommes de terre épluchées et coupées en dés environ 15 minutes dans l’eau. Ajouter les petits pois pour les 3 dernières minutes. Égoutter soigneusement puis écraser grossièrement.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-samoussas-s1",
+        "title": "Faire la farce",
+        "text": "Râper les carottes et émincer l’oignon. Les faire revenir 8 minutes dans 1 cuillère à soupe d’huile. Ajouter curry, pommes de terre et petits pois. Saler, poivrer et laisser tiédir. La farce doit être peu humide.",
+        "minutes": "8",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-samoussas-s2",
+        "title": "Plier",
+        "text": "Couper chaque feuille de brick en deux. Replier le bord arrondi de chaque moitié pour obtenir une bande. Poser une cuillerée de farce et plier en triangle successivement. Rentrer l’extrémité pour fermer.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-samoussas-s3",
+        "title": "Cuire et servir",
+        "text": "Badigeonner avec les 2 cuillères à soupe d’huile restantes. Cuire environ 18 minutes à 190 °C en retournant à mi-cuisson. Mélanger yaourt, menthe, citron, sel et poivre pour servir à part.",
+        "minutes": "18",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-boulettes-poulet",
+    "title": "Boulettes de poulet aux herbes et sauce yaourt",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "15 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 petites boulettes pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPoulet certifié halal possible. Les boulettes peuvent être cuites la veille, refroidies rapidement et réfrigérées, puis réchauffées à cœur au four. Congeler les boulettes cuites sans la sauce. Préparer la sauce séparément.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-boulettes-poulet.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-boulettes-poulet-i0",
+        "quantity": "400",
+        "unit": "g",
+        "name": "poulet haché",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i1",
+        "quantity": "1",
+        "unit": "",
+        "name": "œuf",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i2",
+        "quantity": "30",
+        "unit": "g",
+        "name": "chapelure",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i3",
+        "quantity": "40",
+        "unit": "g",
+        "name": "oignon",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i4",
+        "quantity": "10",
+        "unit": "g",
+        "name": "persil frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i5",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i6",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i7",
+        "quantity": "150",
+        "unit": "g",
+        "name": "yaourt grec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i8",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i9",
+        "quantity": "5",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-boulettes-poulet-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-boulettes-poulet-s0",
+        "title": "Mélanger",
+        "text": "Hacher finement oignon, persil et ail. Mélanger avec le poulet, l’œuf, la chapelure, du sel et du poivre. Se laver les mains après manipulation du poulet cru.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-boulettes-poulet-s1",
+        "title": "Former et cuire",
+        "text": "Former 16 boulettes régulières. Les faire dorer dans l’huile puis poursuivre la cuisson à feu moyen environ 12 à 15 minutes en les retournant, jusqu’à cuisson complète à cœur.",
+        "minutes": "15",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-boulettes-poulet-s2",
+        "title": "Faire la sauce",
+        "text": "Mélanger le yaourt avec citron, ciboulette, sel et poivre. Garder au frais jusqu’au service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-boulettes-poulet-s3",
+        "title": "Présenter",
+        "text": "Servir les boulettes chaudes ou tièdes avec des petites piques et la sauce froide à part.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-roules-jambon",
+    "title": "Roulés de jambon au fromage ail et fines herbes",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "30 min",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · 24 petits tronçons pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nLa version de base contient seulement du jambon et du fromage ail et fines herbes, comme à la maison. Variante halal : remplacer les 4 tranches de jambon par 4 grandes tranches de jambon de poulet certifié halal, sans cumuler. À préparer quelques heures avant ; ne pas congeler pour préserver la texture.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-roules-jambon.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-roules-jambon-i0",
+        "quantity": "4",
+        "unit": "",
+        "name": "tranches de jambon blanc",
+        "detail": "grandes, environ 200 g au total",
+        "group": ""
+      },
+      {
+        "id": "apero-roules-jambon-i1",
+        "quantity": "160",
+        "unit": "g",
+        "name": "fromage frais ail et fines herbes",
+        "detail": "type Tartare",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-roules-jambon-s0",
+        "title": "Tartiner",
+        "text": "Éponger les tranches de jambon si nécessaire. Étaler 40 g de fromage sur chacune en couche régulière, jusqu’au bord.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-roules-jambon-s1",
+        "title": "Rouler et raffermir",
+        "text": "Rouler chaque tranche assez serré sur elle-même. Emballer séparément et placer 30 minutes au réfrigérateur pour faciliter la découpe.",
+        "minutes": "30",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-roules-jambon-s2",
+        "title": "Découper",
+        "text": "Retirer entièrement les emballages puis couper chaque rouleau en 6 petits tronçons. Disposer les 24 bouchées sur un plat et garder au frais jusqu’au service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-saucisses-cocktail",
+    "title": "Saucisses cocktail, moutarde et ketchup",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "5 min",
+    "cook": "selon le paquet, environ 5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · environ 24 petites saucisses pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nChoisir des saucisses certifiées halal si souhaité. Le poids prime sur le nombre approximatif de pièces pour les courses. Préparer les sauces à l’avance, mais réchauffer les saucisses juste avant le service. Respecter les consignes de conservation et de congélation du fabricant.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-saucisses-cocktail.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-saucisses-cocktail-i0",
+        "quantity": "300",
+        "unit": "g",
+        "name": "saucisses cocktail de volaille",
+        "detail": "environ 24 pièces, à vérifier sur le paquet",
+        "group": ""
+      },
+      {
+        "id": "apero-saucisses-cocktail-i1",
+        "quantity": "40",
+        "unit": "g",
+        "name": "moutarde",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-saucisses-cocktail-i2",
+        "quantity": "40",
+        "unit": "g",
+        "name": "ketchup",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-saucisses-cocktail-s0",
+        "title": "Réchauffer",
+        "text": "Réchauffer les saucisses en suivant les indications du paquet : généralement quelques minutes dans de l’eau frémissante, sans gros bouillons, ou à la poêle douce. Elles doivent être bien chaudes à cœur.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-saucisses-cocktail-s1",
+        "title": "Égoutter et présenter",
+        "text": "Égoutter si nécessaire et mettre dans un petit plat chaud. Servir moutarde et ketchup dans deux ramequins séparés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-saucisses-cocktail-s2",
+        "title": "Servir",
+        "text": "Proposer avec des piques apéritives. Sortir de petites fournées successives pour les garder chaudes.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-planche-charcuterie",
+    "title": "Planche apéro : saucisson, chorizo et jambon cru",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "10 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · une planche à partager pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nAssemblage pour les courses, sans cuisson. Pour une planche halal sans bœuf ni dinde, remplacer respectivement les 80 g de saucisson, 80 g de chorizo et 80 g de jambon cru par des spécialités certifiées halal de poulet, aux mêmes poids. Ces remplacements sont des alternatives, pas des ajouts. Ne pas congeler le plateau assemblé.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-planche-charcuterie.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-planche-charcuterie-i0",
+        "quantity": "80",
+        "unit": "g",
+        "name": "saucisson sec",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-planche-charcuterie-i1",
+        "quantity": "80",
+        "unit": "g",
+        "name": "chorizo",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-planche-charcuterie-i2",
+        "quantity": "80",
+        "unit": "g",
+        "name": "jambon cru",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-planche-charcuterie-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "cornichons",
+        "detail": "égouttés",
+        "group": ""
+      },
+      {
+        "id": "apero-planche-charcuterie-i4",
+        "quantity": "200",
+        "unit": "g",
+        "name": "pain de campagne",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-planche-charcuterie-s0",
+        "title": "Préparer",
+        "text": "Couper saucisson et chorizo en fines tranches. Égoutter les cornichons et couper le pain en petits morceaux.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-planche-charcuterie-s1",
+        "title": "Dresser",
+        "text": "Présenter les tranches en éventail et le jambon en chiffonnade. Mettre les cornichons dans un ramequin séparé et le pain à côté.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-planche-charcuterie-s2",
+        "title": "Servir",
+        "text": "Garder la charcuterie au frais avant le service et compléter le plateau par petites quantités selon les besoins.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-fruits-secs",
+    "title": "Cacahuètes, noix de cajou et amandes à partager",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "5 min",
+    "cook": "",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéritif · trois petits bols, 200 g au total pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nAssemblage pour ajouter facilement ces produits aux courses. En cas d’allergie, les retirer et éviter le partage d’ustensiles. Garder les produits restants dans leurs emballages bien fermés, au sec ; la congélation n’est pas utile pour ce plateau.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-fruits-secs.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-fruits-secs-i0",
+        "quantity": "80",
+        "unit": "g",
+        "name": "cacahuètes grillées",
+        "detail": "décortiquées",
+        "group": ""
+      },
+      {
+        "id": "apero-fruits-secs-i1",
+        "quantity": "80",
+        "unit": "g",
+        "name": "noix de cajou grillées",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-fruits-secs-i2",
+        "quantity": "40",
+        "unit": "g",
+        "name": "amandes",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-fruits-secs-s0",
+        "title": "Préparer",
+        "text": "Choisir de préférence des produits nature ou peu salés. Vérifier la fraîcheur et ouvrir les sachets près du service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-fruits-secs-s1",
+        "title": "Présenter",
+        "text": "Répartir cacahuètes, noix de cajou et amandes dans trois petits bols séparés. Prévoir des petites cuillères de service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-bruschetta-charcuterie",
+    "title": "Mini-bruschettas charcuterie, tomate et basilic",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 mini-bruschettas pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nAdaptation en bouchées de notre bruschetta familiale ; la grande recette reste inchangée. Pas de mesclun dans cette version à manger avec les doigts. Variante halal : remplacer les 120 g de jambon cru par 120 g de charcuterie de poulet certifiée halal. Griller le pain en avance, mais garnir au dernier moment.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-bruschetta-charcuterie.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-bruschetta-charcuterie-i0",
+        "quantity": "240",
+        "unit": "g",
+        "name": "baguette",
+        "detail": "16 petites tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-i1",
+        "quantity": "240",
+        "unit": "g",
+        "name": "tomates cerises",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-i2",
+        "quantity": "120",
+        "unit": "g",
+        "name": "jambon cru",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-i3",
+        "quantity": "3",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-i4",
+        "quantity": "1",
+        "unit": "",
+        "name": "gousse d’ail",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-i5",
+        "quantity": "10",
+        "unit": "g",
+        "name": "basilic frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-bruschetta-charcuterie-s0",
+        "title": "Préparer les tomates",
+        "text": "Couper les tomates en petits dés. Mélanger avec 2 cuillères à soupe d’huile, le basilic ciselé et du poivre. Laisser les tomates entières jusqu’au jour du service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-s1",
+        "title": "Griller le pain",
+        "text": "Griller les 16 petites tranches environ 5 minutes au four à 190 °C en surveillant. Frotter légèrement avec l’ail puis répartir la cuillère à soupe d’huile restante.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-charcuterie-s2",
+        "title": "Garnir",
+        "text": "Égoutter légèrement les tomates si elles ont rendu beaucoup de jus. Les répartir sur le pain, puis ajouter le jambon cru en chiffonnade. Servir tout de suite.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-bruschetta-saumon",
+    "title": "Mini-bruschettas saumon fumé, citron et aneth",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 mini-bruschettas pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nPréparer pain et crème séparément quelques heures à l’avance, puis garnir près du service. Garder le poisson et la crème au réfrigérateur jusqu’au montage. Ne pas congeler les tartines assemblées.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-bruschetta-saumon.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-bruschetta-saumon-i0",
+        "quantity": "240",
+        "unit": "g",
+        "name": "baguette",
+        "detail": "16 petites tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-saumon-i1",
+        "quantity": "160",
+        "unit": "g",
+        "name": "saumon fumé",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-saumon-i2",
+        "quantity": "120",
+        "unit": "g",
+        "name": "fromage frais nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-saumon-i3",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-saumon-i4",
+        "quantity": "5",
+        "unit": "g",
+        "name": "aneth frais",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-saumon-i5",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-bruschetta-saumon-s0",
+        "title": "Toaster",
+        "text": "Griller les 16 petites tranches de baguette au four à 190 °C pendant environ 5 minutes. Les laisser refroidir complètement.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-saumon-s1",
+        "title": "Préparer la crème",
+        "text": "Mélanger fromage frais, jus de citron, aneth ciselé et poivre. Garder au réfrigérateur.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-saumon-s2",
+        "title": "Garnir",
+        "text": "Tartiner les tranches froides, ajouter de fines lanières de saumon et servir rapidement. Ne pas remettre au four après ajout du saumon fumé.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-bruschetta-crevettes",
+    "title": "Mini-bruschettas crevettes et avocat",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "20 min",
+    "cook": "5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 mini-bruschettas pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nUtiliser des crevettes déjà cuites ; si elles sont crues, les cuire complètement puis les refroidir avant le montage. Préparer l’avocat le jour même, garder au frais et garnir au dernier moment. Ne pas congeler les tartines assemblées.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-bruschetta-crevettes.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-bruschetta-crevettes-i0",
+        "quantity": "240",
+        "unit": "g",
+        "name": "baguette",
+        "detail": "16 petites tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i1",
+        "quantity": "200",
+        "unit": "g",
+        "name": "crevettes",
+        "detail": "cuites et décortiquées, environ 16 moyennes",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i2",
+        "quantity": "2",
+        "unit": "",
+        "name": "avocats",
+        "detail": "mûrs",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i3",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i4",
+        "quantity": "1",
+        "unit": "c. à soupe",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i5",
+        "quantity": "5",
+        "unit": "g",
+        "name": "ciboulette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i6",
+        "quantity": "1",
+        "unit": "pincée",
+        "name": "paprika",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i7",
+        "quantity": "",
+        "unit": "",
+        "name": "sel",
+        "detail": "à ajuster",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-crevettes-i8",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "à ajuster",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-bruschetta-crevettes-s0",
+        "title": "Toaster",
+        "text": "Griller les 16 tranches de baguette environ 5 minutes à 190 °C, puis les laisser refroidir.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-crevettes-s1",
+        "title": "Écraser l’avocat",
+        "text": "Écraser la chair des avocats avec le citron, l’huile, le paprika, un peu de sel et du poivre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-crevettes-s2",
+        "title": "Monter",
+        "text": "Tartiner les tranches froides d’avocat, déposer une crevette cuite sur chacune et ajouter la ciboulette ciselée. Servir rapidement.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "apero-bruschetta-magret",
+    "title": "Mini-bruschettas magret fumé, poire et noix",
+    "category": "Apéro",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "5 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Planche et couteau\nSaladier",
+    "notes": "Apéro dînatoire · 16 mini-bruschettas pour 4 personnes. Cette fiche constitue un élément d’un assortiment : pour un apéritif avant repas, réduire les quantités si plusieurs préparations sont servies. Pour un apéro dînatoire généreux, composer le repas avec plusieurs familles de bouchées, des crudités et du pain selon les fiches choisies.\n\nChoisir un magret de canard fumé certifié halal si nécessaire. Préparer pain, noix et fromage séparément, puis couper la poire et monter au dernier moment pour éviter brunissement et ramollissement. Ne pas congeler les tartines assemblées.",
+    "source": "Création Popote — préparations et assemblages pour 4 personnes",
+    "photo": "dish-apero-bruschetta-magret.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "apero-bruschetta-magret-i0",
+        "quantity": "240",
+        "unit": "g",
+        "name": "baguette",
+        "detail": "16 petites tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-magret-i1",
+        "quantity": "120",
+        "unit": "g",
+        "name": "magret de canard fumé",
+        "detail": "en fines tranches",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-magret-i2",
+        "quantity": "1",
+        "unit": "",
+        "name": "poire",
+        "detail": "ferme et mûre",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-magret-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "fromage frais nature",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-magret-i4",
+        "quantity": "30",
+        "unit": "g",
+        "name": "cerneaux de noix",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-magret-i5",
+        "quantity": "1",
+        "unit": "c. à café",
+        "name": "miel",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "apero-bruschetta-magret-i6",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "apero-bruschetta-magret-s0",
+        "title": "Toaster",
+        "text": "Griller les 16 petites tranches de baguette environ 5 minutes à 190 °C. Laisser refroidir.",
+        "minutes": "5",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-magret-s1",
+        "title": "Préparer",
+        "text": "Couper la poire en très fines lamelles près du montage. Concasser les noix. Retirer une partie du gras du magret si souhaité.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "apero-bruschetta-magret-s2",
+        "title": "Monter",
+        "text": "Tartiner le pain de fromage frais. Répartir poire, magret et noix, puis un très léger filet de miel et du poivre. Servir sans attendre.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "introducedIn": 15,
+    "catalogRevision": 15,
+    "updatedAt": "2026-12-25T10:00:00.000Z"
   }
 ]

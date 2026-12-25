@@ -23,6 +23,10 @@ export function isCookingWater(name){
 export function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
+  if(has(/\bcheddar\b/))return SHOPPING_CATEGORIES[4];
+  if(has(/\b(?:tahini|tabasco|noix de cajou|cerneaux? de noix)\b/))return SHOPPING_CATEGORIES[6];
+  if(has(/\b(?:romarin|petits? pois)\b/))return SHOPPING_CATEGORIES[2];
+  if(has(/\bfeuilles? de brick\b/))return SHOPPING_CATEGORIES[7];
   if(has(/\b(?:camembert|gorgonzola|gruyere|maroilles)\b/))return SHOPPING_CATEGORIES[4];
   if(has(/\b(?:badiane|cannelle|capres?|pignon de pin|rouille)\b/))return SHOPPING_CATEGORIES[6];
   if(has(/\b(?:estragon|galanga|combava|potimarron|chataigne)\b/))return SHOPPING_CATEGORIES[2];
@@ -55,4 +59,5 @@ export function shoppingCategory(name){
   if(has(/\b(?:sel|poivre|piment|paprika|safran|curry|cumin|curcuma|colombo|massale|muscade|herbes?|girofle|laurier|epice|epices|ras el-hanout)\b/))return SHOPPING_CATEGORIES[6];
   return SHOPPING_CATEGORIES[10];
 }
+
 

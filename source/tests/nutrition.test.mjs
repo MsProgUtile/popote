@@ -36,7 +36,8 @@ test('a provided per-person value overrides estimates and is preserved by XML ex
   for(const value of ['abc',-1,Infinity,100001])assert.throws(()=>validateRecipe({...r,caloriesPerPerson:value}));
   assert.equal(recipeEnergy({...r,caloriesPerPerson:'0'},2).total,0);
 });
-test('the 134 builtin recipes get finite estimates with omissions clearly identified',async()=>{
+test('the 163 builtin recipes get finite estimates with omissions clearly identified',async()=>{
   const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
   for(const r of recipes){const e=recipeEnergy(r);assert.ok(Number.isFinite(e.perPerson)&&e.perPerson>0,r.title);assert.ok(e.total>0);if(e.missing.length)assert.ok(energySection(r,r.servings).includes('Estimation partielle'));}
 });
+

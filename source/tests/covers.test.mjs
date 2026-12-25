@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {updateCatalog,CATALOG_REVISION} from '../src/catalog.js';
 import {builtinImageIds} from '../src/images.js';
-const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
+// Keep the historical 0.16 migration checks scoped to their original catalogue.
+const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url))).filter(r=>(r.introducedIn??1)<15);
 const legacy=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
 test('the image loader accepts all 134 covers including numbered filenames and preserves saved images',()=>{
   const saved=new Map(recipes.filter(r=>r.introducedIn!==11).map(r=>[r.photo,new Blob(['saved'])]));
@@ -38,3 +39,4 @@ test('revision 10 installs all 55 new recipes with their covers once',()=>{
   const result=updateCatalog(before,legacy,recipes);assert.equal(result.added,55);assert.equal(result.state.recipes.length,134);assert.ok(result.state.recipes.every(r=>r.photo));
   assert.deepEqual(updateCatalog(result.state,legacy,recipes).state,result.state);
 });
+

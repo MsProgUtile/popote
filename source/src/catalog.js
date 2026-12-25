@@ -1,5 +1,5 @@
 import { clone, uid, newProgress } from './core.js';
-export const CATALOG_REVISION=14;
+export const CATALOG_REVISION=15;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -118,4 +118,5 @@ export function updateCatalog(current,legacy,revised){
   next.catalogRevision=CATALOG_REVISION;
   return {state:next,replaced,preserved,added};
 }
+
 
