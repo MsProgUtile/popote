@@ -1,7 +1,7 @@
 name: Validate Popote
 on:
   push:
-    branches: [main, fix/shopping-and-mobile-0167]
+    branches: [main, fix/interactive-exports-0168]
   pull_request:
 permissions:
   contents: read
@@ -23,6 +23,19 @@ jobs:
           node --check dist/app.js
           node --check dist/sw.js
           node scripts/verify-offline.mjs
+      - name: Report built assets for publication
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          for(const name of ['app.js','styles.css','sw.js']){
+            const bytes=await fs.readFile('source/dist/'+name);
+            const sha=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
+            console.log('POPOTE_GIT '+name+' '+sha);
+            const b64=bytes.toString('base64');
+            for(let i=0;i<b64.length;i+=4096)console.log('POPOTE_B64 '+name+' '+b64.slice(i,i+4096));
+          }
+          JS
       - name: Verify published files match the build
         run: |
           node --input-type=module <<'JS'
@@ -55,7 +68,7 @@ jobs:
                 const bytes=Buffer.from(await response.arrayBuffer());
                 if(!bytes.equals(expected.get(name)))throw Error(name+' is not the expected published build yet');
               }
-              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.7 build.');
+              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.8 build.');
               process.exit(0);
             }catch(error){last=error;console.log('Waiting for Pages: '+error.message);if(attempt<11)await new Promise(resolve=>setTimeout(resolve,10000));}
           }
