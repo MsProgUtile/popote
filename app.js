@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.16.7";
+const APP_VERSION="0.16.8";
 
 
 // ----- core.js -----
@@ -573,8 +573,9 @@ function shoppingPage(recipes,value,icon,pickerOpen=false,query='',openGroups=ne
   return `<main id="main" class="shopping-page"><a class="back" href="#home" data-nav>${icon('back')}Revenir au carnet</a><span class="eyebrow">De bonnes choses à prévoir</span><h1>Mes courses</h1><p class="prose">Choisissez vos recettes et les portions pour préparer une seule liste à emporter.</p><button type="button" class="button ghost small" data-action="shopping-reset">Réinitialiser la liste</button>
     <details class="recipe-section shopping-picker" id="shopping-picker" ${pickerOpen||!selected.size?'open':''}><summary>Choisir les recettes <span class="count">${selected.size} sélectionnée${selected.size>1?'s':''}</span></summary><label class="field shop-search">Rechercher une recette<input id="shopping-search" type="search" placeholder="Nom ou ingrédient" autocomplete="off" value="${esc(query)}"></label>
     <div class="shopping-recipes">${shoppingRecipeGroups(recipes).map(group=>`<details class="shop-group" data-shop-group="${esc(group.category)}" ${openGroups.has(group.category)||query?'open':''}><summary>${esc(group.category)} <span class="count">${group.recipes.length} recette${group.recipes.length>1?'s':''} · ${group.recipes.filter(r=>selected.has(r.id)).length} sélectionnée${group.recipes.filter(r=>selected.has(r.id)).length>1?'s':''}</span></summary>${group.recipes.map(r=>shoppingRecipeRow(r,selected.get(r.id))).join('')}</details>`).join('')}</div><button class="button secondary" data-action="shopping-ready">${icon('check')}Voir ma liste</button></details>
-    <section class="recipe-section"><div class="section-title"><div><h2>À mettre dans le panier</h2><p>${selected.size} recette${selected.size>1?'s':''} · ${done} / ${items.length} achat${items.length>1?'s':''} coché${items.length>1?'s':''}</p></div></div>${selected.size?`<p class="mini-note">Liste rangée par rayons, sans l’eau de cuisson. Les achats en pièces sont arrondis à l’unité supérieure après regroupement. Les poids et volumes gardent leurs unités.</p><div class="shopping-tools">${items.some(i=>!shopping.checked.includes(i.key))?`<button class="button small" data-action="shopping-ai">${icon('share')}Préparer avec une IA</button>`:''}<button class="button secondary small" data-action="shopping-copy">${icon('copy')}Copier la liste</button><button class="button ghost small" data-action="shopping-text">${icon('download')}Télécharger</button>${done?'<button class="text-button" data-action="shopping-uncheck">Tout décocher</button>':''}</div><div class="shopping-items">${shoppingRows(items,shopping)||'<p class="prose">Ces recettes ne contiennent pas encore d’ingrédients.</p>'}</div>`:'<p class="prose">Cochez quelques recettes ci-dessus : leurs ingrédients apparaîtront ici.</p>'}</section><p class="footnote">${icon('check')}Votre sélection et vos achats cochés restent sur cet appareil.</p></main>`;
+    <section class="recipe-section"><div class="section-title"><div><h2>À mettre dans le panier</h2><p>${selected.size} recette${selected.size>1?'s':''} · ${done} / ${items.length} achat${items.length>1?'s':''} coché${items.length>1?'s':''}</p></div></div>${selected.size?`<p class="mini-note">Liste rangée par rayons, sans l’eau de cuisson. Les achats en pièces sont arrondis à l’unité supérieure après regroupement. Les poids et volumes gardent leurs unités.</p><div class="shopping-tools">${items.some(i=>!shopping.checked.includes(i.key))?`<button class="button small" data-action="shopping-ai">${icon('share')}Préparer avec une IA</button>`:''}<button class="button secondary small" data-action="shopping-copy">${icon('copy')}Copier la liste</button><button class="button ghost small" data-action="shopping-download">${icon('download')}Télécharger / partager</button>${done?'<button class="text-button" data-action="shopping-uncheck">Tout décocher</button>':''}</div><div class="shopping-items">${shoppingRows(items,shopping)||'<p class="prose">Ces recettes ne contiennent pas encore d’ingrédients.</p>'}</div>`:'<p class="prose">Cochez quelques recettes ci-dessus : leurs ingrédients apparaîtront ici.</p>'}</section><p class="footnote">${icon('check')}Votre sélection et vos achats cochés restent sur cet appareil.</p></main>`;
 }
+
 
 
 // ----- shopping-assistant.js -----
@@ -983,6 +984,101 @@ function invokeFileShare(file, platform = globalThis.navigator) {
 }
 
 
+// ----- checklist-export.js -----
+const flowingText = value => String(value ?? '').replace(/\s+/g, ' ').trim();
+const htmlText = value => esc(flowingText(value));
+
+function checklistItem(text, checked = false) {
+  return `<label class="item"><input type="checkbox"${checked ? ' checked' : ''}><span class="item-text">${text}</span></label>`;
+}
+
+function checklistDocument(title, introduction, content, filename) {
+  // No remote resources or embedded personal state: this is an independent copy.
+  // CSS alone provides the check/strike interaction, even if a reader blocks JS.
+  return `<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>${htmlText(title)} — Popote</title>
+<style>
+:root{font:18px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:#253b34;background:#faf7f0;color-scheme:light;-webkit-text-size-adjust:100%;text-size-adjust:100%}*{box-sizing:border-box}body{max-width:850px;margin:auto;padding:24px 18px 40px}h1{font:normal clamp(1.7rem,6vw,2.4rem)/1.2 Georgia,serif;color:#244d42;margin:.3em 0 .7em}h2{font-size:1rem;margin:1.6em 0 .5em;background:#e8eee4;padding:10px 12px;border-radius:10px}p{margin:.6em 0}.brand{font-weight:700;color:#244d42}.intro{color:#536359}.intro p{margin:.25em 0}.items{background:white;border:1px solid #e4e6dc;border-radius:12px;padding:0 12px}.item{display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-bottom:1px solid #edf0e9;cursor:pointer}.item:last-child{border-bottom:0}.item input{flex:0 0 auto;width:25px;height:25px;margin:2px 0 0;accent-color:#244d42}.item input:focus-visible,button:focus-visible{outline:3px solid #ba592f;outline-offset:3px}.item-text{min-width:0;white-space:normal;word-break:normal;overflow-wrap:break-word;hyphens:none}.amount{white-space:nowrap}.item input:checked+.item-text{color:#99a29c;text-decoration:line-through;text-decoration-thickness:1.5px}.detail{font-size:.92em}.note{font-size:.85rem;color:#59685f}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}button{font:inherit;font-weight:600;line-height:1.4;border:0;border-radius:12px;padding:12px 16px;min-height:48px;max-width:100%;background:#244d42;color:white;cursor:pointer;white-space:normal;word-break:normal}button.secondary{color:#244d42;background:#e8eee4}[hidden]{display:none!important}footer{margin-top:24px;color:#59685f;font-size:.85rem}@media(max-width:400px){.actions button{width:100%}}@media print{body{padding:0;background:white}.actions,.save-help,noscript{display:none!important}.item{break-inside:avoid}h2{break-after:avoid}}
+</style></head>
+<body data-filename="${esc(filename)}"><header><p class="brand">Popote · à emporter</p><h1>${htmlText(title)}</h1><div class="intro">${introduction}</div></header>
+<p class="note">Touchez une case ou son texte pour barrer l’élément.</p>
+<p class="note" id="check-status" role="status" aria-live="polite"></p>
+${content || '<p>Aucun élément dans cette liste.</p>'}
+<div class="actions" id="file-actions" hidden><button type="button" id="save-copy">Enregistrer une copie cochée</button><button type="button" id="share-copy" class="secondary" hidden>Partager ma copie cochée</button></div>
+<p class="note save-help">Ce fichier fonctionne hors connexion, dans un navigateur ou un lecteur HTML compatible. Pour conserver ou transmettre vos cases, enregistrez une copie après vos modifications. Le fichier d’origine et la liste dans Popote ne sont pas modifiés.</p>
+<noscript><p class="note">Ce lecteur ne permet pas l’enregistrement des cases. Ouvrez le fichier dans un navigateur autorisant son fonctionnement pour enregistrer une copie cochée.</p></noscript>
+<footer>Une copie indépendante, créée avec Popote.</footer>
+<script>
+(() => {
+  const inputs = [...document.querySelectorAll('.item input[type="checkbox"]')];
+  const status = document.getElementById('check-status');
+  const filename = document.body.dataset.filename;
+  const update = () => { status.textContent = inputs.filter(input => input.checked).length + ' / ' + inputs.length + ' éléments cochés'; };
+  const snapshotFile = () => {
+    const copy = document.documentElement.cloneNode(true);
+    const savedInputs = copy.querySelectorAll('.item input[type="checkbox"]');
+    inputs.forEach((input,index) => { if(input.checked) savedInputs[index].setAttribute('checked',''); else savedInputs[index].removeAttribute('checked'); });
+    return new File(['<!doctype html>\\n' + copy.outerHTML],filename,{type:'text/html'});
+  };
+  document.getElementById('file-actions').hidden = false;
+  inputs.forEach(input => input.addEventListener('change',update));
+  document.getElementById('save-copy').addEventListener('click',() => {
+    const url = URL.createObjectURL(snapshotFile());
+    const link = document.createElement('a'); link.href = url; link.download = filename;
+    document.body.append(link); link.click(); link.remove();
+    setTimeout(() => URL.revokeObjectURL(url),60000);
+    status.textContent = 'Copie préparée avec vos cases actuelles. Conservez le nouveau fichier téléchargé.';
+  });
+  const share = document.getElementById('share-copy');
+  try { share.hidden = !(typeof navigator.share === 'function' && navigator.canShare?.({files:[snapshotFile()]})); } catch { share.hidden = true; }
+  share.addEventListener('click',async () => {
+    try { await navigator.share({files:[snapshotFile()]}); }
+    catch(error) { if(error.name !== 'AbortError') status.textContent = 'Enregistrez une copie cochée, puis joignez ce fichier à votre message.'; }
+  });
+  update();
+})();
+</script></body></html>`;
+}
+
+function shoppingChecklistHtml(recipes, value) {
+  const shopping = cleanShopping(value, recipes);
+  const items = buildShoppingList(recipes, shopping);
+  const introduction = shopping.selections.map(selection => {
+    const recipe = recipes.find(r => r.id === selection.id);
+    return `<p>${htmlText(recipe.title)} — ${recipe.servings ? selection.servings + ' pers.' : 'quantités de la fiche'}${selection.excluded?.length ? ' · ingrédients manquants seulement' : ''}</p>`;
+  }).join('');
+  const groups = new Map();
+  for (const item of items) {
+    if (!groups.has(item.category)) groups.set(item.category, []);
+    const amount = [item.quantity,item.unit].filter(Boolean).join(' ');
+    const details = [...new Set(item.sources.map(s => flowingText(s.detail)).filter(Boolean))];
+    if (!item.numeric && item.raw) details.push('Quantité à adapter aux portions choisies.');
+    const text = `${amount ? `<span class="amount">${htmlText(amount)}</span> ` : ''}${htmlText(item.name)}${details.length ? ` <span class="detail">— ${htmlText(details.join(' ; '))}</span>` : ''}`;
+    groups.get(item.category).push(checklistItem(text, shopping.checked.includes(item.key)));
+  }
+  const content = [...groups].map(([category,rows]) => `<section><h2>${htmlText(category)}</h2><div class="items">${rows.join('')}</div></section>`).join('');
+  return checklistDocument('Mes courses', introduction, content, 'popote-courses-cochees.html');
+}
+
+function recipeChecklistHtml(recipe, people = recipe.servings, progress = {}) {
+  const checkedIngredients = new Set(progress.ingredients || []), checkedSteps = new Set(progress.steps || []);
+  const introduction = `<p>${htmlText(recipe.category)}${people ? ' · ' + htmlText(people) + ' personne(s)' : ''}</p>` + [['Préparation',recipe.prep],['Cuisson',recipe.cook],['Repos',recipe.rest],['Difficulté',recipe.difficulty]].filter(([,v]) => v).map(([label,value]) => `<p>${label} : ${htmlText(value)}</p>`).join('');
+  const ingredientGroups = new Map();
+  for (const item of recipe.ingredients || []) {
+    const group = item.group || 'Ingrédients';
+    if (!ingredientGroups.has(group)) ingredientGroups.set(group,[]);
+    ingredientGroups.get(group).push(checklistItem(htmlText(ingredientLine(item,recipe.servings,people,recipe.category)),checkedIngredients.has(item.id)));
+  }
+  let content = [...ingredientGroups].map(([group,rows]) => `<section><h2>${htmlText(group)}</h2><div class="items">${rows.join('')}</div></section>`).join('');
+  if(recipe.equipment) content += `<section><h2>Matériel</h2><p>${htmlText(recipe.equipment)}</p></section>`;
+  if(recipe.steps?.length) content += `<section><h2>Préparation</h2><div class="items">${recipe.steps.map((step,index) => checklistItem(`${index + 1}. ${step.group ? htmlText(step.group) + ' — ' : ''}${step.title ? '<strong>' + htmlText(step.title) + '</strong> — ' : ''}${htmlText(step.text)}`,checkedSteps.has(step.id))).join('')}</div></section>`;
+  for (const [heading,value] of [['Notes et astuces',recipe.notes],["Note d’origine",recipe.originalText],['Source',recipe.source]]) if(value) content += `<section><h2>${heading}</h2><p class="item-text">${htmlText(value)}</p></section>`;
+  return checklistDocument(recipe.title,introduction,content,'popote-recette-cochee.html');
+}
+
+
 // ----- layout.js -----
 const layoutChoices=['auto','mobile','wide'];
 function createLayoutPreference(root,storage){
@@ -1189,6 +1285,13 @@ async function exportRecipes(recipes,personal=false){
   readyFileShare(form,'#share-zip-ready',file);
 }
 
+function downloadShopping(){
+  const file=new File([shoppingChecklistHtml(state.recipes,state.shopping)],'popote-courses-'+new Date().toISOString().slice(0,10)+'.html',{type:'text/html'}),canShare=supportsFileShare(file);
+  const form=dialogForm('Emporter ma liste de courses',`<p>Le fichier HTML contient de vraies cases à cocher : les produits cochés sont barrés et grisés. Il s’ouvre sans Popote, dans un navigateur ou un lecteur HTML compatible, même hors connexion.</p><p class="mini-note">Pour garder les cases cochées après fermeture, utilisez « Enregistrer une copie cochée » dans le fichier. Chaque destinataire dispose de sa propre copie.</p><p data-share-status role="status">${canShare?'Partagez le fichier ou téléchargez-le.':'Pour le partager : téléchargez-le, puis joignez le fichier HTML à votre message depuis Téléchargements. Certaines messageries limitent les fichiers HTML.'}</p><div class="settings-options"><a class="button" id="download-checklist">${icon('download')}Télécharger la liste à cocher (.html)</a>${canShare?`<button type="button" class="button secondary" id="share-checklist">${icon('share')}Partager la liste à cocher</button>`:''}<button type="button" class="button ghost" data-action="shopping-text">${icon('download')}Télécharger le texte simple (.txt)</button></div>`,null,null,{cancel:'Fermer'});
+  readyDownload(form,'#download-checklist',file);
+  readyFileShare(form,'#share-checklist',file);
+}
+
 function shoppingAssistantDialog(){
   if(!shoppingAssistantText(state.recipes,state.shopping)){toast('Tous les achats sont déjà cochés.');return;}
   const form=dialogForm('Préparer avec une IA',`<p>Choisissez une enseigne, puis copiez le prompt et la liste dans votre IA, ou joignez le fichier texte complet.</p><label class="field">Enseigne<select id="assistant-store">${SHOPPING_STORES.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('')}</select></label><p class="mini-note">Les achats déjà cochés sont exclus. Popote ne détecte pas les IA installées : le téléphone propose les applications qui acceptent le partage de fichier. La préparation du panier dépend des capacités de l’IA ; la commande reste à valider par vous.</p><label class="field">Prompt et liste complète<textarea id="assistant-prompt" readonly rows="9"></textarea></label><p data-share-status role="status"></p><div class="settings-options"><button type="button" class="button" id="assistant-share">${icon('share')}Partager le fichier</button><button type="button" class="button secondary" id="assistant-copy">${icon('copy')}Copier le prompt et la liste</button><button type="button" class="button secondary" id="assistant-download">${icon('download')}Télécharger le fichier</button></div>`,null,null,{cancel:'Fermer'});
@@ -1214,8 +1317,12 @@ function shoppingAssistantDialog(){
 }
 
 function shareRecipe(recipe){
-  const file=recipeTextFile(recipe,progressFor(recipe.id).servings??recipe.servings),canShare=supportsFileShare(file);
-  const form=dialogForm('Partager la recette complète',`<p>La recette est jointe en fichier texte (.txt) pour éviter la coupure des messages longs. Le ZIP contient aussi les photos et permet l’import dans Popote.</p><p data-share-status role="status">${canShare?'Choisissez une application pour envoyer le fichier complet.':'Téléchargez le fichier puis joignez-le à votre message.'}</p><div class="settings-options">${canShare?`<button type="button" class="button" id="share-file-ready">${icon('share')}Partager le fichier texte complet</button>`:''}<a class="button secondary" id="download-text">${icon('download')}Enregistrer le texte complet (.txt)</a><button type="button" class="button secondary" data-action="export-zip" data-id="${esc(recipe.id)}">${icon('download')}Télécharger le ZIP avec les photos</button></div>`,null,null,{cancel:'Fermer'});
+  const progress=progressFor(recipe.id),people=progress.servings??recipe.servings;
+  const htmlFile=new File([recipeChecklistHtml(recipe,people,progress)],'popote-recette.html',{type:'text/html'}),canShareHtml=supportsFileShare(htmlFile);
+  const file=recipeTextFile(recipe,people),canShare=supportsFileShare(file);
+  const form=dialogForm('Partager la recette complète',`<p>La page HTML permet de cocher les ingrédients et les étapes, sans couper les mots. Ouvrez-la dans un navigateur ou un lecteur HTML compatible. Pour conserver vos cases, enregistrez une copie cochée depuis le fichier. Le ZIP contient aussi les photos et permet l’import dans Popote.</p><p data-share-status role="status">${canShare?'Choisissez une application pour envoyer le fichier complet.':'Téléchargez le fichier puis joignez-le à votre message.'}</p><div class="settings-options"><a class="button" id="download-recipe-html">${icon('download')}Télécharger la recette à cocher (.html)</a>${canShareHtml?`<button type="button" class="button secondary" id="share-recipe-html">${icon('share')}Partager la recette à cocher</button>`:''}${canShare?`<button type="button" class="button secondary" id="share-file-ready">${icon('share')}Partager le fichier texte complet</button>`:''}<a class="button secondary" id="download-text">${icon('download')}Enregistrer le texte complet (.txt)</a><button type="button" class="button secondary" data-action="export-zip" data-id="${esc(recipe.id)}">${icon('download')}Télécharger le ZIP avec les photos</button></div>`,null,null,{cancel:'Fermer'});
+  readyDownload(form,'#download-recipe-html',htmlFile);
+  readyFileShare(form,'#share-recipe-html',htmlFile);
   readyDownload(form,'#download-text',file);
   readyFileShare(form,'#share-file-ready',file);
 }
@@ -1318,6 +1425,7 @@ async function action(button){
     case'shopping-uncheck':await commit(next=>{next.shopping=cleanShopping(next.shopping,next.recipes);next.shopping.checked=[];});render();break;
     case'shopping-copy':{const text=shoppingText(state.recipes,state.shopping);try{await navigator.clipboard.writeText(text);toast('Liste copiée : vous pouvez la coller dans un message.');}catch{dialogForm('Votre liste à copier','<label class="field">Sélectionnez le texte pour le copier<textarea readonly rows="12">'+esc(text)+'</textarea></label>',null,null,{cancel:'Fermer'});modal.querySelector('textarea').select();}break;}
     case'shopping-ai':shoppingAssistantDialog();break;
+    case'shopping-download':downloadShopping();break;
     case'shopping-text':download(new Blob([shoppingText(state.recipes,state.shopping)],{type:'text/plain;charset=utf-8'}),'popote-courses-'+new Date().toISOString().slice(0,10)+'.txt');break;
     case'home':favoritesOnly=false;await navigate('#home');break;
     case'favorites':favoritesOnly=true;await navigate('#home');break;
@@ -1483,6 +1591,7 @@ async function start(){
 }
 void setupSW();
 start();
+
 
 
 
