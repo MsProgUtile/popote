@@ -214,3 +214,8 @@ Le choix des recettes dans Mes courses est regroupé en catégories repliables a
 ### Version 0.16.8
 
 Les listes de courses et les recettes peuvent être téléchargées en HTML autonome, avec de vraies cases à cocher qui barrent et grisent le texte. Les lignes s’adaptent à l’écran et les précisions restent dans la même ligne quand la largeur le permet. Les cases actuelles de Popote sont reprises. Les fichiers sont indépendants du carnet et ne chargent aucune ressource distante. L’enregistrement explicite d’une copie permet de conserver et transmettre les nouvelles cases (si le lecteur autorise le JavaScript) ; aucune persistance des fichiers locaux n’est supposée. Le partage natif est proposé uniquement si le navigateur accepte le HTML ; téléchargement et texte simple restent disponibles. Les ZIP avec photos et les exports texte pour IA sont conservés.
+
+
+### Version 0.16.9
+
+« Partager la liste » et « Partager la recette » demandent immédiatement le partage natif du fichier HTML complet, sans téléchargement préalable. Une annulation reste silencieuse ; seule une indisponibilité ouvre les options de téléchargement. Les copies reprennent les portions et cases actuelles. Les exports .txt sont retirés des menus ordinaires ; seul l’export destiné aux IA conserve son fichier texte complet. Le ZIP de sauvegarde avec photos et le fonctionnement hors connexion sont conservés. Le support du partage dépend du navigateur et des applications destinataires.
