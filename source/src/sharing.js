@@ -53,3 +53,13 @@ export function invokeFileShare(file, platform = globalThis.navigator) {
   if (!supportsFileShare(file, platform)) return Promise.resolve('unavailable');
   return invokeRecipeShare({files:[file]}, platform);
 }
+
+export function shareFileOrFallback(file, fallback, platform = globalThis.navigator) {
+  // Keep the native call inside the original tap. Never await generation,
+  // download the file, or open a dialog before requesting the share sheet.
+  return invokeFileShare(file, platform).then(result => {
+    if (result === 'unavailable') fallback(file);
+    return result;
+  });
+}
+
