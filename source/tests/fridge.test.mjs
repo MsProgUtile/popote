@@ -15,7 +15,7 @@ test('le filtre du frigo limite le classement et le compteur à la catégorie ch
   assert.deepEqual(rankFridgeRecipes(rows,pantry,'Dessert').map(m=>m.recipe.id),['dessert-pret','dessert-incomplet']);
   const html=fridgeResults(rows,pantry,r=>`<article>${r.id}</article>`,'Dessert');
   assert.ok(html.includes('1 avec tous les ingrédients'));assert.ok(!html.includes('<article>entree</article>'));
-  assert.equal(rankFridgeRecipes(recipes,pantry).length,134);
+  assert.equal(rankFridgeRecipes(recipes,pantry).length,163);
   assert.deepEqual(pantry,snapshot);assert.ok(fridgeResults(rows,pantry,()=>'', 'Soupe').includes('Aucune recette dans cette catégorie.'));
 });
 
@@ -110,4 +110,5 @@ test('la recherche distingue œufs et bœuf, accepte accents, préfixes et noms 
   assert.ok(fridgeMatchesSearch('豆腐','豆'));
   assert.ok(fridgeMatchesSearch('Beurre beurre',''));
 });
+
 

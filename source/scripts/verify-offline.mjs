@@ -29,4 +29,5 @@ for(const name of ['index.html','app.js','styles.css','seeds.json',...recipes.ma
   let response;events.get('fetch')({request:new Request(base+name),respondWith:p=>{response=p}});
   const result=await response;assert.ok(result.ok,name);assert.ok((await result.arrayBuffer()).byteLength>0,name);
 }
-console.log('Offline verified: app shell, catalogue and all 134 covers; unrelated caches preserved.');
+console.log(`Offline verified: app shell, catalogue and all ${recipes.length} covers; unrelated caches preserved.`);
+

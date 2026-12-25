@@ -26,10 +26,11 @@ test('ZIP corrompu ou chemin sortant refusé',async()=>{
   await assert.rejects(readZip(new Blob(['pas un zip'])));
 });
 test('les notes Keep publiées sont culinaires et les références sont valides',async()=>{
-  const seeds=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));assert.equal(seeds.length,134);seeds.forEach(validateRecipe);
+  const seeds=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));assert.equal(seeds.length,163);seeds.forEach(validateRecipe);
   assert.ok(!JSON.stringify(seeds).includes('PETITE ATTENTION POUR MA FEMME'));assert.ok(!JSON.stringify(seeds).includes('Deux jours après son opération'));
   assert.ok(seeds.every(r=>Number.isFinite(r.servings)&&r.servings>0));assert.ok(seeds.filter(r=>(r.introducedIn??1)<5).every(r=>r.servings===4));assert.ok(seeds.every(r=>CATEGORIES.includes(r.category)));
   assert.equal(new Set(seeds.map(r=>r.photo)).size,seeds.length);
   for(const r of seeds){assert.ok(r.photo);assert.ok(r.steps.length>=(r.introducedIn===11?2:4));assert.ok(r.prep&&(r.introducedIn===11||r.cook||r.rest));if(r.photo){assert.ok(r.photo.startsWith('dish-'));assert.ok((await fs.stat(new URL('../public/'+r.photo,import.meta.url))).size>1000);}else assert.fail('Couverture absente');}
 });
+
 

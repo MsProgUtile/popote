@@ -219,3 +219,8 @@ Les listes de courses et les recettes peuvent être téléchargées en HTML auto
 ### Version 0.16.9
 
 « Partager la liste » et « Partager la recette » demandent immédiatement le partage natif du fichier HTML complet, sans téléchargement préalable. Une annulation reste silencieuse ; seule une indisponibilité ouvre les options de téléchargement. Les copies reprennent les portions et cases actuelles. Les exports .txt sont retirés des menus ordinaires ; seul l’export destiné aux IA conserve son fichier texte complet. Le ZIP de sauvegarde avec photos et le fonctionnement hors connexion sont conservés. Le support du partage dépend du navigateur et des applications destinataires.
+
+
+### Version 0.17.0 — Apéritifs maison
+
+Ajoute 29 fiches illustrées pour 4 personnes, soit 163 recettes et 30 choix Apéro : tartinades, bouchées froides et chaudes, mini-quiches sans pâte, roulés jambon–fromage, plateaux à grignoter et quatre mini-bruschettas. Les rendements en pièces, préparations à l’avance et variantes halal figurent dans les notes. Les fiches dînatoires portent un repère dans leurs notes. Aucune ancienne recette n’est modifiée. La révision de catalogue 15 ajoute les nouvelles fiches une fois, en préservant les recettes personnelles, suppressions, favoris, frigo et courses. Les nouveaux JPEG sont optimisés pour le cache hors connexion.
