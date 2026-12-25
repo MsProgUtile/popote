@@ -208,3 +208,9 @@ Le nom et le sous-titre sont centralisés dans `src/core.js`. L’icône et le m
 ### Version 0.16.7
 
 Le choix des recettes dans Mes courses est regroupé en catégories repliables avec compteurs et recherche. Les mots des boutons ne sont plus coupés et la barre d’enregistrement adapte ses rangées à la place disponible. « Préparer avec une IA » génère localement un prompt et une liste complète des achats non cochés, à copier, télécharger ou partager en pièce jointe texte si le téléphone le permet. Aucune détection des applications tierces installées ni connexion marchande automatique ; l’utilisateur choisit sa destination et valide sa commande.
+
+
+
+### Version 0.16.8
+
+Les listes de courses et les recettes peuvent être téléchargées en HTML autonome, avec de vraies cases à cocher qui barrent et grisent le texte. Les lignes s’adaptent à l’écran et les précisions restent dans la même ligne quand la largeur le permet. Les cases actuelles de Popote sont reprises. Les fichiers sont indépendants du carnet et ne chargent aucune ressource distante. L’enregistrement explicite d’une copie permet de conserver et transmettre les nouvelles cases (si le lecteur autorise le JavaScript) ; aucune persistance des fichiers locaux n’est supposée. Le partage natif est proposé uniquement si le navigateur accepte le HTML ; téléchargement et texte simple restent disponibles. Les ZIP avec photos et les exports texte pour IA sont conservés.

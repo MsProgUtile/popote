@@ -1,7 +1,7 @@
 name: Validate Popote
 on:
   push:
-    branches: [main, fix/shopping-and-mobile-0167]
+    branches: [main, fix/interactive-exports-0168]
   pull_request:
 permissions:
   contents: read
@@ -55,7 +55,7 @@ jobs:
                 const bytes=Buffer.from(await response.arrayBuffer());
                 if(!bytes.equals(expected.get(name)))throw Error(name+' is not the expected published build yet');
               }
-              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.7 build.');
+              console.log('Live Pages verified: all 6 app/catalog assets match the tested 0.16.8 build.');
               process.exit(0);
             }catch(error){last=error;console.log('Waiting for Pages: '+error.message);if(attempt<11)await new Promise(resolve=>setTimeout(resolve,10000));}
           }

@@ -7,6 +7,7 @@ import { readAll, write } from './db.js';
 import { preparePhoto, referencedImages, builtinImageIds } from './images.js';
 import { energyBadge, energySection } from './nutrition.js';
 import { exportArchive, importArchive } from './archive.js';
+import { shoppingChecklistHtml, recipeChecklistHtml } from './checklist-export.js';
 import { recipeTextFile, supportsFileShare, invokeFileShare } from './sharing.js';
 import { CATALOG_REVISION, updateCatalog } from './catalog.js';
 import { cleanShopping, reconcileShopping, buildShoppingList, shoppingPage, shoppingText } from './shopping.js';
@@ -200,6 +201,13 @@ async function exportRecipes(recipes,personal=false){
   readyFileShare(form,'#share-zip-ready',file);
 }
 
+function downloadShopping(){
+  const file=new File([shoppingChecklistHtml(state.recipes,state.shopping)],'popote-courses-'+new Date().toISOString().slice(0,10)+'.html',{type:'text/html'}),canShare=supportsFileShare(file);
+  const form=dialogForm('Emporter ma liste de courses',`<p>Le fichier HTML contient de vraies cases à cocher : les produits cochés sont barrés et grisés. Il s’ouvre sans Popote, dans un navigateur ou un lecteur HTML compatible, même hors connexion.</p><p class="mini-note">Pour garder les cases cochées après fermeture, utilisez « Enregistrer une copie cochée » dans le fichier. Chaque destinataire dispose de sa propre copie.</p><p data-share-status role="status">${canShare?'Partagez le fichier ou téléchargez-le.':'Pour le partager : téléchargez-le, puis joignez le fichier HTML à votre message depuis Téléchargements. Certaines messageries limitent les fichiers HTML.'}</p><div class="settings-options"><a class="button" id="download-checklist">${icon('download')}Télécharger la liste à cocher (.html)</a>${canShare?`<button type="button" class="button secondary" id="share-checklist">${icon('share')}Partager la liste à cocher</button>`:''}<button type="button" class="button ghost" data-action="shopping-text">${icon('download')}Télécharger le texte simple (.txt)</button></div>`,null,null,{cancel:'Fermer'});
+  readyDownload(form,'#download-checklist',file);
+  readyFileShare(form,'#share-checklist',file);
+}
+
 function shoppingAssistantDialog(){
   if(!shoppingAssistantText(state.recipes,state.shopping)){toast('Tous les achats sont déjà cochés.');return;}
   const form=dialogForm('Préparer avec une IA',`<p>Choisissez une enseigne, puis copiez le prompt et la liste dans votre IA, ou joignez le fichier texte complet.</p><label class="field">Enseigne<select id="assistant-store">${SHOPPING_STORES.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('')}</select></label><p class="mini-note">Les achats déjà cochés sont exclus. Popote ne détecte pas les IA installées : le téléphone propose les applications qui acceptent le partage de fichier. La préparation du panier dépend des capacités de l’IA ; la commande reste à valider par vous.</p><label class="field">Prompt et liste complète<textarea id="assistant-prompt" readonly rows="9"></textarea></label><p data-share-status role="status"></p><div class="settings-options"><button type="button" class="button" id="assistant-share">${icon('share')}Partager le fichier</button><button type="button" class="button secondary" id="assistant-copy">${icon('copy')}Copier le prompt et la liste</button><button type="button" class="button secondary" id="assistant-download">${icon('download')}Télécharger le fichier</button></div>`,null,null,{cancel:'Fermer'});
@@ -225,8 +233,12 @@ function shoppingAssistantDialog(){
 }
 
 function shareRecipe(recipe){
-  const file=recipeTextFile(recipe,progressFor(recipe.id).servings??recipe.servings),canShare=supportsFileShare(file);
-  const form=dialogForm('Partager la recette complète',`<p>La recette est jointe en fichier texte (.txt) pour éviter la coupure des messages longs. Le ZIP contient aussi les photos et permet l’import dans Popote.</p><p data-share-status role="status">${canShare?'Choisissez une application pour envoyer le fichier complet.':'Téléchargez le fichier puis joignez-le à votre message.'}</p><div class="settings-options">${canShare?`<button type="button" class="button" id="share-file-ready">${icon('share')}Partager le fichier texte complet</button>`:''}<a class="button secondary" id="download-text">${icon('download')}Enregistrer le texte complet (.txt)</a><button type="button" class="button secondary" data-action="export-zip" data-id="${esc(recipe.id)}">${icon('download')}Télécharger le ZIP avec les photos</button></div>`,null,null,{cancel:'Fermer'});
+  const progress=progressFor(recipe.id),people=progress.servings??recipe.servings;
+  const htmlFile=new File([recipeChecklistHtml(recipe,people,progress)],'popote-recette.html',{type:'text/html'}),canShareHtml=supportsFileShare(htmlFile);
+  const file=recipeTextFile(recipe,people),canShare=supportsFileShare(file);
+  const form=dialogForm('Partager la recette complète',`<p>La page HTML permet de cocher les ingrédients et les étapes, sans couper les mots. Ouvrez-la dans un navigateur ou un lecteur HTML compatible. Pour conserver vos cases, enregistrez une copie cochée depuis le fichier. Le ZIP contient aussi les photos et permet l’import dans Popote.</p><p data-share-status role="status">${canShare?'Choisissez une application pour envoyer le fichier complet.':'Téléchargez le fichier puis joignez-le à votre message.'}</p><div class="settings-options"><a class="button" id="download-recipe-html">${icon('download')}Télécharger la recette à cocher (.html)</a>${canShareHtml?`<button type="button" class="button secondary" id="share-recipe-html">${icon('share')}Partager la recette à cocher</button>`:''}${canShare?`<button type="button" class="button secondary" id="share-file-ready">${icon('share')}Partager le fichier texte complet</button>`:''}<a class="button secondary" id="download-text">${icon('download')}Enregistrer le texte complet (.txt)</a><button type="button" class="button secondary" data-action="export-zip" data-id="${esc(recipe.id)}">${icon('download')}Télécharger le ZIP avec les photos</button></div>`,null,null,{cancel:'Fermer'});
+  readyDownload(form,'#download-recipe-html',htmlFile);
+  readyFileShare(form,'#share-recipe-html',htmlFile);
   readyDownload(form,'#download-text',file);
   readyFileShare(form,'#share-file-ready',file);
 }
@@ -329,6 +341,7 @@ async function action(button){
     case'shopping-uncheck':await commit(next=>{next.shopping=cleanShopping(next.shopping,next.recipes);next.shopping.checked=[];});render();break;
     case'shopping-copy':{const text=shoppingText(state.recipes,state.shopping);try{await navigator.clipboard.writeText(text);toast('Liste copiée : vous pouvez la coller dans un message.');}catch{dialogForm('Votre liste à copier','<label class="field">Sélectionnez le texte pour le copier<textarea readonly rows="12">'+esc(text)+'</textarea></label>',null,null,{cancel:'Fermer'});modal.querySelector('textarea').select();}break;}
     case'shopping-ai':shoppingAssistantDialog();break;
+    case'shopping-download':downloadShopping();break;
     case'shopping-text':download(new Blob([shoppingText(state.recipes,state.shopping)],{type:'text/plain;charset=utf-8'}),'popote-courses-'+new Date().toISOString().slice(0,10)+'.txt');break;
     case'home':favoritesOnly=false;await navigate('#home');break;
     case'favorites':favoritesOnly=true;await navigate('#home');break;
@@ -494,4 +507,5 @@ async function start(){
 }
 void setupSW();
 start();
+
 
