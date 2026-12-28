@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.17.1";
+const APP_VERSION="0.17.2";
 
 
 // ----- core.js -----
@@ -196,6 +196,8 @@ const compiledFoods=foods.map(([pattern,...values])=>[new RegExp('(?:^|[^a-z])(?
 const normalize=value=>fold(value).replace(/œ/g,'oe').replace(/[’‘]/g,"'");
 function ingredientEnergy(item){
   const name=normalize(item.name),unit=normalize(item.unit).trim();
+  // Gross shell-on weights cannot be counted as edible flesh.
+  if(/\b(?:entier|entiere)s?\b/.test(name)&&/crevette|crustace|crabe|tourteau|homard/.test(name))return null;
   if(/edulcorant|carcasse/.test(name))return null;
   const row=compiledFoods.find(([pattern])=>pattern.test(name));if(!row)return null;
   const [,kcal,piece,density=1]=row;
@@ -395,6 +397,8 @@ function isCookingWater(name){
 function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
+  if(has(/\b(?:tourteaux?|huitres?|langoustines?|bulots?|bigorneaux?|tarama)\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\b(?:mini-)?blinis?\b/))return SHOPPING_CATEGORIES[8];
   if(has(/\bcheddar\b/))return SHOPPING_CATEGORIES[4];
   if(has(/\b(?:tahini|tabasco|noix de cajou|cerneaux? de noix)\b/))return SHOPPING_CATEGORIES[6];
   if(has(/\b(?:romarin|petits? pois)\b/))return SHOPPING_CATEGORIES[2];
@@ -766,7 +770,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=16;
+const CATALOG_REVISION=17;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
