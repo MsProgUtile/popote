@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.17.2";
+const APP_VERSION="0.17.3";
 
 
 // ----- core.js -----
@@ -397,6 +397,8 @@ function isCookingWater(name){
 function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
+  if(has(/\bfruits? de mer\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\bpont.l.eveque\b/))return SHOPPING_CATEGORIES[4];
   if(has(/\b(?:tourteaux?|huitres?|langoustines?|bulots?|bigorneaux?|tarama)\b/))return SHOPPING_CATEGORIES[1];
   if(has(/\b(?:mini-)?blinis?\b/))return SHOPPING_CATEGORIES[8];
   if(has(/\bcheddar\b/))return SHOPPING_CATEGORIES[4];
@@ -770,7 +772,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=17;
+const CATALOG_REVISION=18;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
