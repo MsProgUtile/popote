@@ -20087,7 +20087,7 @@
   {
     "id": "menu-festif-fruits-de-mer",
     "title": "Menu festif de fruits de mer",
-    "category": "Plat principal",
+    "category": "Autre",
     "servings": 4,
     "prep": "1 h",
     "cook": "20 à 25 min",
@@ -20409,7 +20409,7 @@
     "originalText": "",
     "importWarning": "",
     "introducedIn": 17,
-    "catalogRevision": 18,
-    "updatedAt": "2026-12-28T20:00:00.000Z"
+    "catalogRevision": 19,
+    "updatedAt": "2026-12-28T20:30:00.000Z"
   }
 ]

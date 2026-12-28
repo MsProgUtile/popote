@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.17.3";
+const APP_VERSION="0.17.4";
 
 
 // ----- core.js -----
@@ -772,7 +772,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=18;
+const CATALOG_REVISION=19;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -878,8 +878,8 @@ function updateCatalog(current,legacy,revised){
     // A deleted recipe stays deleted. Personal additions are never touched.
     if(index<0)continue;
     if(sameRecipeContent(next.recipes[index],latest))continue;
-    const old=legacy.find(r=>r.id===latest.id);
-    if(old&&sameRecipeContent(next.recipes[index],old)){
+    const old=legacy.find(r=>r.id===latest.id&&sameRecipeContent(next.recipes[index],r));
+    if(old){
       const saved=next.recipes[index],corrected=correctedRecipe(saved,latest);
       next.recipes[index]=corrected;replaced++;
       if(next.progress[latest.id])next.progress[latest.id]=transferredProgress(next.progress[latest.id],saved,corrected);
