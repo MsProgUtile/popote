@@ -72,7 +72,7 @@ test('migration 17 vers 18 : mise à jour du menu officiel, données personnelle
  const snapshot=structuredClone(before),result=updateCatalog(before,legacy,recipes);
  assert.equal(result.replaced,1);assert.equal(result.added,0);assert.equal(result.preserved,0);
  assert.equal(result.state.recipes.length,164);
- const revised=result.state.recipes.find(r=>r.id===id);assert.equal(revised.catalogRevision,18);assert.equal(revised.photo,'photo-personnelle.jpg');
+ const revised=result.state.recipes.find(r=>r.id===id);assert.equal(revised.catalogRevision,19);assert.equal(revised.photo,'photo-personnelle.jpg');
  for(const r of snapshot.recipes)if(r.id!==id)assert.deepEqual(result.state.recipes.find(n=>n.id===r.id),r);
  for(const f of ['favorites','progress','shopping','fridge','timers','categories'])assert.deepEqual(result.state[f],snapshot[f]);
  assert.deepEqual(before,snapshot);assert.deepEqual(updateCatalog(result.state,legacy,recipes).state,result.state);
@@ -81,4 +81,19 @@ test('migration 17 vers 18 : mise à jour du menu officiel, données personnelle
  assert.ok(preserved.state.recipes.find(r=>r.id===id).notes.endsWith('Ma variante'));
  const deleted=structuredClone(before);deleted.recipes=deleted.recipes.filter(r=>r.id!==id);
  assert.ok(!updateCatalog(deleted,legacy,recipes).state.recipes.some(r=>r.id===id));
+});
+
+test('le menu officiel de révision 18 passe dans Autre sans changer les quantités ni les choix enregistrés',()=>{
+ const old=legacy.find(r=>r.id===id&&r.catalogRevision===18);assert.ok(old);
+ const before={catalogRevision:18,recipes:[structuredClone(old)],favorites:[id],progress:{[id]:{ingredients:[id+'-i4'],steps:[id+'-s0'],servings:8}},shopping:{selections:[{id,servings:8}],checked:['custom']},fridge:{checked:['lait']},timers:[],categories:['Famille']};
+ const snapshot=structuredClone(before),next=updateCatalog(before,legacy,recipes).state;
+ const moved=next.recipes.find(r=>r.id===id);
+ assert.equal(moved.category,'Autre');
+ assert.deepEqual(moved.ingredients,old.ingredients);assert.deepEqual(moved.steps,old.steps);
+ assert.equal(next.recipes.filter(r=>r.id===id||r.catalogOriginalId===id).length,1);
+ for(const field of ['favorites','progress','shopping','fridge','timers','categories'])assert.deepEqual(next[field],snapshot[field]);
+ assert.deepEqual(before,snapshot);
+ const personal=structuredClone(before);personal.recipes[0].notes+=' Ma variante';
+ const preserved=updateCatalog(personal,legacy,recipes).state;
+ assert.ok(preserved.recipes.find(r=>r.id===id).notes.endsWith('Ma variante'));
 });

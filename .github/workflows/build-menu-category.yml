@@ -1,0 +1,35 @@
+# Only modifies the existing public menu and stores its already-public prior version as a migration baseline.
+# No private browser data or local user archives are read.
+name: Move festive menu category
+on:
+  push:
+    branches: [fix/menu-category-autre]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Revise public menu, test and build
+        working-directory: source
+        run: |
+          node scripts/move-festive-menu-category.mjs
+          npm test
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Synchronize generated publication files
+        run: |
+          cp -a source/dist/. .
+          git add app.js sw.js seeds.json catalog-legacy.json styles.css index.html source/src/version.js source/public/seeds.json source/public/catalog-legacy.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "build: publish Popote 0.17.4 festive menu category"
+            git push origin HEAD:fix/menu-category-autre
+          fi
