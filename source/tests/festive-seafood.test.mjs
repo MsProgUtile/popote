@@ -36,12 +36,49 @@ test('courses du menu pour 8 : saumon, coquillages et accompagnements communs ne
  const items=buildShoppingList(recipes,{selections:[{id,servings:8}],checked:[]});
  assert.equal(items.find(i=>/saumon/.test(i.name)).total,640);
  assert.equal(items.find(i=>/tourteau/.test(i.name)).total,4);
- assert.equal(items.filter(i=>/pain/.test(i.name)).length,1);
- assert.equal(items.find(i=>/pain/.test(i.name)).total,800);
- assert.equal(items.find(i=>/hu[iî]tre/.test(i.name)).total,48);
+ assert.equal(items.filter(i=>/pain/.test(i.name)).length,2);
+ assert.equal(items.find(i=>/pain de seigle/.test(i.name)).total,600);
+ assert.equal(items.find(i=>/pain de mie/.test(i.name)).total,400);
+ assert.equal(items.find(i=>/hu[iî]tre/.test(i.name)).total,24);
 });
 test('les carapaces des crevettes entières ne sont pas assimilées à de la chair pour les calories',()=>{
  assert.equal(ingredientEnergy({name:'crevettes roses entières cuites',quantity:'600',unit:'g'}),null);
  assert.equal(ingredientEnergy({name:'crevettes décortiquées',quantity:'600',unit:'g'}),570);
  const energy=recipeEnergy(menu);assert.ok(energy.perPerson>0);assert.ok(energy.missing.includes('crevettes roses entières cuites'));
+});
+
+test('menu révisé : 8 mini-quiches, 12 huîtres, 1 kg de crevettes et cinq fromages pesés',()=>{
+ const get=name=>menu.ingredients.find(i=>i.name===name);
+ assert.equal(get('huîtres').quantity,'12');assert.equal(get('crevettes roses entières cuites').quantity,'1000');
+ assert.equal(get('pain de mie brioché').quantity,'200');assert.equal(get('mélange de fruits de mer cuit et décortiqué').quantity,'100');
+ const cheeses=menu.ingredients.filter(i=>i.group.startsWith('Plateau de cinq fromages'));
+ assert.equal(cheeses.length,5);assert.ok(cheeses.every(i=>i.unit==='g'&&Number(i.quantity)===60));
+ assert.equal(cheeses.reduce((sum,i)=>sum+Number(i.quantity),0),300);
+ assert.ok(menu.steps.some(s=>s.title==='Cuire les mini-quiches sans pâte'&&s.text.includes('180 °C')));
+ assert.ok(menu.steps.some(s=>s.title==='Présenter le plateau de cinq fromages'));
+ const items=buildShoppingList(recipes,{selections:[{id,servings:8}],checked:[]});
+ assert.equal(items.find(i=>/crevettes roses/.test(i.name)).total,2000);
+ assert.equal(items.find(i=>/creme fraiche|crème fraîche/.test(i.name)).total,400);
+ for(const cheese of cheeses){
+  const key=cheese.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const found=items.find(i=>i.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(key));
+  assert.ok(found,cheese.name);assert.equal(found.unit,'g');assert.equal(found.total,120);
+ }
+});
+test('migration 17 vers 18 : mise à jour du menu officiel, données personnelles et autres recettes conservées',()=>{
+ const baseline=legacy.find(r=>r.id===id);assert.equal(baseline.catalogRevision,17);
+ const official=structuredClone(baseline);official.photo='photo-personnelle.jpg';
+ const before={catalogRevision:17,recipes:structuredClone(recipes).map(r=>r.id===id?official:r),favorites:[id],progress:{[id]:{ingredients:[id+'-i4'],steps:[id+'-s0'],servings:8}},shopping:{selections:[{id,servings:8}],checked:['custom']},fridge:{checked:['lait']},timers:[],categories:['Famille']};
+ const snapshot=structuredClone(before),result=updateCatalog(before,legacy,recipes);
+ assert.equal(result.replaced,1);assert.equal(result.added,0);assert.equal(result.preserved,0);
+ assert.equal(result.state.recipes.length,164);
+ const revised=result.state.recipes.find(r=>r.id===id);assert.equal(revised.catalogRevision,18);assert.equal(revised.photo,'photo-personnelle.jpg');
+ for(const r of snapshot.recipes)if(r.id!==id)assert.deepEqual(result.state.recipes.find(n=>n.id===r.id),r);
+ for(const f of ['favorites','progress','shopping','fridge','timers','categories'])assert.deepEqual(result.state[f],snapshot[f]);
+ assert.deepEqual(before,snapshot);assert.deepEqual(updateCatalog(result.state,legacy,recipes).state,result.state);
+ const own=structuredClone(before);own.recipes.find(r=>r.id===id).notes+=' Ma variante';
+ const preserved=updateCatalog(own,legacy,recipes);assert.equal(preserved.preserved,1);
+ assert.ok(preserved.state.recipes.find(r=>r.id===id).notes.endsWith('Ma variante'));
+ const deleted=structuredClone(before);deleted.recipes=deleted.recipes.filter(r=>r.id!==id);
+ assert.ok(!updateCatalog(deleted,legacy,recipes).state.recipes.some(r=>r.id===id));
 });
