@@ -6614,14 +6614,14 @@
     "rest": "",
     "difficulty": "Facile",
     "equipment": "Appareil à raclette\nCasserole\nPlateaux\nSaladier",
-    "notes": "Portions généreuses : 300 g de fromage, 400 g de pommes de terre et 180 g de charcuterie par personne. Choisir des charcuteries certifiées halal et un fromage conforme aux exigences halal des convives, en vérifiant notamment la présure ou la certification. La base utilise uniquement de la charcuterie de poulet.",
+    "notes": "Portions généreuses : 330 g de fromage, 400 g de pommes de terre et 162 g de charcuterie par personne. Choisir des charcuteries certifiées halal et un fromage conforme aux exigences halal des convives, en vérifiant notamment la présure ou la certification. La base utilise uniquement de la charcuterie de poulet.",
     "source": "Carnet familial — recette et quantités validées pour Popote",
     "photo": "dish-raclette-halal.jpg",
     "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-raclette-halal-i0",
-        "quantity": "1200",
+        "quantity": "1320",
         "unit": "g",
         "name": "fromage à raclette",
         "detail": "adapté aux exigences halal des convives",
@@ -6661,7 +6661,7 @@
       },
       {
         "id": "famille-raclette-halal-i5",
-        "quantity": "300",
+        "quantity": "270",
         "unit": "g",
         "name": "jambon de poulet",
         "detail": "certifié halal",
@@ -6669,7 +6669,7 @@
       },
       {
         "id": "famille-raclette-halal-i6",
-        "quantity": "240",
+        "quantity": "216",
         "unit": "g",
         "name": "saucisson de poulet",
         "detail": "certifié halal",
@@ -6677,7 +6677,7 @@
       },
       {
         "id": "famille-raclette-halal-i7",
-        "quantity": "180",
+        "quantity": "162",
         "unit": "g",
         "name": "poulet fumé",
         "detail": "certifié halal",
@@ -6744,9 +6744,9 @@
     ],
     "originalText": "",
     "importWarning": "",
-    "catalogRevision": 6,
+    "catalogRevision": 16,
     "introducedIn": 6,
-    "updatedAt": "2026-12-22T19:00:00.000Z"
+    "updatedAt": "2026-12-28T12:00:00.000Z"
   },
   {
     "id": "famille-raclette-traditionnelle",
@@ -6758,14 +6758,14 @@
     "rest": "",
     "difficulty": "Facile",
     "equipment": "Appareil à raclette\nCasserole\nPlateaux\nSaladier",
-    "notes": "Version conviviale avec charcuterie de porc : jambon blanc, jambon cru, rosette et coppa. Portions généreuses par personne : 300 g de fromage, 400 g de pommes de terre et 180 g de charcuterie. La salade est assaisonnée à l’huile de noix et au vinaigre de vin.",
+    "notes": "Version conviviale avec charcuterie de porc : jambon blanc, jambon cru, rosette et coppa. Portions généreuses par personne : 330 g de fromage, 400 g de pommes de terre et 162 g de charcuterie. La salade est assaisonnée à l’huile de noix et au vinaigre de vin.",
     "source": "Carnet familial — recette et quantités validées pour Popote",
     "photo": "dish-raclette-traditionnelle.jpg",
     "photoCredit": "Illustration photographique générée pour Popote",
     "ingredients": [
       {
         "id": "famille-raclette-traditionnelle-i0",
-        "quantity": "1200",
+        "quantity": "1320",
         "unit": "g",
         "name": "fromage à raclette",
         "detail": "",
@@ -6805,7 +6805,7 @@
       },
       {
         "id": "famille-raclette-traditionnelle-i5",
-        "quantity": "240",
+        "quantity": "216",
         "unit": "g",
         "name": "jambon blanc",
         "detail": "",
@@ -6813,7 +6813,7 @@
       },
       {
         "id": "famille-raclette-traditionnelle-i6",
-        "quantity": "240",
+        "quantity": "216",
         "unit": "g",
         "name": "jambon cru",
         "detail": "",
@@ -6821,7 +6821,7 @@
       },
       {
         "id": "famille-raclette-traditionnelle-i7",
-        "quantity": "120",
+        "quantity": "108",
         "unit": "g",
         "name": "rosette",
         "detail": "",
@@ -6829,7 +6829,7 @@
       },
       {
         "id": "famille-raclette-traditionnelle-i8",
-        "quantity": "120",
+        "quantity": "108",
         "unit": "g",
         "name": "coppa",
         "detail": "",
@@ -6896,9 +6896,9 @@
     ],
     "originalText": "",
     "importWarning": "",
-    "catalogRevision": 6,
+    "catalogRevision": 16,
     "introducedIn": 6,
-    "updatedAt": "2026-12-22T19:00:00.000Z"
+    "updatedAt": "2026-12-28T12:00:00.000Z"
   },
   {
     "id": "famille-bruschettas-charcuterie",

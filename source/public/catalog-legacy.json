@@ -2953,5 +2953,301 @@
     "importWarning": "",
     "catalogRevision": 3,
     "introducedIn": 3
+  },
+  {
+    "id": "famille-raclette-halal",
+    "title": "Raclette halal",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "35 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Appareil à raclette\nCasserole\nPlateaux\nSaladier",
+    "notes": "Portions généreuses : 300 g de fromage, 400 g de pommes de terre et 180 g de charcuterie par personne. Choisir des charcuteries certifiées halal et un fromage conforme aux exigences halal des convives, en vérifiant notamment la présure ou la certification. La base utilise uniquement de la charcuterie de poulet.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-raclette-halal.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-raclette-halal-i0",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "fromage à raclette",
+        "detail": "adapté aux exigences halal des convives",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i1",
+        "quantity": "1600",
+        "unit": "g",
+        "name": "pommes de terre à chair ferme",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "cornichons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "petits oignons au vinaigre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i5",
+        "quantity": "300",
+        "unit": "g",
+        "name": "jambon de poulet",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i6",
+        "quantity": "240",
+        "unit": "g",
+        "name": "saucisson de poulet",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i7",
+        "quantity": "180",
+        "unit": "g",
+        "name": "poulet fumé",
+        "detail": "certifié halal",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i8",
+        "quantity": "3",
+        "unit": "cl",
+        "name": "huile d’olive",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i9",
+        "quantity": "1",
+        "unit": "cl",
+        "name": "jus de citron",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-halal-i10",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-raclette-halal-s0",
+        "title": "Cuire les pommes de terre",
+        "text": "Laver les pommes de terre et les mettre dans une casserole d’eau froide salée. Porter à ébullition et cuire 25 à 35 minutes selon leur taille, jusqu’à ce qu’une lame les traverse facilement. Égoutter et garder au chaud avec leur peau.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-halal-s1",
+        "title": "Préparer les plateaux",
+        "text": "Disposer séparément le jambon de poulet, le saucisson de poulet et le poulet fumé certifiés halal. Présenter le fromage adapté aux exigences halal des convives, les cornichons et les petits oignons égouttés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-halal-s2",
+        "title": "Assaisonner la salade",
+        "text": "Laver et essorer la salade. Mélanger l’huile d’olive avec le jus de citron, poivrer et assaisonner juste avant le service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-halal-s3",
+        "title": "Faire fondre et servir",
+        "text": "Préchauffer l’appareil à raclette selon sa notice. Chacun fait fondre le fromage dans son poêlon, puis le verse sur les pommes de terre. Servir avec les charcuteries, les condiments et la salade.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "id": "famille-raclette-traditionnelle",
+    "title": "Raclette traditionnelle à la charcuterie",
+    "category": "Plat principal",
+    "servings": 4,
+    "prep": "15 min",
+    "cook": "35 min",
+    "rest": "",
+    "difficulty": "Facile",
+    "equipment": "Appareil à raclette\nCasserole\nPlateaux\nSaladier",
+    "notes": "Version conviviale avec charcuterie de porc : jambon blanc, jambon cru, rosette et coppa. Portions généreuses par personne : 300 g de fromage, 400 g de pommes de terre et 180 g de charcuterie. La salade est assaisonnée à l’huile de noix et au vinaigre de vin.",
+    "source": "Carnet familial — recette et quantités validées pour Popote",
+    "photo": "dish-raclette-traditionnelle.jpg",
+    "photoCredit": "Illustration photographique générée pour Popote",
+    "ingredients": [
+      {
+        "id": "famille-raclette-traditionnelle-i0",
+        "quantity": "1200",
+        "unit": "g",
+        "name": "fromage à raclette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i1",
+        "quantity": "1600",
+        "unit": "g",
+        "name": "pommes de terre à chair ferme",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i2",
+        "quantity": "200",
+        "unit": "g",
+        "name": "cornichons",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i3",
+        "quantity": "100",
+        "unit": "g",
+        "name": "petits oignons au vinaigre",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i4",
+        "quantity": "150",
+        "unit": "g",
+        "name": "salade verte",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i5",
+        "quantity": "240",
+        "unit": "g",
+        "name": "jambon blanc",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i6",
+        "quantity": "240",
+        "unit": "g",
+        "name": "jambon cru",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i7",
+        "quantity": "120",
+        "unit": "g",
+        "name": "rosette",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i8",
+        "quantity": "120",
+        "unit": "g",
+        "name": "coppa",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i9",
+        "quantity": "3",
+        "unit": "cl",
+        "name": "huile de noix",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i10",
+        "quantity": "1",
+        "unit": "cl",
+        "name": "vinaigre de vin",
+        "detail": "",
+        "group": ""
+      },
+      {
+        "id": "famille-raclette-traditionnelle-i11",
+        "quantity": "",
+        "unit": "",
+        "name": "poivre",
+        "detail": "",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "id": "famille-raclette-traditionnelle-s0",
+        "title": "Cuire les pommes de terre",
+        "text": "Laver les pommes de terre et les mettre dans une casserole d’eau froide salée. Porter à ébullition et cuire 25 à 35 minutes selon leur taille, jusqu’à ce qu’une lame les traverse facilement. Égoutter et garder au chaud avec leur peau.",
+        "minutes": "35",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-traditionnelle-s1",
+        "title": "Préparer les plateaux",
+        "text": "Disposer le jambon blanc, le jambon cru, la rosette et la coppa sur un plateau. Préparer les tranches de fromage, les cornichons et les petits oignons égouttés.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-traditionnelle-s2",
+        "title": "Assaisonner la salade",
+        "text": "Laver et essorer la salade. Mélanger l’huile de noix avec le vinaigre de vin, poivrer et assaisonner juste avant le service.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      },
+      {
+        "id": "famille-raclette-traditionnelle-s3",
+        "title": "Faire fondre et servir",
+        "text": "Préchauffer l’appareil à raclette selon sa notice. Chacun fait fondre le fromage dans son poêlon, puis le verse sur les pommes de terre. Servir avec les charcuteries, les condiments et la salade.",
+        "minutes": "",
+        "group": "",
+        "photos": []
+      }
+    ],
+    "originalText": "",
+    "importWarning": "",
+    "catalogRevision": 6,
+    "introducedIn": 6,
+    "updatedAt": "2026-12-22T19:00:00.000Z"
   }
 ]
