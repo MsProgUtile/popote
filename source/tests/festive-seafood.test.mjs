@@ -36,7 +36,7 @@ test('courses du menu pour 8 : saumon, coquillages et accompagnements communs ne
  assert.equal(items.find(i=>/tourteau/.test(i.name)).total,4);
  assert.equal(items.filter(i=>/pain/.test(i.name)).length,1);
  assert.equal(items.find(i=>/pain/.test(i.name)).total,800);
- assert.equal(items.find(i=>/h[uû]itre/.test(i.name)).total,48);
+ assert.equal(items.find(i=>/hu[iî]tre/.test(i.name)).total,48);
 });
 test('les carapaces des crevettes entières ne sont pas assimilées à de la chair pour les calories',()=>{
  assert.equal(ingredientEnergy({name:'crevettes roses entières cuites',quantity:'600',unit:'g'}),null);
