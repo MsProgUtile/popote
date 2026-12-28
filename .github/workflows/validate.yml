@@ -45,7 +45,7 @@ jobs:
           node --input-type=module <<'JS'
           import fs from 'node:fs/promises';
           const recipes=JSON.parse(await fs.readFile('seeds.json','utf8'));
-          const names=['index.html','app.js','styles.css','sw.js','seeds.json','catalog-legacy.json',...recipes.filter(r=>r.introducedIn===15).map(r=>r.photo)];
+          const names=['index.html','app.js','styles.css','sw.js','seeds.json','catalog-legacy.json',...recipes.filter(r=>r.introducedIn===15||r.introducedIn===17).map(r=>r.photo)];
           const expected=new Map(await Promise.all(names.map(async name=>[name,await fs.readFile(name)])));
           let last;
           for(let attempt=0;attempt<12;attempt++){

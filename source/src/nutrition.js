@@ -72,6 +72,8 @@ const compiledFoods=foods.map(([pattern,...values])=>[new RegExp('(?:^|[^a-z])(?
 const normalize=value=>fold(value).replace(/œ/g,'oe').replace(/[’‘]/g,"'");
 export function ingredientEnergy(item){
   const name=normalize(item.name),unit=normalize(item.unit).trim();
+  // Gross shell-on weights cannot be counted as edible flesh.
+  if(/\b(?:entier|entiere)s?\b/.test(name)&&/crevette|crustace|crabe|tourteau|homard/.test(name))return null;
   if(/edulcorant|carcasse/.test(name))return null;
   const row=compiledFoods.find(([pattern])=>pattern.test(name));if(!row)return null;
   const [,kcal,piece,density=1]=row;

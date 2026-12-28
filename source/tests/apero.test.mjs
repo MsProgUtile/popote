@@ -4,12 +4,12 @@ import fs from 'node:fs/promises';
 import { validateRecipe } from '../src/core.js';
 import { updateCatalog, CATALOG_REVISION } from '../src/catalog.js';
 import { buildShoppingList } from '../src/shopping.js';
-const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
+const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url))).filter(r=>(r.introducedIn??1)<=15);
 const legacy=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
 const added=recipes.filter(r=>r.introducedIn===15);
 const old=recipes.filter(r=>(r.introducedIn??1)<15);
 
-test('29 distinct illustrated aperitif recipes for 4 give 163 total and 30 aperitifs',async()=>{
+test('revision 15 has 29 distinct illustrated aperitif recipes for 4, 163 total and 30 aperitifs',async()=>{
   assert.equal(added.length,29);assert.equal(recipes.length,163);
   assert.equal(recipes.filter(r=>r.category==='Apéro').length,30);
   assert.equal(new Set(recipes.map(r=>r.id)).size,163);

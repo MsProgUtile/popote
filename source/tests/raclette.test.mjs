@@ -26,7 +26,7 @@ test('les deux raclettes ont exactement +10% de fromage et -10% de chaque charcu
 test('migration 15 vers 16 : seules les deux fiches officielles changent, portions et choix conservés',()=>{
  const before=state(),snapshot=structuredClone(before),result=updateCatalog(before,legacy,recipes);
  assert.equal(result.replaced,2);assert.equal(result.added,0);assert.equal(result.preserved,0);
- assert.equal(result.state.recipes.length,163);
+ assert.equal(result.state.recipes.length,snapshot.recipes.length);
  for(const r of before.recipes)if(!ids.includes(r.id))assert.deepEqual(result.state.recipes.find(n=>n.id===r.id),r);
  for(const field of ['progress','favorites','shopping','fridge','timers','categories'])assert.deepEqual(result.state[field],before[field]);
  assert.deepEqual(before,snapshot);assert.deepEqual(updateCatalog(result.state,legacy,recipes).state,result.state);

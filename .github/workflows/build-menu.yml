@@ -1,0 +1,47 @@
+# Only builds public application files and the newly generated recipe illustration.
+name: Build festive seafood menu
+on:
+  push:
+    branches: [feat/menu-festif-mer]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Prepare menu and optimized cover
+        working-directory: source
+        run: |
+          node scripts/add-festive-seafood.mjs
+          npm install --no-save --package-lock=false sharp@0.34.5
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import sharp from 'sharp';
+          let bytes=await sharp('.staging/menu-cover.png').resize(768,768,{fit:'cover',withoutEnlargement:true}).jpeg({quality:76,mozjpeg:true}).toBuffer();
+          if(bytes.length>=150000)bytes=await sharp('.staging/menu-cover.png').resize(768,768).jpeg({quality:62,mozjpeg:true}).toBuffer();
+          await fs.writeFile('public/dish-menu-festif-mer.jpg',bytes);
+          console.log('Couverture optimisée : '+bytes.length+' octets.');
+          JS
+      - name: Tests and offline validation
+        working-directory: source
+        run: |
+          npm test
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Synchronize generated publication files
+        run: |
+          cp -a source/dist/. .
+          git add app.js sw.js seeds.json catalog-legacy.json styles.css index.html source/src/version.js source/public/seeds.json source/public/dish-menu-festif-mer.jpg dish-menu-festif-mer.jpg
+          git rm source/.staging/menu-cover.png
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "build: publish Popote 0.17.2 with festive seafood menu"
+            git push origin HEAD:feat/menu-festif-mer
+          fi
