@@ -57,7 +57,7 @@ test('menu révisé : 8 mini-quiches, 12 huîtres, 1 kg de crevettes et cinq fro
  assert.ok(menu.steps.some(s=>s.title==='Cuire les mini-quiches sans pâte'&&s.text.includes('180 °C')));
  assert.ok(menu.steps.some(s=>s.title==='Présenter le plateau de cinq fromages'));
  const items=buildShoppingList(recipes,{selections:[{id,servings:8}],checked:[]});
- assert.equal(items.find(i=>/crevettes roses/.test(i.name)).total,2000);
+ assert.equal(items.find(i=>/crevettes? roses?/.test(i.name)).total,2000);
  assert.equal(items.find(i=>/creme fraiche|crème fraîche/.test(i.name)).total,400);
  for(const cheese of cheeses){
   const key=cheese.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();

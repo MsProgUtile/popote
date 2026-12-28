@@ -23,7 +23,8 @@ export function isCookingWater(name){
 export function shoppingCategory(name){
   const text=groceryWords(name);
   const has=pattern=>pattern.test(text);
-  if(has(/\b(?:fruits de mer|pont.l.eveque)\b/))return text.includes('pont')?SHOPPING_CATEGORIES[4]:SHOPPING_CATEGORIES[1];
+  if(has(/\bfruits? de mer\b/))return SHOPPING_CATEGORIES[1];
+  if(has(/\bpont.l.eveque\b/))return SHOPPING_CATEGORIES[4];
   if(has(/\b(?:tourteaux?|huitres?|langoustines?|bulots?|bigorneaux?|tarama)\b/))return SHOPPING_CATEGORIES[1];
   if(has(/\b(?:mini-)?blinis?\b/))return SHOPPING_CATEGORIES[8];
   if(has(/\bcheddar\b/))return SHOPPING_CATEGORIES[4];
