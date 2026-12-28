@@ -7,7 +7,7 @@ const recipe={
   "category": "Plat principal",
   "servings": 4,
   "prep": "45 min",
-  "cook": "",
+  "cook": "Sans cuisson",
   "rest": "",
   "difficulty": "Facile",
   "equipment": "Grand plateau à fruits de mer\nAssiette pour le saumon\nCouteau à huîtres et protection adaptée\nPinces à crustacés et curettes\nPetits bols pour les sauces",

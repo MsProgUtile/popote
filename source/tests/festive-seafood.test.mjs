@@ -27,7 +27,9 @@ test('migration 16 vers 17 : ajout unique sans modifier les 163 recettes ou les 
  const snapshot=structuredClone(before),result=updateCatalog(before,legacy,recipes);
  assert.equal(result.added,1);assert.equal(result.replaced,0);assert.equal(result.preserved,0);
  assert.deepEqual(result.state.recipes.slice(0,old.length),snapshot.recipes);
- for(const f of ['favorites','progress','shopping','fridge','timers','categories'])assert.deepEqual(result.state[f],snapshot[f]);
+ for(const f of ['favorites','shopping','fridge','timers','categories'])assert.deepEqual(result.state[f],snapshot[f]);
+ for(const [key,value] of Object.entries(snapshot.progress))assert.deepEqual(result.state.progress[key],value);
+ assert.deepEqual(result.state.progress[id],{ingredients:[],steps:[],servings:null});
  assert.deepEqual(before,snapshot);assert.deepEqual(updateCatalog(result.state,legacy,recipes).state,result.state);
 });
 test('courses du menu pour 8 : saumon, coquillages et accompagnements communs ne sont comptés qu’une fois',()=>{
