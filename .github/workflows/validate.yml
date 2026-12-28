@@ -56,7 +56,7 @@ jobs:
                 const bytes=Buffer.from(await response.arrayBuffer());
                 if(!bytes.equals(expected.get(name)))throw Error(name+' is not the expected published build yet');
               }
-              console.log('Live Pages verified: all '+names.length+' app/catalog/aperitif assets match the tested 0.17.0 build.');
+              console.log('Live Pages verified: all '+names.length+' app/catalog/aperitif assets match the tested build.');
               process.exit(0);
             }catch(error){last=error;console.log('Waiting for Pages: '+error.message);if(attempt<11)await new Promise(resolve=>setTimeout(resolve,10000));}
           }

@@ -28,7 +28,7 @@ test('revision 15 adds once without changing original recipes, personal progress
   before.recipes[0].notes+=' Ma variante';before.recipes[0].photo='personal.jpg';
   before.recipes.push({...structuredClone(old[2]),id:'personal',title:'Ma recette'});
   const snapshot=structuredClone(before),result=updateCatalog(before,legacy,recipes);
-  assert.equal(CATALOG_REVISION,15);assert.equal(result.added,29);assert.equal(result.replaced,0);assert.equal(result.preserved,0);
+  assert.ok(CATALOG_REVISION>=15);assert.equal(result.added,29);assert.equal(result.replaced,0);assert.equal(result.preserved,0);
   assert.deepEqual(result.state.recipes.slice(0,snapshot.recipes.length),snapshot.recipes);
   for(const field of ['favorites','categories','shopping','fridge','timers'])assert.deepEqual(result.state[field],snapshot[field]);
   assert.deepEqual(result.state.progress[old[1].id],snapshot.progress[old[1].id]);

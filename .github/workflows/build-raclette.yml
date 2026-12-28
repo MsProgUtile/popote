@@ -1,0 +1,36 @@
+# Builds only files already published in the public MsProgUtile/popote repository.
+# The two new baselines are exact copies of the existing public official raclette recipes;
+# no local browser data, private files, credentials or user archives are read.
+name: Build raclette release
+on:
+  push:
+    branches: [feat/raclette-0171]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Tests and offline validation
+        working-directory: source
+        run: |
+          node scripts/adjust-raclette.mjs
+          npm test
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Synchronize generated publication files
+        run: |
+          cp -a source/dist/. .
+          git add app.js sw.js seeds.json catalog-legacy.json styles.css index.html source/src/version.js source/public/seeds.json source/public/catalog-legacy.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "build: publish Popote 0.17.1 generated assets"
+            git push origin HEAD:feat/raclette-0171
+          fi

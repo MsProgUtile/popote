@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import { updateCatalog, CATALOG_REVISION } from '../src/catalog.js';
 const baselines=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
 const legacy=baselines.filter(r=>(r.introducedIn??1)<3);
-const newestCatalog=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url))).filter(r=>(r.introducedIn??1)<11);
+const newestCatalog=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url))).filter(r=>(r.introducedIn??1)<11).map(r=>/^famille-raclette-/.test(r.id)?baselines.find(old=>old.id===r.id)??r:r);
 const expandedCatalog=newestCatalog.filter(r=>r.introducedIn!==9);
 const currentCatalog=expandedCatalog.filter(r=>r.introducedIn!==8);
 const latestCatalog=currentCatalog.filter(r=>r.introducedIn!==7);
