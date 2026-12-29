@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.17.4";
+const APP_VERSION="0.17.5";
 
 
 // ----- core.js -----
@@ -626,6 +626,36 @@ function shoppingAssistantText(recipes,value,store=SHOPPING_STORES[0]){
 }
 
 
+// ----- export-filenames.js -----
+const filenameStopwords = new Set(['a','au','aux','de','des','du','d','la','le','les','l']);
+function filenameSlug(value, limit) {
+  const words = fold(value).replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^a-z0-9]+/g,'-').split('-').filter(Boolean);
+  const useful = words.filter(word => !filenameStopwords.has(word));
+  const slug = (useful.length ? useful : words).join('-');
+  if (slug.length <= limit) return slug;
+  const clipped = slug.slice(0,limit);
+  return clipped.replace(/-[^-]*$/,'') || clipped;
+}
+
+function exportFilename(prefix, recipes = [], extension = 'html', now = new Date()) {
+  const ext = String(extension).replace(/^\./,'').toLowerCase();
+  if (!/^[a-z0-9]{1,6}$/.test(ext) || !Number.isFinite(now.getTime())) throw new Error('Nom de fichier invalide.');
+  const titles = recipes.map(recipe => recipe?.title).filter(title => String(title ?? '').trim());
+  const suffix = titles.length > 1 ? `-et-${titles.length-1}-autre${titles.length>2?'s':''}` : '';
+  const summary = titles.length ? (filenameSlug(titles[0],Math.max(8,28-suffix.length)) || 'recette') + suffix : '';
+  const pad = number => String(number).padStart(2,'0');
+  // Use the phone's local date/time, including around midnight.
+  const stamp = pad(now.getDate()) + pad(now.getMonth()+1) + pad(now.getFullYear()%100) + '-' + pad(now.getHours()) + pad(now.getMinutes());
+  return [filenameSlug(prefix,18) || 'export',summary,stamp].filter(Boolean).join('-') + '.' + ext;
+}
+
+function shoppingFilename(recipes, value, extension = 'html', now = new Date(), prefix = 'courses') {
+  const shopping = cleanShopping(value,recipes);
+  const byId = new Map(recipes.map(recipe => [recipe.id,recipe]));
+  return exportFilename(prefix,shopping.selections.map(selection => byId.get(selection.id)),extension,now);
+}
+
+
 // ----- fridge.js -----
 function fridgeKey(value){
   let key=fold(ingredientName(value)).replace(/œ/g,'oe').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
@@ -978,9 +1008,9 @@ function invokeRecipeShare(payload, platform = globalThis.navigator) {
   }
 }
 
-function recipeTextFile(recipe, people = recipe.servings) {
+function recipeTextFile(recipe, people = recipe.servings, now = new Date()) {
   const payload = recipeSharePayload(recipe, people);
-  return new File([payload.text], 'popote-recette.txt', { type: 'text/plain' });
+  return new File([payload.text], exportFilename('recette',[recipe],'txt',now), { type: 'text/plain' });
 }
 
 function supportsFileShare(file, platform = globalThis.navigator) {
@@ -1064,7 +1094,7 @@ ${content || '<p>Aucun élément dans cette liste.</p>'}
 </script></body></html>`;
 }
 
-function shoppingChecklistHtml(recipes, value) {
+function shoppingChecklistHtml(recipes, value, filename) {
   const shopping = cleanShopping(value, recipes);
   const items = buildShoppingList(recipes, shopping);
   const introduction = shopping.selections.map(selection => {
@@ -1081,10 +1111,10 @@ function shoppingChecklistHtml(recipes, value) {
     groups.get(item.category).push(checklistItem(text, shopping.checked.includes(item.key)));
   }
   const content = [...groups].map(([category,rows]) => `<section><h2>${htmlText(category)}</h2><div class="items">${rows.join('')}</div></section>`).join('');
-  return checklistDocument('Mes courses', introduction, content, 'popote-courses-cochees.html');
+  return checklistDocument('Mes courses', introduction, content, filename ?? shoppingFilename(recipes,shopping));
 }
 
-function recipeChecklistHtml(recipe, people = recipe.servings, progress = {}) {
+function recipeChecklistHtml(recipe, people = recipe.servings, progress = {}, filename) {
   const checkedIngredients = new Set(progress.ingredients || []), checkedSteps = new Set(progress.steps || []);
   const introduction = `<p>${htmlText(recipe.category)}${people ? ' · ' + htmlText(people) + ' personne(s)' : ''}</p>` + [['Préparation',recipe.prep],['Cuisson',recipe.cook],['Repos',recipe.rest],['Difficulté',recipe.difficulty]].filter(([,v]) => v).map(([label,value]) => `<p>${label} : ${htmlText(value)}</p>`).join('');
   const ingredientGroups = new Map();
@@ -1097,7 +1127,17 @@ function recipeChecklistHtml(recipe, people = recipe.servings, progress = {}) {
   if(recipe.equipment) content += `<section><h2>Matériel</h2><p>${htmlText(recipe.equipment)}</p></section>`;
   if(recipe.steps?.length) content += `<section><h2>Préparation</h2><div class="items">${recipe.steps.map((step,index) => checklistItem(`${index + 1}. ${step.group ? htmlText(step.group) + ' — ' : ''}${step.title ? '<strong>' + htmlText(step.title) + '</strong> — ' : ''}${htmlText(step.text)}`,checkedSteps.has(step.id))).join('')}</div></section>`;
   for (const [heading,value] of [['Notes et astuces',recipe.notes],["Note d’origine",recipe.originalText],['Source',recipe.source]]) if(value) content += `<section><h2>${heading}</h2><p class="item-text">${htmlText(value)}</p></section>`;
-  return checklistDocument(recipe.title,introduction,content,'popote-recette-cochee.html');
+  return checklistDocument(recipe.title,introduction,content,filename ?? exportFilename('recette',[recipe]));
+}
+
+function shoppingChecklistFile(recipes,value,now = new Date()) {
+  const filename = shoppingFilename(recipes,value,'html',now);
+  return new File([shoppingChecklistHtml(recipes,value,filename)],filename,{type:'text/html'});
+}
+
+function recipeChecklistFile(recipe,people = recipe.servings,progress = {},now = new Date()) {
+  const filename = exportFilename('recette',[recipe],'html',now);
+  return new File([recipeChecklistHtml(recipe,people,progress,filename)],filename,{type:'text/html'});
 }
 
 
@@ -1300,7 +1340,7 @@ function readyFileShare(form,selector,file){
 }
 async function exportRecipes(recipes,personal=false){
   const backup=personal?{favorites:state.favorites,categories:state.categories,progress:Object.entries(state.progress).map(([id,p])=>({id,...p})),shopping:reconcileShopping(state.shopping,state.recipes),fridge:cleanFridge(state.fridge)}:null;
-  const blob=await exportArchive(recipes,images,backup),name=`popote-${personal?'sauvegarde':recipes.length===1?fold(recipes[0].title).replace(/[^a-z0-9]+/g,'-').slice(0,55):'recettes'}-${new Date().toISOString().slice(0,10)}.zip`;
+  const blob=await exportArchive(recipes,images,backup),name=exportFilename(personal?'sauvegarde-popote':recipes.length===1?'recette':'recettes',personal?[]:recipes,'zip');
   const file=new File([blob],name,{type:'application/zip'}),canShare=supportsFileShare(file);
   const form=dialogForm(personal?'Votre sauvegarde est prête':'Votre ZIP est prêt',`<p>${recipes.length} recette${recipes.length>1?'s':''}, avec les photos.</p><p class="mini-note">${(blob.size/1024/1024).toLocaleString('fr-FR',{maximumFractionDigits:1})} Mo — Archive complète à importer dans Popote.</p><p data-share-status role="status">${canShare?'Partagez le fichier ou enregistrez-le sur votre appareil.':'Pour envoyer ce ZIP : téléchargez-le, puis ouvrez Mes fichiers → Téléchargements, sélectionnez le ZIP et touchez Partager (WhatsApp, mail…).'} </p><div class="settings-options"><a class="button" id="download-ready">${icon('download')}Enregistrer le ZIP sur mon appareil</a>${canShare?`<button type="button" class="button secondary" id="share-zip-ready">${icon('share')}Partager le ZIP</button>`:''}</div>`,null,null,{cancel:'Fermer'});
   readyDownload(form,'#download-ready',file);
@@ -1308,7 +1348,7 @@ async function exportRecipes(recipes,personal=false){
 }
 
 function shoppingHtmlFile(){
-  return new File([shoppingChecklistHtml(state.recipes,state.shopping)],'popote-courses-'+new Date().toISOString().slice(0,10)+'.html',{type:'text/html'});
+  return shoppingChecklistFile(state.recipes,state.shopping);
 }
 function shareShopping(){
   return shareFileOrFallback(shoppingHtmlFile(),file=>downloadShopping(file,true));
@@ -1326,7 +1366,7 @@ function shoppingAssistantDialog(){
   let file,text;
   const refresh=()=>{
     text=shoppingAssistantText(state.recipes,state.shopping,form.querySelector('#assistant-store').value);
-    file=new File([text],'popote-courses-ia.txt',{type:'text/plain'});
+    file=new File([text],shoppingFilename(state.recipes,state.shopping,'txt',new Date(),'courses-ia'),{type:'text/plain'});
     form.querySelector('#assistant-prompt').value=text;
     form.querySelector('#assistant-share').hidden=!supportsFileShare(file);
     form.querySelector('[data-share-status]').textContent=supportsFileShare(file)?'Choisissez votre IA si elle apparaît dans le menu de partage.':'Copiez le texte dans votre IA, ou téléchargez le fichier pour le joindre.';
@@ -1346,7 +1386,7 @@ function shoppingAssistantDialog(){
 
 function recipeHtmlFile(recipe){
   const progress=progressFor(recipe.id),people=progress.servings??recipe.servings;
-  return new File([recipeChecklistHtml(recipe,people,progress)],'popote-recette.html',{type:'text/html'});
+  return recipeChecklistFile(recipe,people,progress);
 }
 function shareRecipe(recipe){
   return shareFileOrFallback(recipeHtmlFile(recipe),file=>recipeExportDialog(recipe,file,true));
