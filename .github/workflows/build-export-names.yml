@@ -1,0 +1,33 @@
+# Builds the public application; no browser storage or private data is accessed.
+name: Build descriptive export names
+on:
+  push:
+    branches: [fix/descriptive-exports]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Test, build and verify offline
+        working-directory: source
+        run: |
+          npm test
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Synchronize generated publication files
+        run: |
+          cp -a source/dist/. .
+          git add app.js sw.js source/src/version.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "build: publish Popote 0.17.5 descriptive export filenames"
+            git push origin HEAD:fix/descriptive-exports
+          fi

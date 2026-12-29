@@ -7,7 +7,8 @@ import { readAll, write } from './db.js';
 import { preparePhoto, referencedImages, builtinImageIds } from './images.js';
 import { energyBadge, energySection } from './nutrition.js';
 import { exportArchive, importArchive } from './archive.js';
-import { shoppingChecklistHtml, recipeChecklistHtml } from './checklist-export.js';
+import { shoppingChecklistFile, recipeChecklistFile } from './checklist-export.js';
+import { exportFilename, shoppingFilename } from './export-filenames.js';
 import { supportsFileShare, invokeFileShare, shareFileOrFallback } from './sharing.js';
 import { CATALOG_REVISION, updateCatalog } from './catalog.js';
 import { cleanShopping, reconcileShopping, buildShoppingList, shoppingPage, shoppingText } from './shopping.js';
@@ -194,7 +195,7 @@ function readyFileShare(form,selector,file){
 }
 async function exportRecipes(recipes,personal=false){
   const backup=personal?{favorites:state.favorites,categories:state.categories,progress:Object.entries(state.progress).map(([id,p])=>({id,...p})),shopping:reconcileShopping(state.shopping,state.recipes),fridge:cleanFridge(state.fridge)}:null;
-  const blob=await exportArchive(recipes,images,backup),name=`popote-${personal?'sauvegarde':recipes.length===1?fold(recipes[0].title).replace(/[^a-z0-9]+/g,'-').slice(0,55):'recettes'}-${new Date().toISOString().slice(0,10)}.zip`;
+  const blob=await exportArchive(recipes,images,backup),name=exportFilename(personal?'sauvegarde-popote':recipes.length===1?'recette':'recettes',personal?[]:recipes,'zip');
   const file=new File([blob],name,{type:'application/zip'}),canShare=supportsFileShare(file);
   const form=dialogForm(personal?'Votre sauvegarde est prête':'Votre ZIP est prêt',`<p>${recipes.length} recette${recipes.length>1?'s':''}, avec les photos.</p><p class="mini-note">${(blob.size/1024/1024).toLocaleString('fr-FR',{maximumFractionDigits:1})} Mo — Archive complète à importer dans Popote.</p><p data-share-status role="status">${canShare?'Partagez le fichier ou enregistrez-le sur votre appareil.':'Pour envoyer ce ZIP : téléchargez-le, puis ouvrez Mes fichiers → Téléchargements, sélectionnez le ZIP et touchez Partager (WhatsApp, mail…).'} </p><div class="settings-options"><a class="button" id="download-ready">${icon('download')}Enregistrer le ZIP sur mon appareil</a>${canShare?`<button type="button" class="button secondary" id="share-zip-ready">${icon('share')}Partager le ZIP</button>`:''}</div>`,null,null,{cancel:'Fermer'});
   readyDownload(form,'#download-ready',file);
@@ -202,7 +203,7 @@ async function exportRecipes(recipes,personal=false){
 }
 
 function shoppingHtmlFile(){
-  return new File([shoppingChecklistHtml(state.recipes,state.shopping)],'popote-courses-'+new Date().toISOString().slice(0,10)+'.html',{type:'text/html'});
+  return shoppingChecklistFile(state.recipes,state.shopping);
 }
 function shareShopping(){
   return shareFileOrFallback(shoppingHtmlFile(),file=>downloadShopping(file,true));
@@ -220,7 +221,7 @@ function shoppingAssistantDialog(){
   let file,text;
   const refresh=()=>{
     text=shoppingAssistantText(state.recipes,state.shopping,form.querySelector('#assistant-store').value);
-    file=new File([text],'popote-courses-ia.txt',{type:'text/plain'});
+    file=new File([text],shoppingFilename(state.recipes,state.shopping,'txt',new Date(),'courses-ia'),{type:'text/plain'});
     form.querySelector('#assistant-prompt').value=text;
     form.querySelector('#assistant-share').hidden=!supportsFileShare(file);
     form.querySelector('[data-share-status]').textContent=supportsFileShare(file)?'Choisissez votre IA si elle apparaît dans le menu de partage.':'Copiez le texte dans votre IA, ou téléchargez le fichier pour le joindre.';
@@ -240,7 +241,7 @@ function shoppingAssistantDialog(){
 
 function recipeHtmlFile(recipe){
   const progress=progressFor(recipe.id),people=progress.servings??recipe.servings;
-  return new File([recipeChecklistHtml(recipe,people,progress)],'popote-recette.html',{type:'text/html'});
+  return recipeChecklistFile(recipe,people,progress);
 }
 function shareRecipe(recipe){
   return shareFileOrFallback(recipeHtmlFile(recipe),file=>recipeExportDialog(recipe,file,true));

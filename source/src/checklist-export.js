@@ -1,5 +1,6 @@
 import { esc, ingredientLine } from './core.js';
 import { cleanShopping, buildShoppingList } from './shopping.js';
+import { exportFilename, shoppingFilename } from './export-filenames.js';
 
 const flowingText = value => String(value ?? '').replace(/\s+/g, ' ').trim();
 const htmlText = value => esc(flowingText(value));
@@ -58,7 +59,7 @@ ${content || '<p>Aucun élément dans cette liste.</p>'}
 </script></body></html>`;
 }
 
-export function shoppingChecklistHtml(recipes, value) {
+export function shoppingChecklistHtml(recipes, value, filename) {
   const shopping = cleanShopping(value, recipes);
   const items = buildShoppingList(recipes, shopping);
   const introduction = shopping.selections.map(selection => {
@@ -75,10 +76,10 @@ export function shoppingChecklistHtml(recipes, value) {
     groups.get(item.category).push(checklistItem(text, shopping.checked.includes(item.key)));
   }
   const content = [...groups].map(([category,rows]) => `<section><h2>${htmlText(category)}</h2><div class="items">${rows.join('')}</div></section>`).join('');
-  return checklistDocument('Mes courses', introduction, content, 'popote-courses-cochees.html');
+  return checklistDocument('Mes courses', introduction, content, filename ?? shoppingFilename(recipes,shopping));
 }
 
-export function recipeChecklistHtml(recipe, people = recipe.servings, progress = {}) {
+export function recipeChecklistHtml(recipe, people = recipe.servings, progress = {}, filename) {
   const checkedIngredients = new Set(progress.ingredients || []), checkedSteps = new Set(progress.steps || []);
   const introduction = `<p>${htmlText(recipe.category)}${people ? ' · ' + htmlText(people) + ' personne(s)' : ''}</p>` + [['Préparation',recipe.prep],['Cuisson',recipe.cook],['Repos',recipe.rest],['Difficulté',recipe.difficulty]].filter(([,v]) => v).map(([label,value]) => `<p>${label} : ${htmlText(value)}</p>`).join('');
   const ingredientGroups = new Map();
@@ -91,5 +92,15 @@ export function recipeChecklistHtml(recipe, people = recipe.servings, progress =
   if(recipe.equipment) content += `<section><h2>Matériel</h2><p>${htmlText(recipe.equipment)}</p></section>`;
   if(recipe.steps?.length) content += `<section><h2>Préparation</h2><div class="items">${recipe.steps.map((step,index) => checklistItem(`${index + 1}. ${step.group ? htmlText(step.group) + ' — ' : ''}${step.title ? '<strong>' + htmlText(step.title) + '</strong> — ' : ''}${htmlText(step.text)}`,checkedSteps.has(step.id))).join('')}</div></section>`;
   for (const [heading,value] of [['Notes et astuces',recipe.notes],["Note d’origine",recipe.originalText],['Source',recipe.source]]) if(value) content += `<section><h2>${heading}</h2><p class="item-text">${htmlText(value)}</p></section>`;
-  return checklistDocument(recipe.title,introduction,content,'popote-recette-cochee.html');
+  return checklistDocument(recipe.title,introduction,content,filename ?? exportFilename('recette',[recipe]));
+}
+
+export function shoppingChecklistFile(recipes,value,now = new Date()) {
+  const filename = shoppingFilename(recipes,value,'html',now);
+  return new File([shoppingChecklistHtml(recipes,value,filename)],filename,{type:'text/html'});
+}
+
+export function recipeChecklistFile(recipe,people = recipe.servings,progress = {},now = new Date()) {
+  const filename = exportFilename('recette',[recipe],'html',now);
+  return new File([recipeChecklistHtml(recipe,people,progress,filename)],filename,{type:'text/html'});
 }

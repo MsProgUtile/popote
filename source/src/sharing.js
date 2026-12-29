@@ -1,4 +1,5 @@
 import { ingredientLine } from './core.js';
+import { exportFilename } from './export-filenames.js';
 
 export function recipeSharePayload(recipe, people = recipe.servings) {
   const lines = [recipe.title, recipe.category];
@@ -37,9 +38,9 @@ export function invokeRecipeShare(payload, platform = globalThis.navigator) {
   }
 }
 
-export function recipeTextFile(recipe, people = recipe.servings) {
+export function recipeTextFile(recipe, people = recipe.servings, now = new Date()) {
   const payload = recipeSharePayload(recipe, people);
-  return new File([payload.text], 'popote-recette.txt', { type: 'text/plain' });
+  return new File([payload.text], exportFilename('recette',[recipe],'txt',now), { type: 'text/plain' });
 }
 
 export function supportsFileShare(file, platform = globalThis.navigator) {
