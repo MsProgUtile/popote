@@ -7,9 +7,13 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: ubuntu-latest
-    container: mcr.microsoft.com/playwright:v1.58.2-noble
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
     steps:
+      - name: Keep source and build line endings identical to Linux publication
+        run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -39,6 +43,7 @@ jobs:
       - name: Browser verification
         working-directory: source
         run: |
+          npx playwright install chromium
           node scripts/test-wine-browser.mjs
       - name: Synchronize generated publication files
         run: |
