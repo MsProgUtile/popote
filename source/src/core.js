@@ -80,7 +80,7 @@ export function parseIngredient(raw, group = '') {
   return { id: uid(), group, quantity: prefix[1].trim(), unit: unit ? unit[1] : '', name: (unit ? unit[2] : prefix[2]).trim(), detail: '' };
 }
 export function blankRecipe() {
-  return { id: uid(), title: '', category: 'Plat principal', servings: 4, prep: '', cook: '', rest: '', difficulty: '', equipment: '', notes: '', source: '', photo: '', ingredients: [], steps: [], updatedAt: new Date().toISOString() };
+  return { id: uid(), title: '', category: 'Plat principal', servings: 4, prep: '', cook: '', rest: '', difficulty: '', equipment: '', notes: '', winePairing: '', source: '', photo: '', ingredients: [], steps: [], updatedAt: new Date().toISOString() };
 }
 export function newProgress() { return { ingredients: [], steps: [], servings: null }; }
 export function matches(recipe, search, category = '', onlyFavorites = false, favorites = []) {
@@ -96,6 +96,7 @@ export function clock(milliseconds) {
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
 }
 export function validateRecipe(r) {
+  if(r?.winePairing!==undefined&&(typeof r.winePairing!=='string'||r.winePairing.length>2000))throw new Error('Accord mets et vin invalide.');
   if(r?.caloriesPerPerson!==undefined&&r.caloriesPerPerson!==null&&String(r.caloriesPerPerson).trim()!==''){
     const kcal=Number(r.caloriesPerPerson);if(!Number.isFinite(kcal)||kcal<0||kcal>100000)throw new Error('Calories par personne invalides.');
   }

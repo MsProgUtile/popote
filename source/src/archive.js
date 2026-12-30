@@ -1,12 +1,13 @@
 import { makeZip, readZip } from './zip.js';
+import { winePairingText } from './wine.js';
 import { esc, validateRecipe } from './core.js';
 import { referencedImages } from './images.js';
 import { cleanShopping } from './shopping.js';
 import { cleanFridge } from './fridge.js';
-const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','photoCredit','originalText','importWarning','caloriesPerPerson'];
+const textFields=['title','category','prep','cook','rest','difficulty','equipment','notes','source','photo','photoCredit','originalText','importWarning','caloriesPerPerson','winePairing'];
 const tag=(name,value)=>`<${name}>${esc(value)}</${name}>`;
 export function recipesXML(recipes) {
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<popote version="1">${recipes.map(r=>`<recipe id="${esc(r.id)}" servings="${r.servings??''}">${textFields.map(f=>tag(f,r[f]??'')).join('')}<ingredients>${r.ingredients.map(i=>`<ingredient id="${esc(i.id)}">${['group','quantity','unit','name','detail'].map(f=>tag(f,i[f])).join('')}</ingredient>`).join('')}</ingredients><steps>${r.steps.map(s=>`<step id="${esc(s.id)}">${['group','title','text','minutes'].map(f=>tag(f,s[f]??'')).join('')}<photos>${(s.photos??[]).map(p=>tag('photo',p)).join('')}</photos></step>`).join('')}</steps></recipe>`).join('')}</popote>`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<popote version="1">${recipes.map(r=>`<recipe id="${esc(r.id)}" servings="${r.servings??''}">${textFields.map(f=>tag(f,f==='winePairing'?winePairingText(r):r[f]??'')).join('')}<ingredients>${r.ingredients.map(i=>`<ingredient id="${esc(i.id)}">${['group','quantity','unit','name','detail'].map(f=>tag(f,i[f])).join('')}</ingredient>`).join('')}</ingredients><steps>${r.steps.map(s=>`<step id="${esc(s.id)}">${['group','title','text','minutes'].map(f=>tag(f,s[f]??'')).join('')}<photos>${(s.photos??[]).map(p=>tag('photo',p)).join('')}</photos></step>`).join('')}</steps></recipe>`).join('')}</popote>`;
 }
 export function parseXML(xml) {
   if(xml.length>6*1024*1024||/<!DOCTYPE|<!ENTITY/i.test(xml)) throw new Error('Document XML non autorisé ou trop volumineux.');

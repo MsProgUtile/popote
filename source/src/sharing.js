@@ -1,4 +1,5 @@
 import { ingredientLine } from './core.js';
+import { winePairingText } from './wine.js';
 import { exportFilename } from './export-filenames.js';
 
 export function recipeSharePayload(recipe, people = recipe.servings) {
@@ -20,6 +21,7 @@ export function recipeSharePayload(recipe, people = recipe.servings) {
     if (step.group !== group) { group = step.group; if (group) lines.push('', group); }
     lines.push('', `${index + 1}. ${step.title ? step.title + '\n' : ''}${step.text || ''}`);
   });
+  lines.push('', 'ACCORD METS ET VIN', winePairingText(recipe));
   if (recipe.notes) lines.push('', 'LES PETITS SECRETS', recipe.notes);
   if (recipe.originalText) lines.push('', "NOTE D’ORIGINE", recipe.originalText);
   if (recipe.source) lines.push('', `Source : ${recipe.source}`);

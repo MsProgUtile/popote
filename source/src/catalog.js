@@ -1,5 +1,5 @@
 import { clone, uid, newProgress } from './core.js';
-export const CATALOG_REVISION=19;
+export const CATALOG_REVISION=20;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
@@ -7,7 +7,7 @@ function canonical(value){
 }
 const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
 
-const recipeFields=['title','category','servings','prep','cook','rest','difficulty','equipment','notes','source','originalText','importWarning','caloriesPerPerson'];
+const recipeFields=['title','category','servings','prep','cook','rest','difficulty','equipment','notes','source','originalText','importWarning','caloriesPerPerson','winePairing'];
 function withoutRowId(row){const {id,...rest}=row;return rest;}
 function recipeContent(recipe){
   return {...Object.fromEntries(recipeFields.map(key=>[key,recipe[key]??''])),

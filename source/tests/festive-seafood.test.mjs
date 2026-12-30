@@ -6,7 +6,7 @@ import {updateCatalog} from '../src/catalog.js';
 import {shoppingCategory} from '../src/shopping-categories.js';
 import {buildShoppingList} from '../src/shopping.js';
 import {recipeEnergy,ingredientEnergy} from '../src/nutrition.js';
-const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
+const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url))).filter(r=>(r.introducedIn??1)<20);
 const legacy=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
 const id='menu-festif-fruits-de-mer',menu=recipes.find(r=>r.id===id);
 test('un menu complet illustré pour 4 porte le catalogue à 164 recettes',async()=>{

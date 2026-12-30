@@ -1,4 +1,5 @@
 import { esc, ingredientLine } from './core.js';
+import { winePairingSection } from './wine.js';
 import { cleanShopping, buildShoppingList } from './shopping.js';
 import { exportFilename, shoppingFilename } from './export-filenames.js';
 
@@ -91,6 +92,7 @@ export function recipeChecklistHtml(recipe, people = recipe.servings, progress =
   let content = [...ingredientGroups].map(([group,rows]) => `<section><h2>${htmlText(group)}</h2><div class="items">${rows.join('')}</div></section>`).join('');
   if(recipe.equipment) content += `<section><h2>Matériel</h2><p>${htmlText(recipe.equipment)}</p></section>`;
   if(recipe.steps?.length) content += `<section><h2>Préparation</h2><div class="items">${recipe.steps.map((step,index) => checklistItem(`${index + 1}. ${step.group ? htmlText(step.group) + ' — ' : ''}${step.title ? '<strong>' + htmlText(step.title) + '</strong> — ' : ''}${htmlText(step.text)}`,checkedSteps.has(step.id))).join('')}</div></section>`;
+  content += winePairingSection(recipe);
   for (const [heading,value] of [['Notes et astuces',recipe.notes],["Note d’origine",recipe.originalText],['Source',recipe.source]]) if(value) content += `<section><h2>${heading}</h2><p class="item-text">${htmlText(value)}</p></section>`;
   return checklistDocument(recipe.title,introduction,content,filename ?? exportFilename('recette',[recipe]));
 }
