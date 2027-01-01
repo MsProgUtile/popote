@@ -13,8 +13,8 @@ import {ingredientEnergy} from '../src/nutrition.js';
 const recipes=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));
 const legacy=JSON.parse(await fs.readFile(new URL('../public/catalog-legacy.json',import.meta.url)));
 const additions=recipes.filter(r=>r.introducedIn===20);
-test('166 recettes ont un accord local non vide, adapté à plusieurs familles de plats',()=>{
- assert.equal(recipes.length,166);assert.equal(additions.length,2);
+test('170 recettes ont un accord local non vide, adapté à plusieurs familles de plats',()=>{
+ assert.equal(recipes.length,170);assert.equal(additions.length,2);
  for(const r of recipes){const text=winePairingText(r);assert.ok(text.length>40,r.title);assert.ok(text.length<2000,r.title);}
  assert.ok(new Set(recipes.map(winePairingText)).size>=20);
  assert.match(winePairingText(recipes.find(r=>r.id==='famille-gigot-sept-heures')),/Rhône/);
@@ -54,12 +54,12 @@ test('les deux nouveaux plats sont illustrés pour 4 avec leur accompagnement et
  assert.ok(additions[0].steps.some(s=>s.minutes==='420'));
  assert.ok(additions[1].steps.some(s=>s.minutes==='480'));
 });
-test('migration 19 vers 20 : deux ajouts seulement, accords personnels, favoris et listes conservés',()=>{
- const old=structuredClone(recipes.filter(r=>r.introducedIn!==20)),id=old[0].id;
+test('migration 19 vers 21 : six ajouts seulement, accords personnels, favoris et listes conservés',()=>{
+ const old=structuredClone(recipes.filter(r=>(r.introducedIn??1)<20)),id=old[0].id;
  old[0].notes+=' Ma variante';old[0].winePairing='Mon Chinon';
  const before={catalogRevision:19,recipes:old,favorites:[id],progress:{[id]:{ingredients:['kept'],steps:[],servings:7}},shopping:{selections:[{id,servings:7}],checked:['kept']},fridge:{checked:['lait']},timers:[],categories:['Famille']};
  const snapshot=structuredClone(before),result=updateCatalog(before,legacy,recipes);
- assert.equal(result.added,2);assert.equal(result.replaced,0);assert.equal(result.preserved,0);
+ assert.equal(result.added,6);assert.equal(result.replaced,0);assert.equal(result.preserved,0);
  assert.deepEqual(result.state.recipes.slice(0,164),snapshot.recipes);
  for(const f of ['favorites','shopping','fridge','timers','categories'])assert.deepEqual(result.state[f],snapshot[f]);
  assert.deepEqual(result.state.progress[id],snapshot.progress[id]);assert.deepEqual(before,snapshot);

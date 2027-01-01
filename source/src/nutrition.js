@@ -35,7 +35,7 @@ const foods=[
  [/tomate.*sechee/,250],[/concentre.*tomate/,90,null,1.05],[/tomate/,20,150],
  [/avocat/,160,150],[/pasteque/,30],[/mangue/,65,300],
  [/pamplemousse/,40,250],[/peche/,45,130],[/fraise/,35],
- [/pomme/,52,150],[/citron/,30,45],[/jus.*citron/,25,null,1],
+ [/pomme/,52,150],[/poire/,57,160],[/banane/,89,120],[/jus.*citron/,25,null,1],[/citron/,30,45],
  [/olive/,150,4],[/mais|mini-epis/,90],
  [/carotte/,40,100],[/oignon/,40,100],[/echalote/,70,30],[/ail/,130,5],
  [/aubergine/,25,250],[/courgette/,20,200],[/poivron/,30,150],

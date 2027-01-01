@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.18.0";
+const APP_VERSION="0.18.1";
 
 
 // ----- core.js -----
@@ -133,6 +133,11 @@ function automaticWinePairing(recipe) {
   if(has(/pulled pork|porc effiloche/))return "Un Juliénas ou un Brouilly rouge, fruité et peu boisé : la fraîcheur du gamay équilibre le porc fondant et la sauce barbecue légèrement sucrée, sans accentuer les épices.";
 
   if(category==='dessert'){
+    if(has(/galette des rois.*poire.*chocolat/))return "Un Maury grenat doux, aux notes de fruits noirs et de cacao, pour le chocolat, ou un Muscat de Rivesaltes doux si la poire domine. Le vin doit être au moins aussi doux que la galette.";
+    if(has(/galette des rois.*banane.*chocolat/))return "Un Banyuls traditionnel doux, aux notes de cacao, de fruits confits et de noisette, qui accompagne le chocolat noir et la banane fondante.";
+    if(has(/galette des rois.*pomme/))return "Un Coteaux du Layon moelleux, au chenin fruité et à l’acidité vive, pour les pommes et le feuilletage beurré. Un cidre doux est une autre possibilité.";
+    if(has(/galette des rois.*frangipane/))return "Un Vouvray demi-sec effervescent ou un Crémant de Loire demi-sec : les bulles allègent le feuilletage et la douceur accompagne la crème d’amande. Un Vouvray moelleux convient aussi.";
+
     if(has(/chocolat|marbre|tiramisu/))return "Un Banyuls rouge ou un Maury grenat doux, aux notes de fruits mûrs et de cacao. Choisir un vin au moins aussi doux que le dessert pour éviter une finale amère.";
     if(has(/citron/))return "Un Riesling Vendanges Tardives : sa douceur accompagne le sucre et sa fraîcheur répond à l’acidité du citron.";
     if(has(/fraisier|fraise|framboise|fruits rouges/))return "Un Crémant d’Alsace rosé demi-sec ou un Cerdon : les notes de fruits rouges accompagnent les fruits et la crème sans les dominer.";
@@ -230,7 +235,7 @@ const foods=[
  [/tomate.*sechee/,250],[/concentre.*tomate/,90,null,1.05],[/tomate/,20,150],
  [/avocat/,160,150],[/pasteque/,30],[/mangue/,65,300],
  [/pamplemousse/,40,250],[/peche/,45,130],[/fraise/,35],
- [/pomme/,52,150],[/citron/,30,45],[/jus.*citron/,25,null,1],
+ [/pomme/,52,150],[/poire/,57,160],[/banane/,89,120],[/jus.*citron/,25,null,1],[/citron/,30,45],
  [/olive/,150,4],[/mais|mini-epis/,90],
  [/carotte/,40,100],[/oignon/,40,100],[/echalote/,70,30],[/ail/,130,5],
  [/aubergine/,25,250],[/courgette/,20,200],[/poivron/,30,150],
@@ -873,7 +878,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=20;
+const CATALOG_REVISION=21;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));

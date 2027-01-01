@@ -26,7 +26,7 @@ test('ZIP corrompu ou chemin sortant refusé',async()=>{
   await assert.rejects(readZip(new Blob(['pas un zip'])));
 });
 test('les notes Keep publiées sont culinaires et les références sont valides',async()=>{
-  const seeds=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));assert.equal(seeds.length,166);seeds.forEach(validateRecipe);
+  const seeds=JSON.parse(await fs.readFile(new URL('../public/seeds.json',import.meta.url)));assert.equal(seeds.length,170);seeds.forEach(validateRecipe);
   assert.ok(!JSON.stringify(seeds).includes('PETITE ATTENTION POUR MA FEMME'));assert.ok(!JSON.stringify(seeds).includes('Deux jours après son opération'));
   assert.ok(seeds.every(r=>Number.isFinite(r.servings)&&r.servings>0));assert.ok(seeds.filter(r=>(r.introducedIn??1)<5).every(r=>r.servings===4));assert.ok(seeds.every(r=>CATEGORIES.includes(r.category)));
   assert.equal(new Set(seeds.map(r=>r.photo)).size,seeds.length);

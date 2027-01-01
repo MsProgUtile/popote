@@ -1,5 +1,9 @@
 # Popote
 
+## Version 0.18.1 — Galettes des rois
+
+Quatre galettes pour 8 convives : frangipane traditionnelle, frangipane poire-chocolat, pommes, frangipane banane-chocolat. Chaque dessert est illustré et dispose d’un accord mets et vin personnalisable. Le catalogue atteint 170 recettes ; les fiches existantes, les données personnelles et le fonctionnement hors connexion sont conservés.
+
 ## Version 0.16.2 — Filtre Mon frigo et calories
 
 Mises à jour mobiles accélérées : recherche à l’ouverture et au retour dans l’application, contrôle toutes les minutes au premier plan, réutilisation des images inchangées, progression visible et bouton de vérification manuelle. Les minuteurs terminés ne bloquent plus l’actualisation.
@@ -16,7 +20,7 @@ Les bonnes recettes se partagent.
 55 nouvelles couvertures générées par IA, recadrées et compressées en JPEG. Les 134 recettes ont chacune leur illustration, incluse dans le cache hors connexion. La révision 12 complète uniquement les photos absentes des fiches et variantes existantes ; photos personnelles, recettes modifiées, suppressions, favoris, progression, courses, frigo et minuteurs sont conservés. Le contenu culinaire et les 79 couvertures précédentes restent inchangés.
 
 
-Application web installable, sans compte, avec 134 recettes familiales et 134 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
+Application web installable, sans compte, avec 170 recettes familiales et 170 illustrations photographiques générées. Les portions de référence sont indiquées et ajustables dans chaque fiche. Catégories Apéro, Entrée, Plat principal, Dessert et catégories personnelles. Courses à cocher, photos par étape, quantités ajustables, favoris, minuteurs et partage ZIP/XML.
 
 ## Salade familiale corrigée — version 0.14.1
 

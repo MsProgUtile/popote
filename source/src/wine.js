@@ -9,6 +9,11 @@ function automaticWinePairing(recipe) {
   if(has(/pulled pork|porc effiloche/))return "Un Juliénas ou un Brouilly rouge, fruité et peu boisé : la fraîcheur du gamay équilibre le porc fondant et la sauce barbecue légèrement sucrée, sans accentuer les épices.";
 
   if(category==='dessert'){
+    if(has(/galette des rois.*poire.*chocolat/))return "Un Maury grenat doux, aux notes de fruits noirs et de cacao, pour le chocolat, ou un Muscat de Rivesaltes doux si la poire domine. Le vin doit être au moins aussi doux que la galette.";
+    if(has(/galette des rois.*banane.*chocolat/))return "Un Banyuls traditionnel doux, aux notes de cacao, de fruits confits et de noisette, qui accompagne le chocolat noir et la banane fondante.";
+    if(has(/galette des rois.*pomme/))return "Un Coteaux du Layon moelleux, au chenin fruité et à l’acidité vive, pour les pommes et le feuilletage beurré. Un cidre doux est une autre possibilité.";
+    if(has(/galette des rois.*frangipane/))return "Un Vouvray demi-sec effervescent ou un Crémant de Loire demi-sec : les bulles allègent le feuilletage et la douceur accompagne la crème d’amande. Un Vouvray moelleux convient aussi.";
+
     if(has(/chocolat|marbre|tiramisu/))return "Un Banyuls rouge ou un Maury grenat doux, aux notes de fruits mûrs et de cacao. Choisir un vin au moins aussi doux que le dessert pour éviter une finale amère.";
     if(has(/citron/))return "Un Riesling Vendanges Tardives : sa douceur accompagne le sucre et sa fraîcheur répond à l’acidité du citron.";
     if(has(/fraisier|fraise|framboise|fruits rouges/))return "Un Crémant d’Alsace rosé demi-sec ou un Cerdon : les notes de fruits rouges accompagnent les fruits et la crème sans les dominer.";

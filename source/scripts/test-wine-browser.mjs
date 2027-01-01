@@ -41,7 +41,7 @@ try{
   const old=api.parseXML('<popote version="1"><recipe id="old" servings="4"><title>Ancienne recette</title><ingredients></ingredients><steps></steps></recipe></popote>');
   return {wine:restored.recipes[0].winePairing,oldWine:old[0].winePairing,count:saved.state.recipes.length};
  });
- assert.equal(roundtrip.wine,custom);assert.equal(roundtrip.oldWine,'');assert.equal(roundtrip.count,166);
+ assert.equal(roundtrip.wine,custom);assert.equal(roundtrip.oldWine,'');assert.equal(roundtrip.count,170);
  await page.getByRole('button',{name:'Partager la recette',exact:true}).click();
  const link=page.locator('#download-recipe-html');await link.waitFor();
  const pending=page.waitForEvent('download');await link.click();
