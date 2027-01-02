@@ -1,7 +1,7 @@
 // Popote — bundle généré depuis les modules sources.
 
 // ----- version.js -----
-const APP_VERSION="0.18.1";
+const APP_VERSION="0.18.2";
 
 
 // ----- core.js -----
@@ -878,7 +878,7 @@ async function importArchive(file) {
 
 
 // ----- catalog.js -----
-const CATALOG_REVISION=21;
+const CATALOG_REVISION=22;
 function canonical(value){
   if(Array.isArray(value))return value.map(canonical);
   if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
