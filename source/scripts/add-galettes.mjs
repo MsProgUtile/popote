@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import {validateRecipe} from '../src/core.js';
+import {increaseGaletteCreams} from './galette-cream-quantities.mjs';
 
 const path=new URL('../public/seeds.json',import.meta.url);
 const recipes=JSON.parse(await fs.readFile(path,'utf8'));
@@ -92,7 +93,7 @@ add('banane-chocolat','Galette des rois frangipane, banane et chocolat',
  'Choisir des bananes mûres mais encore fermes pour garder un peu de texture. La crème d’amande est moins sucrée que celle de la galette traditionnelle : la banane apporte naturellement sa douceur.',
  '40 min','1 h de refroidissement + 30 min au réfrigérateur',equipment);
 const existing=new Set(recipes.map(r=>r.id));
-const newRecipes=additions.filter(r=>!existing.has(r.id));
+const newRecipes=additions.filter(r=>!existing.has(r.id)).map(increaseGaletteCreams);
 if(newRecipes.length!==0&&newRecipes.length!==4)throw Error('Ajout partiel inattendu');
 if(newRecipes.length)await fs.writeFile(path,JSON.stringify([...recipes,...newRecipes],null,2)+'\n');
 console.log(newRecipes.length+' galettes ajoutées');

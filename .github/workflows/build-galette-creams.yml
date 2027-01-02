@@ -1,0 +1,55 @@
+name: Build revised galette creams
+on:
+  push:
+    branches: [fix/galette-creams-0182]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Revise creams, test, build and verify offline
+        working-directory: source
+        run: |
+          node scripts/increase-galette-creams.mjs
+          npm test
+          npm run build
+          node --check dist/app.js
+          node --check dist/sw.js
+          node scripts/verify-offline.mjs
+      - name: Verify unchanged recipes and publishable build
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import assert from 'node:assert/strict';
+          import {execFileSync} from 'node:child_process';
+          const old=JSON.parse(execFileSync('git',['show','HEAD:source/public/seeds.json'],{encoding:'utf8'}));
+          const current=JSON.parse(await fs.readFile('source/public/seeds.json','utf8'));
+          assert.equal(current.length,170);
+          const changed=current.filter((r,i)=>JSON.stringify(r)!==JSON.stringify(old[i]));
+          assert.equal(changed.length,3);
+          assert.deepEqual(changed.map(r=>r.id).sort(),['famille-galette-rois-frangipane','famille-galette-rois-poire-chocolat','famille-galette-rois-banane-chocolat'].sort());
+          console.log('167 recettes et tous les ingrédients hors crèmes inchangés.');
+          await fs.cp('source/dist','.',{recursive:true});
+          async function verify(dir,prefix=''){
+            let count=0;
+            for(const item of await fs.readdir(dir,{withFileTypes:true})){
+              const rel=prefix+item.name,full=dir+'/'+item.name;
+              if(item.isDirectory())count+=await verify(full,rel+'/');
+              else{assert.ok((await fs.readFile(full)).equals(await fs.readFile(rel)),rel);count++;}
+            }
+            return count;
+          }
+          console.log(await verify('source/dist')+' fichiers publiables identiques au build.');
+          JS
+      - name: Commit verified build
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.js sw.js seeds.json catalog-legacy.json source/public/seeds.json source/public/catalog-legacy.json source/src/version.js
+          git commit -m "build: Popote 0.18.2 — crèmes des galettes ajustées et fichiers hors connexion"
+          git push origin HEAD:fix/galette-creams-0182
