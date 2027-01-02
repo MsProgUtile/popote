@@ -46,7 +46,7 @@ test('migration 20 vers 21 : ajout de quatre fiches uniquement, données personn
  old.push(personal);
  const before={catalogRevision:20,recipes:old,favorites:[id,'personnelle'],progress:{[id]:{ingredients:['kept'],steps:['kept'],servings:7}},shopping:{selections:[{id,servings:7}],checked:['kept']},fridge:{checked:['lait']},timers:[],categories:['Famille']};
  const snapshot=structuredClone(before),res=updateCatalog(before,legacy,recipes);
- assert.equal(CATALOG_REVISION,21);assert.equal(res.added,4);assert.equal(res.replaced,0);assert.equal(res.preserved,0);
+ assert.ok(CATALOG_REVISION>=21);assert.equal(res.added,4);assert.equal(res.replaced,0);assert.equal(res.preserved,0);
  assert.deepEqual(res.state.recipes.slice(0,old.length),snapshot.recipes);
  assert.ok(!res.state.recipes.some(r=>r.id===deleted.id));
  for(const field of ['favorites','shopping','fridge','timers','categories'])assert.deepEqual(res.state[field],snapshot[field]);

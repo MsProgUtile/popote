@@ -20837,8 +20837,8 @@
     "cook": "35 à 45 min au four",
     "rest": "1 h de refroidissement + 30 min au réfrigérateur",
     "difficulty": "Facile",
-    "equipment": "Four\nPlaque et papier cuisson\nCasserole\nSaladier, fouet et spatule\nPinceau de cuisine\nCouteau",
-    "notes": "Une galette de 26 à 28 cm pour 8 parts généreuses. Utiliser deux disques de pâte feuilletée pur beurre bien froids. La fève est facultative (non alimentaire) : prévenir les convives, surtout les enfants. Pour changer le nombre de parts, adapter le diamètre ou préparer plusieurs galettes ; conserver un feuilletage fin et une garniture régulière. La véritable frangipane est un mélange de crème d’amande et de crème pâtissière, plus fondant qu’une crème d’amande seule. Laisser la crème pâtissière refroidir complètement avant de faire le mélange. Il n’est pas nécessaire d’ajouter de rhum.",
+    "equipment": "Four\nPlaque et papier cuisson\nCasserole\nSaladier, fouet et spatule\nPinceau de cuisine\nCouteau\nBalance de cuisine",
+    "notes": "Une galette de 26 à 28 cm pour 8 parts généreuses. Utiliser deux disques de pâte feuilletée pur beurre bien froids. La fève est facultative (non alimentaire) : prévenir les convives, surtout les enfants. Pour changer le nombre de parts, adapter le diamètre ou préparer plusieurs galettes ; conserver un feuilletage fin et une garniture régulière. La véritable frangipane est un mélange de crème d’amande et de crème pâtissière, plus fondant qu’une crème d’amande seule. Laisser la crème pâtissière refroidir complètement avant de faire le mélange. Il n’est pas nécessaire d’ajouter de rhum.\n\nAprès essai familial : crème pâtissière et crème d’amande augmentées de 15 %, pour la même galette de 8 parts. Pâte, dorure, fruits et chocolat inchangés. Pour les crèmes, mélanger les jaunes ou battre les œufs entiers, puis peser la quantité indiquée sans coquille (repères : un jaune ≈ 17 g, un œuf entier ≈ 50 g). La dorure reste à part.",
     "source": "Création originale Popote — recette familiale",
     "photo": "dish-galette-rois-frangipane.jpg",
     "photoCredit": "Illustration photographique générée pour Popote",
@@ -20861,7 +20861,7 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i2",
-        "quantity": "125",
+        "quantity": "143.75",
         "unit": "ml",
         "name": "lait entier",
         "detail": "",
@@ -20869,15 +20869,15 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i3",
-        "quantity": "1",
-        "unit": "",
+        "quantity": "19.5",
+        "unit": "g",
         "name": "jaune d’œuf",
-        "detail": "",
+        "detail": "mélangé puis pesé, sans blanc",
         "group": "Crème pâtissière"
       },
       {
         "id": "famille-galette-rois-frangipane-i4",
-        "quantity": "20",
+        "quantity": "23",
         "unit": "g",
         "name": "sucre",
         "detail": "",
@@ -20885,7 +20885,7 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i5",
-        "quantity": "10",
+        "quantity": "11.5",
         "unit": "g",
         "name": "fécule",
         "detail": "de maïs",
@@ -20893,7 +20893,7 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i6",
-        "quantity": "1",
+        "quantity": "1.15",
         "unit": "c. à café",
         "name": "extrait de vanille",
         "detail": "",
@@ -20901,7 +20901,7 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i7",
-        "quantity": "100",
+        "quantity": "115",
         "unit": "g",
         "name": "beurre doux",
         "detail": "mou, non fondu",
@@ -20909,7 +20909,7 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i8",
-        "quantity": "100",
+        "quantity": "115",
         "unit": "g",
         "name": "poudre d’amandes",
         "detail": "",
@@ -20917,7 +20917,7 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i9",
-        "quantity": "80",
+        "quantity": "92",
         "unit": "g",
         "name": "sucre",
         "detail": "",
@@ -20925,10 +20925,10 @@
       },
       {
         "id": "famille-galette-rois-frangipane-i10",
-        "quantity": "2",
-        "unit": "",
+        "quantity": "115",
+        "unit": "g",
         "name": "œuf",
-        "detail": "",
+        "detail": "battu puis pesé, sans coquille",
         "group": "Crème d’amande"
       }
     ],
@@ -20936,7 +20936,7 @@
       {
         "id": "famille-galette-rois-frangipane-s0",
         "title": "Préparer la crème pâtissière",
-        "text": "Chauffer le lait avec la vanille. Fouetter le jaune d’œuf avec le sucre du groupe Crème pâtissière, puis la fécule. Verser progressivement le lait chaud, remettre le tout dans la casserole et fouetter sur feu moyen jusqu’à épaississement. Maintenir une petite ébullition pendant une minute en remuant. Transvaser dans un récipient peu profond, filmer au contact et laisser tiédir avant de réfrigérer jusqu’à refroidissement complet.",
+        "text": "Chauffer le lait avec la vanille. Fouetter la quantité pesée de jaune d’œuf avec le sucre du groupe Crème pâtissière, puis la fécule. Verser progressivement le lait chaud, remettre le tout dans la casserole et fouetter sur feu moyen jusqu’à épaississement. Maintenir une petite ébullition pendant une minute en remuant. Transvaser dans un récipient peu profond, filmer au contact et laisser tiédir avant de réfrigérer jusqu’à refroidissement complet.",
         "minutes": "10",
         "group": "Crème pâtissière",
         "photos": []
@@ -20944,7 +20944,7 @@
       {
         "id": "famille-galette-rois-frangipane-s1",
         "title": "Réaliser la frangipane",
-        "text": "Travailler le beurre mou avec le sucre du groupe Crème d’amande à la spatule, sans incorporer trop d’air. Ajouter la poudre d’amandes puis les œufs de ce groupe. Lisser la crème pâtissière bien froide et l’incorporer à la crème d’amande. Garder au frais jusqu’au montage.",
+        "text": "Travailler le beurre mou avec le sucre du groupe Crème d’amande à la spatule, sans incorporer trop d’air. Ajouter la poudre d’amandes puis la quantité pesée d’œuf battu de ce groupe. Lisser la crème pâtissière bien froide et l’incorporer à la crème d’amande. Garder au frais jusqu’au montage.",
         "minutes": "7",
         "group": "Crème d’amande",
         "photos": []
@@ -20977,8 +20977,8 @@
     "originalText": "",
     "importWarning": "",
     "introducedIn": 21,
-    "catalogRevision": 21,
-    "updatedAt": "2027-01-01T10:00:00.000Z"
+    "catalogRevision": 22,
+    "updatedAt": "2027-01-02T12:00:00.000Z"
   },
   {
     "id": "famille-galette-rois-poire-chocolat",
@@ -20989,8 +20989,8 @@
     "cook": "35 à 45 min au four",
     "rest": "1 h de refroidissement + 30 min au réfrigérateur",
     "difficulty": "Facile",
-    "equipment": "Four\nPlaque et papier cuisson\nCasserole\nSaladier, fouet et spatule\nPinceau de cuisine\nCouteau\nPoêle",
-    "notes": "Une galette de 26 à 28 cm pour 8 parts généreuses. Utiliser deux disques de pâte feuilletée pur beurre bien froids. La fève est facultative (non alimentaire) : prévenir les convives, surtout les enfants. Pour changer le nombre de parts, adapter le diamètre ou préparer plusieurs galettes ; conserver un feuilletage fin et une garniture régulière. La poire doit être froide et bien égouttée pour éviter de détremper le dessous. Le chocolat noir équilibre la douceur du fruit. Éviter les poires trop mûres ou au sirop non égouttées.",
+    "equipment": "Four\nPlaque et papier cuisson\nCasserole\nSaladier, fouet et spatule\nPinceau de cuisine\nCouteau\nPoêle\nBalance de cuisine",
+    "notes": "Une galette de 26 à 28 cm pour 8 parts généreuses. Utiliser deux disques de pâte feuilletée pur beurre bien froids. La fève est facultative (non alimentaire) : prévenir les convives, surtout les enfants. Pour changer le nombre de parts, adapter le diamètre ou préparer plusieurs galettes ; conserver un feuilletage fin et une garniture régulière. La poire doit être froide et bien égouttée pour éviter de détremper le dessous. Le chocolat noir équilibre la douceur du fruit. Éviter les poires trop mûres ou au sirop non égouttées.\n\nAprès essai familial : crème pâtissière et crème d’amande augmentées de 10 %, pour la même galette de 8 parts. Pâte, dorure, fruits et chocolat inchangés. Pour les crèmes, mélanger les jaunes ou battre les œufs entiers, puis peser la quantité indiquée sans coquille (repères : un jaune ≈ 17 g, un œuf entier ≈ 50 g). La dorure reste à part.",
     "source": "Création originale Popote — recette familiale",
     "photo": "dish-galette-rois-poire-chocolat.jpg",
     "photoCredit": "Illustration photographique générée pour Popote",
@@ -21013,7 +21013,7 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i2",
-        "quantity": "100",
+        "quantity": "110",
         "unit": "ml",
         "name": "lait entier",
         "detail": "",
@@ -21021,15 +21021,15 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i3",
-        "quantity": "1",
-        "unit": "",
+        "quantity": "18.7",
+        "unit": "g",
         "name": "jaune d’œuf",
-        "detail": "",
+        "detail": "mélangé puis pesé, sans blanc",
         "group": "Crème pâtissière"
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i4",
-        "quantity": "20",
+        "quantity": "22",
         "unit": "g",
         "name": "sucre",
         "detail": "",
@@ -21037,7 +21037,7 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i5",
-        "quantity": "10",
+        "quantity": "11",
         "unit": "g",
         "name": "fécule",
         "detail": "de maïs",
@@ -21045,7 +21045,7 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i6",
-        "quantity": "1",
+        "quantity": "1.1",
         "unit": "c. à café",
         "name": "extrait de vanille",
         "detail": "",
@@ -21053,7 +21053,7 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i7",
-        "quantity": "80",
+        "quantity": "88",
         "unit": "g",
         "name": "beurre doux",
         "detail": "mou, non fondu",
@@ -21061,7 +21061,7 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i8",
-        "quantity": "80",
+        "quantity": "88",
         "unit": "g",
         "name": "poudre d’amandes",
         "detail": "",
@@ -21069,7 +21069,7 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i9",
-        "quantity": "55",
+        "quantity": "60.5",
         "unit": "g",
         "name": "sucre",
         "detail": "",
@@ -21077,10 +21077,10 @@
       },
       {
         "id": "famille-galette-rois-poire-chocolat-i10",
-        "quantity": "1",
-        "unit": "",
+        "quantity": "55",
+        "unit": "g",
         "name": "œuf",
-        "detail": "",
+        "detail": "battu puis pesé, sans coquille",
         "group": "Crème d’amande"
       },
       {
@@ -21112,7 +21112,7 @@
       {
         "id": "famille-galette-rois-poire-chocolat-s0",
         "title": "Préparer la crème pâtissière",
-        "text": "Chauffer le lait avec la vanille. Fouetter le jaune d’œuf avec le sucre du groupe Crème pâtissière, puis la fécule. Verser progressivement le lait chaud, remettre le tout dans la casserole et fouetter sur feu moyen jusqu’à épaississement. Maintenir une petite ébullition pendant une minute en remuant. Transvaser dans un récipient peu profond, filmer au contact et laisser tiédir avant de réfrigérer jusqu’à refroidissement complet.",
+        "text": "Chauffer le lait avec la vanille. Fouetter la quantité pesée de jaune d’œuf avec le sucre du groupe Crème pâtissière, puis la fécule. Verser progressivement le lait chaud, remettre le tout dans la casserole et fouetter sur feu moyen jusqu’à épaississement. Maintenir une petite ébullition pendant une minute en remuant. Transvaser dans un récipient peu profond, filmer au contact et laisser tiédir avant de réfrigérer jusqu’à refroidissement complet.",
         "minutes": "10",
         "group": "Crème pâtissière",
         "photos": []
@@ -21120,7 +21120,7 @@
       {
         "id": "famille-galette-rois-poire-chocolat-s1",
         "title": "Réaliser la frangipane",
-        "text": "Travailler le beurre mou avec le sucre du groupe Crème d’amande à la spatule, sans incorporer trop d’air. Ajouter la poudre d’amandes puis les œufs de ce groupe. Lisser la crème pâtissière bien froide et l’incorporer à la crème d’amande. Garder au frais jusqu’au montage.",
+        "text": "Travailler le beurre mou avec le sucre du groupe Crème d’amande à la spatule, sans incorporer trop d’air. Ajouter la poudre d’amandes puis la quantité pesée d’œuf battu de ce groupe. Lisser la crème pâtissière bien froide et l’incorporer à la crème d’amande. Garder au frais jusqu’au montage.",
         "minutes": "7",
         "group": "Crème d’amande",
         "photos": []
@@ -21161,8 +21161,8 @@
     "originalText": "",
     "importWarning": "",
     "introducedIn": 21,
-    "catalogRevision": 21,
-    "updatedAt": "2027-01-01T10:00:00.000Z"
+    "catalogRevision": 22,
+    "updatedAt": "2027-01-02T12:00:00.000Z"
   },
   {
     "id": "famille-galette-rois-pomme",
@@ -21293,8 +21293,8 @@
     "cook": "35 à 45 min au four",
     "rest": "1 h de refroidissement + 30 min au réfrigérateur",
     "difficulty": "Facile",
-    "equipment": "Four\nPlaque et papier cuisson\nCasserole\nSaladier, fouet et spatule\nPinceau de cuisine\nCouteau",
-    "notes": "Une galette de 26 à 28 cm pour 8 parts généreuses. Utiliser deux disques de pâte feuilletée pur beurre bien froids. La fève est facultative (non alimentaire) : prévenir les convives, surtout les enfants. Pour changer le nombre de parts, adapter le diamètre ou préparer plusieurs galettes ; conserver un feuilletage fin et une garniture régulière. Choisir des bananes mûres mais encore fermes pour garder un peu de texture. La crème d’amande est moins sucrée que celle de la galette traditionnelle : la banane apporte naturellement sa douceur.",
+    "equipment": "Four\nPlaque et papier cuisson\nCasserole\nSaladier, fouet et spatule\nPinceau de cuisine\nCouteau\nBalance de cuisine",
+    "notes": "Une galette de 26 à 28 cm pour 8 parts généreuses. Utiliser deux disques de pâte feuilletée pur beurre bien froids. La fève est facultative (non alimentaire) : prévenir les convives, surtout les enfants. Pour changer le nombre de parts, adapter le diamètre ou préparer plusieurs galettes ; conserver un feuilletage fin et une garniture régulière. Choisir des bananes mûres mais encore fermes pour garder un peu de texture. La crème d’amande est moins sucrée que celle de la galette traditionnelle : la banane apporte naturellement sa douceur.\n\nAprès essai familial : crème pâtissière et crème d’amande augmentées de 10 %, pour la même galette de 8 parts. Pâte, dorure, fruits et chocolat inchangés. Pour les crèmes, mélanger les jaunes ou battre les œufs entiers, puis peser la quantité indiquée sans coquille (repères : un jaune ≈ 17 g, un œuf entier ≈ 50 g). La dorure reste à part.",
     "source": "Création originale Popote — recette familiale",
     "photo": "dish-galette-rois-banane-chocolat.jpg",
     "photoCredit": "Illustration photographique générée pour Popote",
@@ -21317,7 +21317,7 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i2",
-        "quantity": "100",
+        "quantity": "110",
         "unit": "ml",
         "name": "lait entier",
         "detail": "",
@@ -21325,15 +21325,15 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i3",
-        "quantity": "1",
-        "unit": "",
+        "quantity": "18.7",
+        "unit": "g",
         "name": "jaune d’œuf",
-        "detail": "",
+        "detail": "mélangé puis pesé, sans blanc",
         "group": "Crème pâtissière"
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i4",
-        "quantity": "20",
+        "quantity": "22",
         "unit": "g",
         "name": "sucre",
         "detail": "",
@@ -21341,7 +21341,7 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i5",
-        "quantity": "10",
+        "quantity": "11",
         "unit": "g",
         "name": "fécule",
         "detail": "de maïs",
@@ -21349,7 +21349,7 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i6",
-        "quantity": "1",
+        "quantity": "1.1",
         "unit": "c. à café",
         "name": "extrait de vanille",
         "detail": "",
@@ -21357,7 +21357,7 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i7",
-        "quantity": "80",
+        "quantity": "88",
         "unit": "g",
         "name": "beurre doux",
         "detail": "mou, non fondu",
@@ -21365,7 +21365,7 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i8",
-        "quantity": "80",
+        "quantity": "88",
         "unit": "g",
         "name": "poudre d’amandes",
         "detail": "",
@@ -21373,7 +21373,7 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i9",
-        "quantity": "55",
+        "quantity": "60.5",
         "unit": "g",
         "name": "sucre",
         "detail": "",
@@ -21381,10 +21381,10 @@
       },
       {
         "id": "famille-galette-rois-banane-chocolat-i10",
-        "quantity": "1",
-        "unit": "",
+        "quantity": "55",
+        "unit": "g",
         "name": "œuf",
-        "detail": "",
+        "detail": "battu puis pesé, sans coquille",
         "group": "Crème d’amande"
       },
       {
@@ -21416,7 +21416,7 @@
       {
         "id": "famille-galette-rois-banane-chocolat-s0",
         "title": "Préparer la crème pâtissière",
-        "text": "Chauffer le lait avec la vanille. Fouetter le jaune d’œuf avec le sucre du groupe Crème pâtissière, puis la fécule. Verser progressivement le lait chaud, remettre le tout dans la casserole et fouetter sur feu moyen jusqu’à épaississement. Maintenir une petite ébullition pendant une minute en remuant. Transvaser dans un récipient peu profond, filmer au contact et laisser tiédir avant de réfrigérer jusqu’à refroidissement complet.",
+        "text": "Chauffer le lait avec la vanille. Fouetter la quantité pesée de jaune d’œuf avec le sucre du groupe Crème pâtissière, puis la fécule. Verser progressivement le lait chaud, remettre le tout dans la casserole et fouetter sur feu moyen jusqu’à épaississement. Maintenir une petite ébullition pendant une minute en remuant. Transvaser dans un récipient peu profond, filmer au contact et laisser tiédir avant de réfrigérer jusqu’à refroidissement complet.",
         "minutes": "10",
         "group": "Crème pâtissière",
         "photos": []
@@ -21424,7 +21424,7 @@
       {
         "id": "famille-galette-rois-banane-chocolat-s1",
         "title": "Réaliser la frangipane",
-        "text": "Travailler le beurre mou avec le sucre du groupe Crème d’amande à la spatule, sans incorporer trop d’air. Ajouter la poudre d’amandes puis les œufs de ce groupe. Lisser la crème pâtissière bien froide et l’incorporer à la crème d’amande. Garder au frais jusqu’au montage.",
+        "text": "Travailler le beurre mou avec le sucre du groupe Crème d’amande à la spatule, sans incorporer trop d’air. Ajouter la poudre d’amandes puis la quantité pesée d’œuf battu de ce groupe. Lisser la crème pâtissière bien froide et l’incorporer à la crème d’amande. Garder au frais jusqu’au montage.",
         "minutes": "7",
         "group": "Crème d’amande",
         "photos": []
@@ -21465,7 +21465,7 @@
     "originalText": "",
     "importWarning": "",
     "introducedIn": 21,
-    "catalogRevision": 21,
-    "updatedAt": "2027-01-01T10:00:00.000Z"
+    "catalogRevision": 22,
+    "updatedAt": "2027-01-02T12:00:00.000Z"
   }
 ]
